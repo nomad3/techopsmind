@@ -1,0 +1,57 @@
+# OpsMind MCP Server - Production Dockerfile
+# Target: mvfxiadp45 (UAT) and production servers
+# Protocol: stdio MCP (standard Model Context Protocol)
+
+FROM python:3.11-slim
+
+LABEL maintainer="Simon Aguilera <simon.aguilera@integral.com>"
+LABEL description="OpsMind MCP Server - SRE Operations Platform"
+LABEL version="1.0.0"
+
+# Set working directory
+WORKDIR /app
+
+# Install system dependencies
+RUN apt-get update && apt-get install -y \
+    curl \
+    git \
+    openssh-client \
+    sshpass \
+    gcc \
+    g++ \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install Poetry
+RUN pip install --no-cache-dir poetry==1.7.1
+
+# Copy dependency files
+COPY pyproject.toml poetry.lock* ./
+
+# Install Python dependencies (no dev dependencies for production)
+RUN poetry config virtualenvs.create false \
+    && poetry install --no-dev --no-interaction --no-ansi
+
+# Copy application code
+COPY opsmind/ /app/opsmind/
+COPY core/ /app/core/
+COPY plugins/ /app/plugins/
+COPY config/ /app/config/
+COPY docs/ /app/docs/
+
+# Create directory structure for mounted data
+# Note: integral_sre/data/ will be mounted from host at runtime
+RUN mkdir -p /app/integral_sre/data/knowledge_base \
+    && mkdir -p /app/logs
+
+# Set Python to unbuffered mode for proper logging
+ENV PYTHONUNBUFFERED=1
+
+# Health check - verify MCP server can initialize
+HEALTHCHECK --interval=60s --timeout=10s --start-period=120s --retries=3 \
+    CMD python -c "from opsmind.resource_monitor import get_resource_monitor; m = get_resource_monitor(); exit(0 if m.get_stats()['memory_mb'] < 2000 else 1)"
+
+# Expose no ports - stdio only
+# Data will be mounted from host: /integral/apps/opsmind/data → /app/integral_sre/data
+
+# Entry point: Run MCP server via Poetry
+CMD ["poetry", "run", "opsmind-server"]

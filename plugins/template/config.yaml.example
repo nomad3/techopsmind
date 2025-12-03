@@ -1,0 +1,43 @@
+# Plugin Configuration Template
+# Rename to config.yaml and customize for your company
+
+# Prometheus configuration
+prometheus:
+  regions:
+    # Add your Prometheus instances
+    region1: "http://prometheus-region1.yourcompany.com"
+    region2: "http://prometheus-region2.yourcompany.com"
+
+# SSH configuration (if needed)
+ssh:
+  gateway_host: "bastion.yourcompany.com"
+  gateway_port: 22
+  gateway_user: "admin"
+  use_ssh_keys: true
+
+# Slack configuration (if using Slack integration)
+slack:
+  alert_channel_id: "C0123456789"  # Your alert channel
+  ops_channel_id: "C9876543210"    # Your ops channel
+
+# Confluence configuration (if using)
+confluence:
+  url: "https://yourcompany.atlassian.net"
+  space_keys:
+    - "OPS"
+    - "SRE"
+
+# Vector store collections
+vector_store:
+  collections:
+    - company_docs
+    - server_inventory
+    - alerts
+
+# Custom company-specific settings
+company:
+  timezone: "America/New_York"
+  business_hours:
+    start: 9
+    end: 17
+  on_call_rotation_days: 7

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "integral-sre": {
+      "command": "poetry",
+      "args": ["run", "integral-sre-server"],
+      "cwd": "/Users/nomade/Documents/GitHub/gemini-sre-extension",
+      "env": {
+        "GEMINI_API_KEY": "your_api_key_here",
+        "CONFLUENCE_URL": "https://integraldev.atlassian.net",
+        "CONFLUENCE_USER": "your_email@company.com",
+        "CONFLUENCE_TOKEN": "your_token_here"
+      }
+    }
+  }
+}

@@ -1,0 +1,295 @@
+lon-infrastructure,ldnha1,Jenkins,,,,,,RUNNING,
+lon-infrastructure,ldnha1,Jenkins,,,,,,RUNNING,
+lon-infrastructure,ldnha1,SonicMQ,,,,,,NOT RUNNING,
+lon-infrastructure,ldnha1,SonicMQ,,,,,,NOT RUNNING,
+lon-infrastructure,lpbackup,httpd,,,,,,RUNNING,
+lon-infrastructure,lpcw001,cloudwatch-ldnprod,,,,,,RUNNING,
+lon-infrastructure,lpcw001,grafana-mint,,,,,,NOT RUNNING,
+lon-infrastructure,lpcw001,grafana,,,,,,NOT RUNNING,
+lon-infrastructure,lpcw001,InfluxDB,,,,,,RUNNING,
+lon-infrastructure,lpcw001,kapacitor,,,,,,NOT RUNNING,
+lon-infrastructure,lpcw001,MongoD,,,,,,RUNNING,
+lon-infrastructure,lpcw001,MongoS,,,,,,RUNNING,
+lon-infrastructure,lpcw001,opentsdb,,,,,,RUNNING,
+lon-infrastructure,lpkvmh001,qemu-kvm,,,,,,RUNNING,
+lon-infrastructure,lpnettap01,PCapAnalyzer,,,,,,NOT RUNNING,
+lon-prod,lpadp001,aeron,,,,,,RUNNING,
+lon-prod,lpadp001,LUA-GRP1-S10(LCZBKA|XML1040C|XML3350E|LDBA|XML21160A|XML21080A|LCZBKB|XML1080A|XML1390B|XML1130E|XML1220C),,,,9008,,RUNNING,4.5.1.19
+lon-prod,lpadp001,Nginx,,,,,,RUNNING,
+lon-prod,lpadp001,Zookeeper,,,,,,RUNNING,
+lon-prod,lpadp002,aeron,,,,,,RUNNING,
+lon-prod,lpadp002,LUADAP16(MLSUCDA|MLSUCDB|XML11010A|MLBROCA|MLICBCR|XML2470B|XML1370H|XML2260E|MLINTMB1N|MLBTMUB1N|XML2650A|360TA),,,10.10.112.130,9005,,RUNNING,uadap - 4.5.1.19
+lon-prod,lpadp002,LUA-GRP1-S12(XML1490A|XML1040B|XML1740A|XML1410C|XML2120B|XML1500B|XML1130J|XML2180A|XML1740C|XML1500T|XML3830A),,,10.10.112.130,8099,,RUNNING,4.5.1.19
+lon-prod,lpadp002,uadap-LUADAPSIM(NONE),,,10.10.112.130,20890,,RUNNING,
+lon-prod,lpadp002,Zookeeper,,,,,,RUNNING,
+lon-prod,lpadp003,aeron,,,,,,RUNNING,
+lon-prod,lpadp003,LUADAP11(XML1740B|XML1380A|XML1980A|XML2260A|XML3350C|XML1090J|XML1490D|XML24120D|XML1490J),,,,8098,,RUNNING,uadap - 4.5.0.95
+lon-prod,lpadp003,Nginx,,,,,,RUNNING,
+lon-prod,lpadp003,ratebridge-pub-LDN-NY,,,,,,RUNNING,ratebridge - 2.1.1
+lon-prod,lpadp003,ratebridge,,,,,,RUNNING,ratebridge - 1.1
+lon-prod,lpadp003,Zookeeper,,,,,,RUNNING,
+lon-prod,lpadp004,aeron,,,,,,RUNNING,
+lon-prod,lpadp004,LUA-GRP1-S1(XML1130A|XML1130O|XML1130P|XML1130Q|XML1080Z|XML1390K|XML1390M|XML1410A|XML1490G|XML1490I|XML1410U|XML1090H),,,,8896,,RUNNING,uadap - 4.5.1.19
+lon-prod,lpadp004,LUA-GRP1-S6(XML1130B|XML1410D|XML1130D|XML1500A|XML1080B|XML1080C|XML1080D|XML21080B|XML2260D|XML21080C|XML1410J|XML1410K|XML1390F|XML1390Y),,,,9010,,RUNNING,uadap - 4.5.1.19
+lon-prod,lpadp004,Nginx,,,,,,RUNNING,
+lon-prod,lpadp004,ratebridge-pub-LDNDR,,,,,,RUNNING,ratebridge - 2.1
+lon-prod,lpadp004,ReactBrands,,,,,,NOT RUNNING,
+lon-prod,lpadp004,STPAdaptors,,,,8184,,RUNNING,STPAdaptors - 1.1.0
+lon-prod,lpadp004,usadap1,,,,9010,,RUNNING,
+lon-prod,lpadp005,googleAuthService,,,,,,NOT RUNNING,
+lon-prod,lpadp005,LUA-GRP3-S2(XML1490B|XML1220R|LBNPPC|XML1010R|LCZBKC|XML1500R|XML1410R|XML1130R|XML21030B|XML1860R|XML11200R),,,,8895,,RUNNING,uadap - 4.5.1.19
+lon-prod,lpadp005,LUA-GRP4-S2(FXALL-XBL1035|FXALL-RAIF|FXALLESP-RAIF|FXALLESP-XBL1035|FXALL-CEBANL|EBSDA),,,,9022,,RUNNING,uadap - 4.5.1.4
+lon-prod,lpadp005,Nginx,,,,,,RUNNING,
+lon-prod,lpadp006,aeron,,,,,,RUNNING,
+lon-prod,lpadp006,CITIPBSTPAdaptor,,,,,,RUNNING,
+lon-prod,lpadp006,LUA-GRP2-S8(XML2250A|XML1520Z|XML5030Z|XML6120Y|XML1090Y|XML1090X|LUBSA|MLATFXB),,,10.10.112.41,9001,,RUNNING,4.5.1.19
+lon-prod,lpadp006,STPAdaptors,,,10.10.112.41,8184,,RUNNING,STPAdaptors - 1.1.0
+lon-prod,lpadp007,aeron,,,,,,RUNNING,
+lon-prod,lpadp007,LUA-GRP2-S4(XML2260Y|XML2230Z|XML1580Z|XML2920C|XML11010B|XML24120E|XML2920D|MLBROCB|XML2170E|MLBROCC|MLBROCD|XML2170G|XML2170H|MLATFXA),,,,8096,,RUNNING,uadap - 4.5.1.19
+lon-prod,lpadp008,LUADAP25(CRNXSFCLA|XML2260B|XML1390U|XML7035A|XML3350K|XML3350J|MLCABR|XML1390Z|MLCITIA|MLCITIB|XML1410G|XML1410H|XML1410T|ML8CAPA),,,,9014,,RUNNING,uadap - 4.5.0.95
+lon-prod,lpadp008,LUA-GRP1-S4(XML1130C|XML1130I|XML1130K|XML1390V|XML1410P|XML1410F|XML1410L|XML1410M|XML1410N|MLDBA|XML1010P|XML1010Z),,,,9025,,RUNNING,uadap - 4.5.1.12.1
+lon-prod,lpadp008,LUA-GRP2-S10(XML3350I),,,,9027,,RUNNING,uadap - 4.5.0.95
+lon-prod,lpadp008,LUA-GRP2-S3(LMDMA|XML2510A|XML2920R|XML2420Z|XML3350D|XML2920P|LRCPDA|XML2930A|XML2030Y|XML2550Z|XML2550A|XML2780A|XML3350A|XML1880B|XML8994Z),,,,9024,,RUNNING,uadap - 4.5.1.12.1
+lon-prod,lpadp009,aeron,,,,,,RUNNING,
+lon-prod,lpadp009,LUA-GRP2-S6(TFXNY4LPA|XML1130Y|XML2170C|XML1410I|XML1080E|MLMFPA|MLMFPB|MLISPRMB|MLICBCA|MLICBCB|MLICBCC|MLICBCD),,,,8895,,RUNNING,4.5.1.19
+lon-prod,lpadp009,LUA-GRP5-S2(MLB2C2A|KUCOINELC|KEYRMLA|BNCEELA|ELBYBITA),,,,9027,,RUNNING,1.5.0.ccx
+lon-prod,lpadp010,aeron,,,,,,RUNNING,
+lon-prod,lpadp010,rex,LClobVS2,,,,,RUNNING,rex - 2.3.1.6
+lon-prod,lpadp011,aeron,,,,,,RUNNING,
+lon-prod,lpadp011,LUADAP13(XMLOCXMDvNV|XCLB01CP|ELBNCEBA),,,,9002,,RUNNING,uadap - 4.5.0.95
+lon-prod,lpadp011,orders-adap-direct-V4BRIDGEOA,V4-BRIDGE-LOA,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpadp012,aeron,,,,,,RUNNING,
+lon-prod,lpadp012,LUA-GRP1-S3(XML1410V|XML1130U|MLANZB|MLANZC|MLANZD|XML1130S|XML1130V|XML1370J|XML24120F|XML1790A|XML2800C|XML24120G),,,,8896,,RUNNING,uadap - 4.5.1.19
+lon-prod,lpadp012,LUA-GRP1-S9(XML1220Z|XML2250Y|XML1500Y|XML2110Z|XML21080Z|XML1370D|XML1370E|XML1370A|XML1370F|XML1390W|XML1390X|XML1410Z|XML1130X),,,,9004,,RUNNING,4.5.1.19
+lon-prod,lpadp013,aeron,,,,,,RUNNING,
+lon-prod,lpadp013,LUA-GRP247-S2(XML1390P|XML1390D|XML31060A|XML21170B),,,,9027,,RUNNING,uadap - 4.5.1.12.1
+lon-prod,lpadp013,LUA-GRP2-S2(XML3350Z|XML2250X|LVTFXA|XML2710Y|XML2110Y|MLISAMA|MLISAMB|XML11200C|XML11200D|XML2970F),,,,9024,,RUNNING,4.5.1.19
+lon-prod,lpadp014,aeron,,,,,,RUNNING,
+lon-prod,lpadp014,LUA-GRP1-S11(XML1530A|XML1010B|XML1580A|XML6120B|XML1500Z|LSTSBA|MLCENCRDA|LSGA|XML2710Z|XML2800Z),,,,8895,,RUNNING,4.5.1.19
+lon-prod,lpadp014,meanalyzer,LMEAnalyzer2,,,,,RUNNING,meanalyzer - 1.5.0
+lon-prod,lpadp015,aeron,,,,,,RUNNING,
+lon-prod,lpadp015,LUA-GRP247-S1(XML1220B|XML2170D|MLISPRMA|XML2800E|XML2440C|XML2170I|GCEXA|MLMATCHA|MLMATCHB),,,,9027,,RUNNING,4.5.1.19
+lon-prod,lpadp015,LUA-GRP2-S7(XML2800B|XML1130H|XML21030A|XML2940B|XML24120B|MLRMBA|XML2950B|MLGODOA|XML1860C|XML1860D|XML2800D|MLSCOPEA),,,,8895,,RUNNING,4.5.1.19
+lon-prod,lpadp015,Nginx,,,,,,RUNNING,
+lon-prod,lpadp016,orders-adap-direct-EMS1,LOA-EMS1,,10.10.112.55,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpadp016,positions,,,10.10.112.55,9080,,RUNNING,positions - 1.3.0
+lon-prod,lpadp017,aeron,,,,,,RUNNING,
+lon-prod,lpadp017,LUADAP38(XML2660Y|XML4710Z|XML2260Z|XML1490H|XML1040Z|XML1390I|XML1080R|XML31060G|XML1130F|XML31060C|XML31060E|XML31060F),,,,8895,,RUNNING,uadap - 4.5.0.78
+lon-prod,lpadp017,meanalyzer,LMEAnalyzer4,,,,,RUNNING,meanalyzer - 1.5.0
+lon-prod,lpadp018,aeron,,,,,,RUNNING,
+lon-prod,lpadp018,LUA-GRP1-S8(XML2170B|XML1740Z|XML3350F|XML2920A|XML24120C|XML21080D|XML6120C|XML21080E|XML21080F|XML2800A|XML1390G|XML1410O|XML1130Z|MLStoneXA|MLStoneXB),,,,8895,,RUNNING,4.5.1.19
+lon-prod,lpadp018,LUA-GRP5-S3(HUOBA|ELCBSEZ|ELZAIFA|ELOKEXA),,,,9027,,RUNNING,uadap - 1.4.31.ccx
+lon-prod,lpapp001,HAProxy,,,,,,RUNNING,
+lon-prod,lpapp001,MongoD,,,,,,RUNNING,
+lon-prod,lpapp001,orders-adap-direct-NotificationOA2,LOA-NS2,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp001,TraianaSTPAdaptor,,,,11880,,RUNNING,
+lon-prod,lpapp002,MongoD,,,,,,RUNNING,
+lon-prod,lpapp002,orders-adap-direct-CAS1,LOA-CAS1,,10.10.112.134,11680,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp002,orders-adap-direct-NotificationOA3,LOA-NS3,,10.10.112.134,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp002,riskmanager-LDNRM-WS-GRP1-S2,,,10.10.112.134,15580,,RUNNING,
+lon-prod,lpapp003,MongoD,,,,,,RUNNING,
+lon-prod,lpapp003,orders-adap-direct-LADMIN2,LOA-ADMIN2,,,8080,,RUNNING,usrv - 7.1.77.2025.10.3
+lon-prod,lpapp003,orders-adap-direct-NotificationOA1,LOA-NS1,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp003,positions,,,,9080,,RUNNING,positions - 1.3.0
+lon-prod,lpapp004,orders-adap-direct-MDF1,LOA-MDF1,,10.10.112.190,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp004,orders-adap-direct-WL-MDF1,LOA-WL-MDF1,,10.10.112.190,11680,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp009,aeron,,,,,,RUNNING,
+lon-prod,lpapp009,LUA-GRP2-S9(XML1980Z|XML1040D|XML1190E|XML1130G|XML5760Z|XML3350H|XML2680A|XML2680B|XML2680C|XML3350G|XML1490C|XML5980Z|XML1190D),,,,8895,,RUNNING,4.5.1.19
+lon-prod,lpapp010,broker-adap-LUBAMT2,LBA-MT-GRP1-S2,,,12480,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp010,orders-adap-direct-OCX_OA1,LOA-OCX1,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp011,aeron,,,,,,RUNNING,
+lon-prod,lpapp011,broker-adap-LUBAMT4,LBA-MT-GRP1-S4,,,12480,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp011,meanalyzer,LMEAnalyzer3,,,,,RUNNING,meanalyzer - 1.5.0
+lon-prod,lpapp011,rex,LClobVS6,,,,,RUNNING,rex - 2.3.1.5.icx
+lon-prod,lpapp012,orders-adap-direct-Wl3,LOA-WL3,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp012,orders-adap-direct-WL-EMS1,LOA-WL-EMS1,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp013,orders-adap-direct-LSS2,LOA-SS2,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp013,orders-adap-direct-RBIV2,LOA-RBIV2,,,12681,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp014,orders-adap-direct-MVP1,LOA-MVP1,,10.10.112.175,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp014,riskmanager-LDNRM-GRP1-S1,,,10.10.112.175,15580,,RUNNING,
+lon-prod,lpapp016,broker-adap-RBRB,LBA-RBRB,https://ldnpb.live.fxinside.net,,12280,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp016,orders-adap-direct-Wl2,LOA-WL2,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp017,orders-adap-direct-LADMIN,LOA-ADMIN,,10.10.112.189,8080,,RUNNING,usrv - 7.1.77.2025.10.3
+lon-prod,lpapp017,riskmanager-LDNRM-WS-GRP1-S1,,,10.10.112.189,15580,,RUNNING,
+lon-prod,lpapp017,send-trade-email,,,,15580,,NOT RUNNING,
+lon-prod,lpapp018,orders-adap-direct-RBIV,LOA-RBIV,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp019,broker-adap-LUBAMT1,LBA-MT-GRP1-S1,,,12480,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp019,orders-adap-direct-LOMS,LOA-OMS,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp019,txnserver,LDN-RTS-01,,,8080,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp021,broker-adap-LUBAMT9,LBA-MT-GRP1-S9,,,12480,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp021,meanalyzer,LMEAnalyzer1,,,,,RUNNING,meanalyzer - 1.5.0
+lon-prod,lpapp021,orders-adap-direct-LMVPCREDIT,LOA-MVPCredit,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp021,tvmaster,LTVMASTER1,,,,,RUNNING,tvmaster - 1.5
+lon-prod,lpapp022,InfluxDB,,,,,,RUNNING,
+lon-prod,lpapp024,gridmon,LDN-REPORTGM,,10.10.112.45,9680,,RUNNING,grdmon - 7.1.77.2025.10
+lon-prod,lpapp024,HAProxy,,,,,,RUNNING,
+lon-prod,lpapp024,MySQL,,,,,,RUNNING,
+lon-prod,lpapp024,orders-adap-direct-MARKETMAKER,LOA-MM1,,10.10.112.45,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp024,SOCAT,,,,,,RUNNING,
+lon-prod,lpapp027,broker-adap-LUBAMT5,LBA-MT-GRP1-S5,,,12480,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp029,broker-adap-LUBAMT10,LBA-MT-GRP1-S10,,,12480,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp029,uig,,,,10180,,RUNNING,uig - 1.8.7
+lon-prod,lpapp030,mdf-OCXLV4MDF5,,,,,,RUNNING,mdf - 1.5.3.1
+lon-prod,lpapp030,orders-adap-direct-MINT,LOA-MINT,,10.10.112.132,11680,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp031,aeron,,,,,,RUNNING,
+lon-prod,lpapp031,rex,LClobVS5,,10.10.112.133,,,RUNNING,rex - 2.3.1.6
+lon-prod,lpapp032,aeron,,,,,,RUNNING,
+lon-prod,lpapp032,rex,LClobVS4,,10.10.112.135,,,RUNNING,rex - 2.3.1.6
+lon-prod,lpapp033,Adminapiserver,,,,,,,Up,0.3.1-snapshot:2024090510-505351a
+lon-prod,lpapp033,Consul,,,,,,Up,
+lon-prod,lpapp033,Dockers,,,,,,RUNNING,
+lon-prod,lpapp033,HAProxy,,,,,,RUNNING,
+lon-prod,lpapp034,broker-adap-LUBAMT8,LBA-MT-GRP1-S8,,,12480,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp035,Consul,,,,,,Up,
+lon-prod,lpapp035,Dockers,,,,,,RUNNING,
+lon-prod,lpapp035,HAProxy,,,,,,RUNNING,
+lon-prod,lpapp035,Kong,,,,8001,,Up,2.0.4:1.1.0
+lon-prod,lpapp035,Marketsignals1,,,,,(healthy),,Up,1.1.0:372309
+lon-prod,lpapp035,mdf-OCXLV4MDF4,,,,,,RUNNING,mdf - 1.5.3.1
+lon-prod,lpapp035,Nginx,,,,,,RUNNING,
+lon-prod,lpapp035,postgres,,,,,,,
+lon-prod,lpapp035,postgres,,,,5432,,Up,9.6
+lon-prod,lpapp035,Prometheus,,,,9090,,Up,v2.22.0:1.0.0
+lon-prod,lpapp035,Unifiedui,,,,8084,,Up,1.5.2:202508151836-14b20b3
+lon-prod,lpapp036,Dockers,,,,,,RUNNING,
+lon-prod,lpapp036,Jenkins,,,,,,RUNNING,
+lon-prod,lpapp036,mdf-OCXLV4MDF,,,,,,RUNNING,mdf - 1.5.3.1
+lon-prod,lpapp036,mdf-TMLMDF1,,,,,,RUNNING,mdf - 1.5.3.1
+lon-prod,lpapp036,Nginx,,,,,,RUNNING,
+lon-prod,lpapp036,tradebridgeadaptor,,,,8080,,Up,1.1.0:378303
+lon-prod,lpapp037,broker-adap-LUBAMT6,LBA-MT-GRP1-S6,,,12480,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp037,orders-adap-direct-Wl4,LOA-WL4,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp038,broker-adap-LUBAMT7,LBA-MT-GRP1-S7,,10.10.112.152,12480,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp038,uig,,,10.10.112.152,10180,,RUNNING,uig - 1.8.7
+lon-prod,lpapp039,mdf-OCXLV4MDF2,,,,,,RUNNING,mdf - 1.5.3.1
+lon-prod,lpapp039,mdf-TMLMDF2,,,,,,RUNNING,mdf - 1.5.3.1
+lon-prod,lpapp040,broker-adap-LUBAMT3,LBA-MT-GRP1-S3,,,12480,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp041,HAProxy,,,,,,RUNNING,
+lon-prod,lpapp042,cwAlertService,,,,,,NOT RUNNING,cwAlertService - 1.2.25
+lon-prod,lpapp042,cwCoreService,,,,,,NOT RUNNING,cwCoreService - 1.2.25
+lon-prod,lpapp042,cwFrontend,,,,,,NOT RUNNING,
+lon-prod,lpapp042,cwGrafana,,,,,,NOT RUNNING,cwGrafana - 1.2.25
+lon-prod,lpapp042,cwRatePersistenceService,AdminOA,,10.10.112.141,,,NOT RUNNING,cwRatePersistenceService - 1.2.4
+lon-prod,lpapp042,cwTradePersistenceService,,,,,,NOT RUNNING,cwTradePersistenceService - 1.2.25
+lon-prod,lpapp042,Dockers,,,,,,RUNNING,
+lon-prod,lpapp042,grafana,,,,,,NOT RUNNING,
+lon-prod,lpapp042,InfluxDB,,,,,,RUNNING,
+lon-prod,lpapp042,Iwgrafana,,,,,(healthy),,Up,9.3.2-1.2.0:371924
+lon-prod,lpapp042,Nginx,,,,,,RUNNING,
+lon-prod,lpapp043,broker-adap-LBA-MT-GRP2-S1,LBA-MT-GRP2-S1,,10.10.112.142,12480,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp043,orders-adap-direct-Wl6,LOA-WL6,,10.10.112.142,11680,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp044,Adminapiserver,,,,,,,Up,0.3.1-snapshot:2024090510-505351a
+lon-prod,lpapp044,broker-adap-LBA-MT-GRP2-S2,LBA-MT-GRP2-S2,,10.10.112.143,12480,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp044,Consul,,,,,,Up,
+lon-prod,lpapp044,Dockers,,,,,,RUNNING,
+lon-prod,lpapp044,Kong,,,,8001,,Up,2.0.4:1.1.0
+lon-prod,lpapp044,Konga,,,,1337,,Up,konga:0.14.9
+lon-prod,lpapp044,Nginx,,,,,,RUNNING,
+lon-prod,lpapp044,postgres,,,,,,,
+lon-prod,lpapp044,postgres,,,,5432,,Up,9.6
+lon-prod,lpapp044,Unifiedui,,,,8084,,Up,1.5.2:202508151836-14b20b3
+lon-prod,lpapp045,orders-adap-direct-Retail1,LOA-Retail1,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp045,orders-adap-direct-SGBRIDGEOA,LOA-GATEWAY,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp046,broker-adap-LBA-MT-GRP3-S1,LBA-MT-GRP3-S1,,10.10.112.145,12480,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp046,orders-adap-direct-Retail2,LOA-Retail2,,10.10.112.145,11680,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp047,broker-adap-LBA-MT-GRP3-S4,LBA-MT-GRP3-S4,,,12280,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp047,ems-V4-EMS-GRP1-S1,V4-EMS-GRP1-S1,,,12691,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp047,orders-adap-direct-Retail3,LOA-Retail3,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp048,aeron,,,,,,RUNNING,
+lon-prod,lpapp048,LUA-GRP1-S2(XML1090A|XML1220A|MLSMBCA|MLSMBCB|MLSMBCC|XML1390L|LANZA|XML31060L|XML31060K),,,,8896,,RUNNING,uadap - 4.5.1.12.1
+lon-prod,lpapp048,LUA-GRP2-S5(XML2770A|XML2030B|XML11200A|MLINFNXA|XML1130L|XML31060I|XML31060J|MLBROCE|MLBROCF|MLBROCG|MLBROCH|XML31060M|XML31060N),,,,9025,,RUNNING,4.5.1.19
+lon-prod,lpapp048,LUA-GRP3-S1(XML31090A|MLCITIC|XML1140A|XML1040E),,,,9022,,RUNNING,uadap - 4.5.1.5
+lon-prod,lpapp049,LUADAP29(ELKRKNZ),,,10.10.112.82,8897,,RUNNING,uadap - 1.4.34.ccx
+lon-prod,lpapp049,LUA-GRP4-S3(UNICBBG|BBGRBIV|BBGRBRB),,,10.10.112.82,9022,,RUNNING,4.5.1.20
+lon-prod,lpapp049,LUA-GRP5-S1(KUCOINA|DVCHAINA|ELKRKNA|ELBFLRA|ELGMNIA|ELBNCEZ),,,10.10.112.82,8896,,RUNNING,uadap - 1.4.31.ccx
+lon-prod,lpapp050,broker-adap-LBA-MT-MDGRP-S3,LBA-MT-MDGRP-S3,,10.10.112.83,12280,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp050,broker-adap-LUBAMT11,LBA-MT-GRP1-S11,,10.10.112.83,12480,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp053,broker-adap-LBA-MT-GRP1-S12,LBA-MT-GRP1-S12,,,12480,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp054,mdf-OCXLV4MDF3,,,,,,RUNNING,mdf - 1.5.3.1
+lon-prod,lpapp055,aeron,,,,,,RUNNING,
+lon-prod,lpapp055,LUA-GRP2-S1(MLCGSA|XML3350L|XML2970E|LVTFXB|MLYKKA|XML2940D|MLBNYA|MLBNYB|MLBNYC|MLBNYD|MLBNYE|MLBNYF|XML2170J|XML5770C|XML5770D|XML5770E|XML5770F),,,,8896,,RUNNING,uadap - 4.5.1.9
+lon-prod,lpapp056,LUADAP43(XML21180A|XML3350B|XML5770A|XML2810A|XML2810B|XML2950A|XML2970A|XML5770B|XML1370C|XML1370I|XML21170A),,,10.10.112.89,9025,,RUNNING,uadap - 4.5.0.95
+lon-prod,lpapp056,LUA-GRP10-S1(XML2170F|XML1130T|XML2800F|XML1190F|MLEVGFXA|XML1130M|XML1410B|XML1410E|XML1190G|XML1410S|XML1410Q|XML1130N|MLSUCDC|MLANZE|XML31060H),,,10.10.112.89,9022,,RUNNING,uadap - 4.5.1.19
+lon-prod,lpapp057,qemu-kvm,,,,,,RUNNING,
+lon-prod,lpapp058,aeron,,,,,,RUNNING,
+lon-prod,lpapp058,LUA-GRP1-S7(XML2920B|XML1390J|XML1390O|XML1390Q|XML1390R|XML1390T|XML1390H|XML1390A|XML1390C|XML1390E|MLMFPD|MLMFPE|MLEUNXTA|XML11200C|MLEUNXTB),,,,9025,,RUNNING,uadap - 4.5.1.12.1
+lon-prod,lpapp058,LUA-GRP6-S1(XCLSFCLLLPZ|MLBPIB1L|MLSFXB1L|MLTrueFXFBLB1L|MLTestADMPROB1L|XML1390N|XCL91240LLPV|TestBOAPTMLLPV|TestCITIPTMLLPV),,,,8896,,RUNNING,4.5.1.19
+lon-prod,lpapp059,Dockers,,,,,,RUNNING,
+lon-prod,lpapp059,Integralsetupapi,,,,,8091,,Up,3.2.0:20250509-0113-32b41af
+lon-prod,lpapp059,MongoD,,,,,,RUNNING,
+lon-prod,lpapp059,MySQL,,,,,,RUNNING,
+lon-prod,lpapp059,Nginx,,,,,,RUNNING,
+lon-prod,lpapp059,orders-adap-direct-TESTOA,LOA-TESTOAJENKINS,,10.10.112.101,11680,,NOT RUNNING,usrv - 7.1.65
+lon-prod,lpapp059,RabbitMQ,,,,,,RUNNING,
+lon-prod,lpapp060,orders-adap-direct-MINT2,LOA-MINT2,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp060,report-server,,,,11680,,RUNNING,
+lon-prod,lpapp061,orders-adap-direct-LSS1,LOA-SS1,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp061,uig,,,,10180,,RUNNING,uig - 1.8.7
+lon-prod,lpapp063,broker-adap-LBA-MT-GRP1-S13,LBA-MT-GRP1-S13,,,12480,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp063,broker-adap-LBA-MT-GRP3-S3,LBA-MT-GRP3-S3,,,12280,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp063,riskmanager-LDNRM-GRP2-S1,,,,15580,,NOT RUNNING,
+lon-prod,lpapp064,HAProxy,,,,,,RUNNING,
+lon-prod,lpapp066,orders-adap-direct-MARKETMAKER2,LOA-MM2,,10.10.112.108,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp066,riskmanager-LDNCRM-G1-S1,,,10.10.112.108,8080,,RUNNING,
+lon-prod,lpapp067,orders-adap-direct-Retail4,LOA-Retail4,,,11681,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp067,orders-adap-direct-Wl5,LOA-WL5,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp068,broker-adap-LBA-MT-GRP3-S2,LBA-MT-GRP3-S2,,,12480,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp069,broker-adap-LBA-MT-MDGRP-S1,LBA-MT-MDGRP-S1,,,12480,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp070,broker-adap-LBA-MT-MDGRP-S2,LBA-MT-MDGRP-S2,,,12480,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpapp070,gridmon,LDN-GM2,,,9680,,RUNNING,grdmon - 7.1.77.2025.10
+lon-prod,lpapp071,HAProxy,,,,,,RUNNING,
+lon-prod,lpapp071,orders-adap-direct-LADMIN3,LOA-ADMIN3,,,8080,,RUNNING,usrv - 7.1.77.2025.10.3
+lon-prod,lpclob01,aeron,,,,,,RUNNING,
+lon-prod,lpclob01,rex,LClobVS1,,,,,RUNNING,rex - 2.3.1.6
+lon-prod,lpclob02,aeron,,,,,,RUNNING,
+lon-prod,lpclob02,rex,LClobVS3,,,,,RUNNING,rex - 2.3.1.6
+lon-prod,lpfxianldb1,Oracle,,,,,,RUNNING,
+lon-prod,lpfxianldb1,report-server,,,,,,RUNNING,
+lon-prod,lpfxidb1,Oracle,,,,,,RUNNING,
+lon-prod,lpfxinystdb1,Oracle,,,,,,RUNNING,
+lon-prod,lpfxistdb1,MongoD,,,,,,RUNNING,
+lon-prod,lpfxistdb1,Oracle,,,,,,RUNNING,
+lon-prod,lpfxistdb2,MongoD,,,,,,RUNNING,
+lon-prod,lpfxistdb2,Oracle,,,,,,RUNNING,
+lon-prod,lpgm001,gridmon,LDN-GM1,,10.10.112.121,9680,,RUNNING,grdmon - 7.1.77.2025.10
+lon-prod,lpgm001,MongoD,,,,,,RUNNING,
+lon-prod,lpgm001,MongoS,,,,,,RUNNING,
+lon-prod,lpgm001,rds,,,10.10.112.121,9080,,RUNNING,rds - 1.4.4
+lon-prod,lpgm002,MongoD,,,,,,RUNNING,
+lon-prod,lpgm002,MongoS,,,,,,RUNNING,
+lon-prod,lpgm002,orders-adap-direct-Wl1,LOA-Wl1,,10.10.112.179,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-prod,lpgm002,rds,,,10.10.112.179,9080,,RUNNING,rds - 1.4.4
+lon-prod,lpmdg1,mdg-LMDGVS1,,,,,,RUNNING,mdg - 1.6.0
+lon-prod,lpmdg1,mdg-LMDGVS7,,,,,,RUNNING,mdg - 1.6.0
+lon-prod,lpmdg2,mdg-LMDGVS2,,,,,,RUNNING,mdg - 1.6.0
+lon-prod,lpmdg2,mdg-LMDGVS4,,,,,,RUNNING,mdg - 1.6.0
+lon-prod,lpmis001,mongo-mis-rfq-bridge,,,,,,RUNNING,mongotoetl - 1.3.0
+lon-prod,lpmis001,Oracle,,,,,,RUNNING,
+lon-prod,lpmis001,report-server,,,,,,RUNNING,
+lon-prod,lpmis002,LUA-GRP4-S1(BBGBCEE|BBGRAIF|BBGCEBA|BBGRBZH|BBGBATCHRBIV|BBGBDL|BBGBATCHBDL|BBGOTPX|BBGOTPH|REACTIVEA|BBGMCB|BBGADCB),,,,9022,,RUNNING,uadap - 4.5.1.17
+lon-prod,lpmis002,Oracle,,,,,,RUNNING,
+lon-prod,lpmis002,report-server,,,,,,RUNNING,
+lon-prod,lpmongo001,MongoD,,,,,,RUNNING,
+lon-prod,lpmongo002,MongoD,,,,,,RUNNING,
+lon-prod,lpmongo003,MongoD,,,,,,RUNNING,
+lon-prod,lpmongo004,MongoD,,,,,,RUNNING,
+lon-prod,lpmongo004,MySQL,,,,,,RUNNING,
+lon-prod,lpmongo005,MongoD,,,,,,RUNNING,
+lon-prod,lpmq001,IBM MQ,,,,,,RUNNING,
+lon-prod,lpnyanldb1,Oracle,,,,,,RUNNING,
+lon-prod,lpnyanldb1,report-server,,,,,,RUNNING,
+lon-prod,lprabbit001,HAProxy,,,,,,RUNNING,
+lon-prod,lprabbit001,MongoD,,,,,,RUNNING,
+lon-prod,lprabbit001,MongoS,,,,,,RUNNING,
+lon-prod,lprabbit001,RabbitMQ,,,,,,RUNNING,
+lon-prod,lprabbit002,HAProxy,,,,,,RUNNING,
+lon-prod,lprabbit002,MongoD,,,,,,RUNNING,
+lon-prod,lprabbit002,MongoS,,,,,,RUNNING,
+lon-prod,lprabbit002,RabbitMQ,,,,,,RUNNING,
+lon-prod,lpsog01,aeron,,,,,,RUNNING,
+lon-prod,lpsog01,gateway-SOG1,LSOG1,,,,,RUNNING,gateway - 2.1.2.2
+lon-prod,lpsog02,aeron,,,,,,RUNNING,
+lon-prod,lpsog02,gateway-SOG2,LSOG02,,,,,RUNNING,gateway - 2.1.2.2
+lon-prod,lpsog03,aeron,,,,,,RUNNING,
+lon-prod,lpsog03,gateway-SOG3,LSOG03,,,,,RUNNING,gateway - 2.1.2.2
+lon-prod,lpsonic001,SonicMQ,,,,,,RUNNING,

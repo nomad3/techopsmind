@@ -1,0 +1,132 @@
+version: '3.8'
+
+# OpsMind UAT Environment
+# Deploy with: docker-compose -f docker-compose.uat.yml --env-file .env.uat -p opsmind-uat up -d
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: opsmind-uat-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./opsmind:/app/opsmind:ro
+      - ./integral_sre:/app/integral_sre:ro
+      - ./core:/app/core:ro
+      - ./plugins:/app/plugins:ro
+      - ./docs:/app/docs:ro
+      - ./config:/app/config:ro
+      - backend-data-uat:/app/data
+    environment:
+      - PYTHONUNBUFFERED=1
+      - ENVIRONMENT=uat
+      - ALLOWED_ORIGINS=${ALLOWED_ORIGINS:-https://uat.opsmind.com,http://localhost:5173}
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - CONFLUENCE_URL=${CONFLUENCE_URL}
+      - CONFLUENCE_USER=${CONFLUENCE_USER}
+      - CONFLUENCE_TOKEN=${CONFLUENCE_TOKEN}
+      - SLACK_BOT_TOKEN=${SLACK_BOT_TOKEN}
+      - SLACK_ALERT_CHANNEL_ID=${SLACK_ALERT_CHANNEL_ID}
+      - SLACK_OPS_CHANNEL_ID=${SLACK_OPS_CHANNEL_ID}
+      - PROMETHEUS_URL=${PROMETHEUS_URL}
+      - PROMETHEUS_LD4_URL=${PROMETHEUS_LD4_URL}
+      - PROMETHEUS_TY3_URL=${PROMETHEUS_TY3_URL}
+      - PROMETHEUS_SG_URL=${PROMETHEUS_SG_URL}
+      - PROMETHEUS_UAT_URL=${PROMETHEUS_UAT_URL}
+      - SSH_GATEWAY_HOST=${SSH_GATEWAY_HOST}
+      - SSH_GATEWAY_PORT=${SSH_GATEWAY_PORT}
+      - SSH_GATEWAY_USER=${SSH_GATEWAY_USER}
+      - SSH_GATEWAY_PASSWORD=${SSH_GATEWAY_PASSWORD}
+      - USE_SSH_MONITORING=${USE_SSH_MONITORING}
+      - DATABRICKS_HOST=${DATABRICKS_HOST}
+      - DATABRICKS_TOKEN=${DATABRICKS_TOKEN}
+      - DATABRICKS_HTTP_PATH=${DATABRICKS_HTTP_PATH}
+      - LOG_LEVEL=${LOG_LEVEL:-DEBUG}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    networks:
+      - opsmind-uat-network
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "5"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        - VITE_API_BASE_URL=${VITE_API_BASE_URL:-https://uat.opsmind.com}
+    container_name: opsmind-uat-frontend
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - opsmind-uat-network
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "5"
+
+  nginx:
+    image: nginx:alpine
+    container_name: opsmind-uat-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx/conf.d:/etc/nginx/conf.d:ro
+      - certbot-data-uat:/var/www/certbot:ro
+      - certbot-conf-uat:/etc/letsencrypt:ro
+      - nginx-cache-uat:/var/cache/nginx
+    depends_on:
+      - backend
+      - frontend
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    networks:
+      - opsmind-uat-network
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "5"
+
+  certbot:
+    image: certbot/certbot
+    container_name: opsmind-uat-certbot
+    volumes:
+      - certbot-data-uat:/var/www/certbot
+      - certbot-conf-uat:/etc/letsencrypt
+    entrypoint: "/bin/sh -c 'trap exit TERM; while :; do certbot renew; sleep 12h & wait $${!}; done;'"
+    networks:
+      - opsmind-uat-network
+
+volumes:
+  backend-data-uat:
+    driver: local
+  certbot-data-uat:
+    driver: local
+  certbot-conf-uat:
+    driver: local
+  nginx-cache-uat:
+    driver: local
+
+networks:
+  opsmind-uat-network:
+    driver: bridge

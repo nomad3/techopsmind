@@ -1,0 +1,57 @@
+
+lon-dr,drapp001,orders-adap-direct-AdminOA5,AdminOA5,,10.10.116.22,12681,,RUNNING,usrv - 7.1.77.2025.10
+lon-dr,drapp001,SonicMQ,,,,,,RUNNING,
+lon-dr,drapp001,txnserver,TXNSERVER4,,10.10.116.22,8080,,RUNNING,usrv - 7.1.77.2025.10
+lon-dr,drapp001,uadap-DRUADAP1(NONE),,,10.10.116.22,8895,,RUNNING,uadap - 4.5.0.17
+lon-dr,drapp002,orders-adap-direct-SS3,OA-SS3,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+lon-dr,drapp002,rds,,,,9080,,RUNNING,rds - 1.4.2
+lon-dr,drapp003,broker-adap-BA-MT-GRP5-DR1,BA-MT-GRP5-DR1,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+lon-dr,drapp003,orders-adap-direct-OADRMASFXI,OADRMASFXI,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-dr,drapp003,uig,,,,10180,,RUNNING,uig - 1.7.1
+lon-dr,drapp004,gridmon,GM6,,,9680,,RUNNING,grdmon - 7.1.77.2025.10
+lon-dr,drapp004,orders-adap-direct-CAS3,OA-CAS3,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-dr,drapp004,orders-adap-direct-EMS-GRP1-DR1,EMS-GRP1-DR1,,,11680,,RUNNING,usrv - 7.1.65
+lon-dr,drapp004,positions,,,,9080,,NOT RUNNING,positions - 1.2.7
+lon-dr,drapp005,broker-adap-BA-MT-GRP1-DR1,BA-MT-GRP1-DR1,,fe80::1aa9:9bff:feb7:b2b5,15580,,RUNNING,usrv - 7.1.77.2025.10
+lon-dr,drapp005,orders-adap-direct-OA-DR1,OA-DR1,,fe80::1aa9:9bff:feb7:b2b5,11880,,RUNNING,usrv - 7.1.77.2025.10
+lon-dr,drapp006,demobank-adap,DemoBank-DR,,fe80::1aa9:9bff:feb7:b29b,15880,,NOT RUNNING,demobank-adap 2.9 - HEAD
+lon-dr,drapp006,orders-adap-direct-NotificationOA3,Notification-OA3,,fe80::1aa9:9bff:feb7:b29b,11880,,NOT RUNNING,usrv - 7.1.60
+lon-dr,drapp006,ratebridge-rec-LDNDR,,,,11880,,NOT RUNNING,ratebridge - 2.1
+lon-dr,drapp007,Consul,,,,,,Up,
+lon-dr,drapp007,Dockers,,,,,,RUNNING,
+lon-dr,drapp007,orders-adap-direct-NotificationOA7,NS7,,fe80::1aa9:9bff:feb7:b2a8,11880,,NOT RUNNING,usrv - 7.1.60
+lon-dr,drapp007,uadap-UADAP79(NONE),,,fe80::1aa9:9bff:feb7:b2a8,8921,,RUNNING,uadap - 4.3.82.1
+lon-dr,drapp007,uig,,,fe80::1aa9:9bff:feb7:b2a8,10180,,NOT RUNNING,uig - 1.4.3
+lon-dr,drapp008,HAProxy,,,,,,RUNNING,
+lon-dr,drapp008,risk-management-GRP1-S1,RM-GRP1-S1,,64.74.253.163,15580,,NOT RUNNING,usrv - 7.1.29
+lon-dr,drapp008,risk-management-WS-S2,,,64.74.253.163,15580,,NOT RUNNING,usrv - 7.1.28.1
+lon-dr,drapp008,UADAP45(FXALL-WFNA-ADP|FXALLESP2-WFNA|FXALLESP3-WFNA|FXALL-CaceisLux|FXALL-PICT),,,64.74.253.163,8895,,NOT RUNNING,uadap - 4.3.1
+lon-dr,drdwdb1,Oracle,,,,,,RUNNING,
+lon-dr,drdwdb1,report-server,,,,,,RUNNING,
+lon-dr,drfxisoin1,Dockers,,,,,,RUNNING,
+lon-dr,drfxisoin1,Kong,,,,8001,,Up,2.0.4:1.1.0
+lon-dr,drfxisoin1,Konga,,,,1337,,Up,konga:0.14.9
+lon-dr,drfxisoin1,Nginx,,,,,,RUNNING,
+lon-dr,drfxisoin1,postgres,,,,,,,
+lon-dr,drfxisoin1,postgres,,,,5432,,Up,9.6
+lon-dr,drfxisoin1,SonicMQ,,,,,,NOT RUNNING,
+lon-dr,drfxisoin1,SonicMQ,,,,,,RUNNING,
+lon-dr,drinfra2,MySQL,,,,,,RUNNING,
+lon-dr,drinfra2,Zookeeper,,,,,,RUNNING,
+lon-dr,drinfra3,orders-adap-direct-NotificationOA2,Notification-OA2,,fe80::1aa9:9bff:feb7:b281,11880,,NOT RUNNING,usrv - 7.1.60
+lon-dr,drinfra3,Zookeeper,,,,,,RUNNING,
+lon-dr,drinfra4,MySQL,,,,,,RUNNING,
+lon-dr,drinfra4,Nginx,,,,,,RUNNING,
+lon-dr,drinfra4,ReactBrands,,,,,,NOT RUNNING,
+lon-dr,drmongorep001,MongoConfig,,,,,,RUNNING,
+lon-dr,drmongorep001,MongoD,,,,,,RUNNING,
+lon-dr,drmongorep001,MongoS,,,,,,RUNNING,
+lon-dr,drmongorep002,MongoD,,,,,,RUNNING,
+lon-dr,drmongorep002,MongoS,,,,,,RUNNING,
+lon-dr,drmongorep003,MongoD,,,,,,RUNNING,
+lon-dr,drmongorep003,MongoS,,,,,,RUNNING,
+lon-dr,drrabbit001,HAProxy,,,,,,RUNNING,
+lon-dr,drrabbit001,RabbitMQ,,,,,,RUNNING,
+Try ‘wget --help’ for more options.
+Usage: wget [OPTION]... [URL]...
+wget: missing URL

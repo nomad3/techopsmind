@@ -1,0 +1,58 @@
+# OpsMind Development Configuration
+
+name: "opsmind-server"
+version: "1.0.0"
+environment: "development"
+
+# Prometheus configuration
+prometheus:
+  url: "${PROMETHEUS_URL}"
+  timeout: 10
+  regions:
+    NY: "${PROMETHEUS_NY4_URL}"
+    LDN: "${PROMETHEUS_LD4_URL}"
+    TYO: "${PROMETHEUS_TY3_URL}"
+    SG: "${PROMETHEUS_SG_URL}"
+    UAT: "${PROMETHEUS_UAT_URL}"
+
+# SSH configuration (optional)
+ssh:
+  gateway_host: "${SSH_GATEWAY_HOST}"
+  gateway_port: 2222
+  gateway_user: "${SSH_GATEWAY_USER}"
+  use_ssh_keys: false
+  timeout: 30
+
+# Vector store configuration
+vector_store:
+  persist_directory: "opsmind/data/knowledge_base"
+  embedding_model: "all-MiniLM-L6-v2"
+  batch_size: 100
+
+# Resource limits
+resource_limits:
+  memory_mb: 2000
+  max_connections: 100
+  max_requests_per_minute: 1000
+
+# Security configuration
+security:
+  enable_api_key_auth: false
+  api_keys: []
+  enable_audit_log: true
+  audit_log_path: "logs/audit.log"
+
+# Plugin configuration
+plugins:
+  enabled:
+    - integral
+    - datalake
+  plugins_dir: "plugins"
+  auto_discover: false
+
+# Auto-ingestion configuration
+auto_ingestion:
+  enabled: true
+  interval_hours: 1
+  slack_lookback_hours: 2
+  confluence_daily: true

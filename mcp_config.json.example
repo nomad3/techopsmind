@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "integral-sre": {
+      "command": "poetry",
+      "args": [
+        "run",
+        "integral-sre-server"
+      ],
+      "cwd": "/path/to/techopsmind",
+      "env": {
+        "PYTHONPATH": "/path/to/techopsmind"
+      }
+    }
+  }
+}

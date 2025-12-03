@@ -1,0 +1,103 @@
+version: '3.8'
+
+# OpsMind MCP Server - Production Deployment
+# Target: mvfxiadp45 (UAT) and production servers
+# Access: Gemini CLI via docker exec (stdio MCP protocol)
+
+services:
+  opsmind-mcp:
+    build:
+      context: .
+      dockerfile: Dockerfile.mcp
+    container_name: opsmind-mcp
+
+    # No ports exposed - stdio only via docker exec
+    # ports: []
+
+    # Mount data from host filesystem
+    volumes:
+      # Data directory (read-write for auto-ingestion)
+      - /integral/apps/opsmind/data:/app/integral_sre/data
+
+      # Config (optional, falls back to env vars)
+      - /integral/apps/opsmind/config:/app/config:ro
+
+      # Logs
+      - /integral/apps/opsmind/logs:/app/logs
+
+    # Environment variables
+    environment:
+      - PYTHONUNBUFFERED=1
+
+      # AI/Analysis
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+
+      # Confluence Integration
+      - CONFLUENCE_URL=${CONFLUENCE_URL:-https://integraldev.atlassian.net}
+      - CONFLUENCE_USER=${CONFLUENCE_USER}
+      - CONFLUENCE_TOKEN=${CONFLUENCE_TOKEN}
+
+      # Slack Integration
+      - SLACK_BOT_TOKEN=${SLACK_BOT_TOKEN}
+      - SLACK_ALERT_CHANNEL_ID=${SLACK_ALERT_CHANNEL_ID:-C08BZB7T75Y}
+      - SLACK_OPS_CHANNEL_ID=${SLACK_OPS_CHANNEL_ID:-C04TYT1R9UN}
+
+      # Prometheus Monitoring (Regional)
+      - PROMETHEUS_URL=${PROMETHEUS_URL}
+      - PROMETHEUS_LD4_URL=${PROMETHEUS_LD4_URL}
+      - PROMETHEUS_TY3_URL=${PROMETHEUS_TY3_URL}
+      - PROMETHEUS_SG_URL=${PROMETHEUS_SG_URL}
+      - PROMETHEUS_UAT_URL=${PROMETHEUS_UAT_URL}
+
+      # SSH Multi-Hop (for remote command execution)
+      - SSH_GATEWAY_HOST=${SSH_GATEWAY_HOST}
+      - SSH_GATEWAY_PORT=${SSH_GATEWAY_PORT}
+      - SSH_GATEWAY_USER=${SSH_GATEWAY_USER}
+      - SSH_GATEWAY_PASSWORD=${SSH_GATEWAY_PASSWORD}
+      - USE_SSH_MONITORING=${USE_SSH_MONITORING:-true}
+
+      # OpsGenie (Optional)
+      - OPSGENIE_API_KEY=${OPSGENIE_API_KEY}
+
+      # Auto-Ingestion
+      - ENABLE_HOURLY_INGESTION=${ENABLE_HOURLY_INGESTION:-true}
+
+      # Plugin Configuration
+      - ENABLED_PLUGINS=${ENABLED_PLUGINS:-integral}
+
+    # Resource limits (prevent runaway memory usage)
+    deploy:
+      resources:
+        limits:
+          cpus: '4'
+          memory: 6G
+        reservations:
+          cpus: '2'
+          memory: 2G
+
+    # Restart policy for production reliability
+    restart: unless-stopped
+
+    # Health check (memory usage monitoring)
+    healthcheck:
+      test: ["CMD", "python", "-c", "from opsmind.resource_monitor import get_resource_monitor; m = get_resource_monitor(); exit(0 if m.get_stats()['memory_mb'] < 2000 else 1)"]
+      interval: 60s
+      timeout: 10s
+      retries: 3
+      start_period: 120s
+
+    # Logging configuration
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "5"
+
+    # Network (bridge for future services)
+    networks:
+      - opsmind-network
+
+networks:
+  opsmind-network:
+    driver: bridge
+    name: opsmind-network

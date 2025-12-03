@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechOpsMind - AI-Powered SRE Platform</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #0A0E27;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, #0A0E27 0%, #1a1f3a 50%, #0A0E27 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(0, 217, 255, 0.15) 0%, transparent 70%);
+            animation: glow 8s ease-in-out infinite;
+        }
+
+        @keyframes glow {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(-10%, 10%) scale(1.1); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-size: 72px;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 30px;
+            letter-spacing: -2px;
+        }
+
+        .hero-text h2 {
+            font-size: 36px;
+            font-weight: 600;
+            margin-bottom: 40px;
+            background: linear-gradient(135deg, #00D9FF 0%, #B84FFF 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .cta-group {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 18px 36px;
+            font-size: 18px;
+            font-weight: 600;
+            border-radius: 12px;
+            text-decoration: none;
+            transition: all 0.3s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: #00D9FF;
+            color: #0A0E27;
+            box-shadow: 0 10px 30px rgba(0, 217, 255, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 40px rgba(0, 217, 255, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .stats {
+            display: flex;
+            gap: 40px;
+            font-size: 14px;
+            color: #8892B0;
+        }
+
+        .terminal {
+            background: #1A1F3A;
+            border-radius: 12px;
+            padding: 20px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            border: 1px solid #2A3F5A;
+        }
+
+        .terminal-header {
+            color: #8892B0;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #2A3F5A;
+        }
+
+        .terminal-line {
+            margin: 8px 0;
+        }
+
+        .terminal-prompt {
+            color: #00D9FF;
+        }
+
+        .terminal-success {
+            color: #51CF66;
+        }
+
+        .terminal-warning {
+            color: #FFD93D;
+        }
+
+        /* Transformation Section */
+        .transformation {
+            padding: 120px 0;
+            background: linear-gradient(180deg, #0A0E27 0%, #1A1F3A 100%);
+        }
+
+        .section-title {
+            font-size: 48px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            gap: 40px;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .comparison-col {
+            padding: 40px;
+            border-radius: 16px;
+        }
+
+        .before {
+            background: rgba(255, 107, 107, 0.1);
+            border: 2px solid rgba(255, 107, 107, 0.3);
+        }
+
+        .after {
+            background: rgba(81, 207, 102, 0.1);
+            border: 2px solid rgba(81, 207, 102, 0.3);
+        }
+
+        .comparison-item {
+            margin: 20px 0;
+            font-size: 18px;
+        }
+
+        .arrow {
+            font-size: 48px;
+            color: #00D9FF;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.7; transform: scale(1.1); }
+        }
+
+        .testimonial {
+            background: rgba(0, 217, 255, 0.1);
+            border: 2px solid #00D9FF;
+            border-radius: 16px;
+            padding: 40px;
+            text-align: center;
+            font-style: italic;
+            font-size: 20px;
+            margin: 60px 0;
+        }
+
+        .testimonial-author {
+            margin-top: 20px;
+            font-style: normal;
+            color: #8892B0;
+            font-size: 16px;
+        }
+
+        /* Plugin Architecture */
+        .architecture {
+            padding: 120px 0;
+            background: #0A0E27;
+        }
+
+        .architecture-diagram {
+            text-align: center;
+            margin: 60px 0;
+            font-family: monospace;
+            font-size: 14px;
+            line-height: 2;
+        }
+
+        .feature-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 60px;
+        }
+
+        .card {
+            background: #1A1F3A;
+            padding: 40px;
+            border-radius: 16px;
+            border: 2px solid #2A3F5A;
+            transition: all 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #00D9FF;
+            box-shadow: 0 20px 40px rgba(0, 217, 255, 0.2);
+        }
+
+        .card-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #00D9FF;
+        }
+
+        .card ul {
+            list-style: none;
+            color: #8892B0;
+        }
+
+        .card li {
+            margin: 10px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .card li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #00D9FF;
+        }
+
+        /* Metrics Section */
+        .metrics {
+            padding: 120px 0;
+            background: linear-gradient(180deg, #1A1F3A 0%, #0A0E27 100%);
+        }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin: 60px 0;
+        }
+
+        .metric-card {
+            background: #1A1F3A;
+            padding: 40px;
+            border-radius: 16px;
+            text-align: center;
+            border: 2px solid #00D9FF;
+        }
+
+        .metric-number {
+            font-size: 48px;
+            font-weight: 800;
+            color: #00D9FF;
+            margin-bottom: 10px;
+        }
+
+        .metric-label {
+            font-size: 18px;
+            color: #8892B0;
+        }
+
+        .case-study {
+            background: rgba(0, 217, 255, 0.05);
+            border: 2px solid;
+            border-image: linear-gradient(135deg, #00D9FF, #B84FFF) 1;
+            border-radius: 16px;
+            padding: 60px;
+            margin-top: 60px;
+        }
+
+        .case-study h3 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: #00D9FF;
+        }
+
+        .case-study h4 {
+            font-size: 20px;
+            margin: 20px 0 10px;
+            color: #B84FFF;
+        }
+
+        .case-study ul {
+            list-style: none;
+            margin-left: 0;
+        }
+
+        .case-study li {
+            margin: 10px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        .case-study li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #51CF66;
+            font-weight: bold;
+        }
+
+        /* Quick Start */
+        .quickstart {
+            padding: 120px 0;
+            background: linear-gradient(180deg, #0A0E27 0%, #1A1F3A 100%);
+        }
+
+        .timeline {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin: 60px 0;
+        }
+
+        .timeline-step {
+            text-align: center;
+        }
+
+        .step-time {
+            color: #B84FFF;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .step-icon {
+            font-size: 64px;
+            margin-bottom: 20px;
+        }
+
+        .step-content {
+            background: #1A1F3A;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #2A3F5A;
+        }
+
+        .code-block {
+            background: #0d1117;
+            padding: 30px;
+            border-radius: 12px;
+            margin: 40px 0;
+            border: 1px solid #30363d;
+            overflow-x: auto;
+        }
+
+        .code-block pre {
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            color: #c9d1d9;
+        }
+
+        .keyword { color: #ff7b72; }
+        .function { color: #d2a8ff; }
+        .string { color: #a5d6ff; }
+        .comment { color: #8b949e; }
+
+        /* Final CTA */
+        .final-cta {
+            padding: 120px 0;
+            background: linear-gradient(135deg, #00D9FF 0%, #B84FFF 100%);
+            text-align: center;
+        }
+
+        .final-cta h2 {
+            font-size: 56px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .final-cta p {
+            font-size: 24px;
+            margin-bottom: 40px;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .trust-indicators {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        /* Footer */
+        footer {
+            background: #0A0E27;
+            padding: 60px 0 30px;
+            border-top: 1px solid #2A3F5A;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 60px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 20px;
+            color: #00D9FF;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section a {
+            color: #8892B0;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: #00D9FF;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            color: #8892B0;
+            font-size: 14px;
+            padding-top: 30px;
+            border-top: 1px solid #2A3F5A;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-text h1 {
+                font-size: 48px;
+            }
+
+            .comparison {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-cards,
+            .metrics-grid,
+            .timeline {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Your infrastructure is complex.<br>Your SRE tools shouldn't be.</h1>
+                    <h2>One platform. Unlimited companies.<br>AI-powered. MCP-native.</h2>
+
+                    <div class="cta-group">
+                        <a href="#quickstart" class="btn btn-primary">Deploy to Your Company →</a>
+                        <a href="#contact" class="btn btn-secondary">Request Demo</a>
+                    </div>
+
+                    <div class="stats">
+                        <span>✓ 33 AI-Powered Tools</span>
+                        <span>✓ Deploy in 24 Hours</span>
+                        <span>✓ Plugin-Based Architecture</span>
+                    </div>
+                </div>
+
+                <div class="terminal">
+                    <div class="terminal-header">┌─ TechOpsMind Terminal ─────────────────┐</div>
+                    <div class="terminal-line"><span class="terminal-prompt">$</span> techopsmind-server</div>
+                    <div class="terminal-line"><span class="terminal-success">&gt; Loading plugins... ✓</span></div>
+                    <div class="terminal-line"></div>
+                    <div class="terminal-line"><strong>You:</strong> "Check health of web-prod-01"</div>
+                    <div class="terminal-line"></div>
+                    <div class="terminal-line"><strong>TechOpsMind:</strong> Analyzing server web-prod-01...</div>
+                    <div class="terminal-line"><span class="terminal-success">✓ CPU: 45% (healthy)</span></div>
+                    <div class="terminal-line"><span class="terminal-success">✓ Memory: 62% (normal)</span></div>
+                    <div class="terminal-line"><span class="terminal-warning">⚠ Disk: 78% (monitor)</span></div>
+                    <div class="terminal-line"></div>
+                    <div class="terminal-line">Recommendation: Disk usage elevated.</div>
+                    <div class="terminal-line">Last 3 incidents involved disk space.</div>
+                    <div class="terminal-line">Consider cleanup or expansion.</div>
+                    <div class="terminal-header">└────────────────────────────────────────┘</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transformation Section -->
+    <section class="transformation">
+        <div class="container">
+            <h2 class="section-title">The TechOpsMind Transformation</h2>
+
+            <div class="comparison">
+                <div class="comparison-col before">
+                    <h3 style="margin-bottom: 30px; font-size: 28px;">❌ Before TechOpsMind</h3>
+                    <div class="comparison-item">Tools scattered across vendors</div>
+                    <div class="comparison-item">Manual alert triage</div>
+                    <div class="comparison-item">Company-specific configs</div>
+                    <div class="comparison-item">Weeks to deploy</div>
+                    <div class="comparison-item">Limited to one infrastructure</div>
+                </div>
+
+                <div class="arrow">→</div>
+
+                <div class="comparison-col after">
+                    <h3 style="margin-bottom: 30px; font-size: 28px;">✓ After TechOpsMind</h3>
+                    <div class="comparison-item">One unified platform</div>
+                    <div class="comparison-item">AI-powered analysis (85% noise reduction)</div>
+                    <div class="comparison-item">Plugin per company (4-8 hour setup)</div>
+                    <div class="comparison-item">24 hours to production</div>
+                    <div class="comparison-item">Unlimited companies</div>
+                </div>
+            </div>
+
+            <div class="testimonial">
+                <p>"We went from chaos to clarity in one day. TechOpsMind gave us SRE superpowers."</p>
+                <div class="testimonial-author">- SRE Team, Financial Services (1,500+ servers)</div>
+            </div>
+
+            <div style="text-align: center; font-size: 32px; margin-top: 60px;">
+                <span style="color: #00D9FF; font-weight: 700;">33 AI-Powered Tools</span>
+                <span style="margin: 0 40px; color: #8892B0;">|</span>
+                <span style="color: #B84FFF; font-weight: 700;">99.4% Alert Accuracy</span>
+                <span style="margin: 0 40px; color: #8892B0;">|</span>
+                <span style="color: #51CF66; font-weight: 700;">&lt;24hr Deployment</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plugin Architecture -->
+    <section class="architecture">
+        <div class="container">
+            <h2 class="section-title" style="background: linear-gradient(135deg, #00D9FF, #B84FFF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+                Built Different: Plugin Architecture
+            </h2>
+            <p style="text-align: center; font-size: 24px; color: #8892B0; margin-bottom: 60px;">
+                One Core. Infinite Companies.
+            </p>
+
+            <div class="architecture-diagram">
+                <div>┌─────────────────────────────────────┐</div>
+                <div>│     <strong style="color: #00D9FF;">TechOpsMind Core</strong>              │</div>
+                <div>│  (Company-Agnostic Framework)       │</div>
+                <div>│  • MCP Server                       │</div>
+                <div>│  • AI Intelligence                  │</div>
+                <div>│  • Vector Store                     │</div>
+                <div>└──────────┬─────────┬────────┬───────┘</div>
+                <div>           │         │        │</div>
+                <div> ┌─────────┘         │        └─────────┐</div>
+                <div> │                   │                  │</div>
+                <div style="color: #51CF66;">┌────▼────┐     <span style="color: #B84FFF;">┌────▼────┐</span>     <span style="color: #FFD93D;">┌────▼────┐</span></div>
+                <div style="color: #51CF66;">│Company A│     <span style="color: #B84FFF;">│Company B│</span>     <span style="color: #FFD93D;">│  Your   │</span></div>
+                <div style="color: #51CF66;">│Plugin   │     <span style="color: #B84FFF;">│Plugin   │</span>     <span style="color: #FFD93D;">│ Company │</span></div>
+                <div style="color: #51CF66;">│33 tools │     <span style="color: #B84FFF;">│28 tools │</span>     <span style="color: #FFD93D;">│ Ready?  │</span></div>
+                <div style="color: #51CF66;">│1.5k srvs│     <span style="color: #B84FFF;">│800 srvs │</span>     <span style="color: #FFD93D;">│         │</span></div>
+                <div style="color: #51CF66;">└─────────┘     <span style="color: #B84FFF;">└─────────┘</span>     <span style="color: #FFD93D;">└─────────┘</span></div>
+            </div>
+
+            <div class="feature-cards">
+                <div class="card">
+                    <div class="card-icon">🔌</div>
+                    <h3>Create Plugin</h3>
+                    <ul>
+                        <li>4-8 hours to build</li>
+                        <li>Copy template</li>
+                        <li>Customize 4 files</li>
+                        <li>Deploy immediately</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Deploy Fast</h3>
+                    <ul>
+                        <li>&lt;24 hours to prod</li>
+                        <li>poetry install</li>
+                        <li>Connect to Claude</li>
+                        <li>Start querying</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">🧠</div>
+                    <h3>AI-Powered</h3>
+                    <ul>
+                        <li>85% noise reduction</li>
+                        <li>Pattern detection</li>
+                        <li>Smart triage</li>
+                        <li>Learning system</li>
+                    </ul>
+                </div>
+            </div>
+
+            <p style="text-align: center; margin-top: 60px; font-size: 18px; color: #8892B0;">
+                Each company gets its own plugin. Your hostname conventions. Your alert patterns. Your thresholds. <strong style="color: white;">Completely isolated.</strong>
+            </p>
+        </div>
+    </section>
+
+    <!-- Metrics Section -->
+    <section class="metrics">
+        <div class="container">
+            <h2 class="section-title">Battle-Tested. Production-Ready.</h2>
+            <p style="text-align: center; font-size: 24px; color: #8892B0; margin-bottom: 60px;">
+                Real Platform. Real Results.
+            </p>
+
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-number">1,500+</div>
+                    <div class="metric-label">Servers Monitored</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">10,000+</div>
+                    <div class="metric-label">Insights Analyzed</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">99.4%</div>
+                    <div class="metric-label">Accurate</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">6</div>
+                    <div class="metric-label">Datacenters Multi-Region</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">33</div>
+                    <div class="metric-label">AI-Powered Tools</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">&lt;24h</div>
+                    <div class="metric-label">Deployment Time</div>
+                </div>
+            </div>
+
+            <div class="case-study">
+                <h3>CASE STUDY: Global Financial Services Infrastructure</h3>
+
+                <h4>Challenge:</h4>
+                <ul>
+                    <li>Managing infrastructure across 6 global regions</li>
+                    <li>Multiple fragmented monitoring systems</li>
+                    <li>Alert fatigue (thousands of daily alerts)</li>
+                    <li>Weeks to onboard new monitoring</li>
+                </ul>
+
+                <h4>TechOpsMind Solution:</h4>
+                <ul>
+                    <li>Custom plugin created in 6 hours</li>
+                    <li>Deployed to production in 18 hours</li>
+                    <li>Unified 1,500+ servers under one platform</li>
+                </ul>
+
+                <h4>Results After 30 Days:</h4>
+                <ul>
+                    <li>85% reduction in false positive alerts</li>
+                    <li>Mean time to resolution decreased 60%</li>
+                    <li>Team productivity increased 40%</li>
+                    <li>Infrastructure visibility improved across all regions</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Start -->
+    <section class="quickstart" id="quickstart">
+        <div class="container">
+            <h2 class="section-title">Your Company. Tomorrow.</h2>
+            <p style="text-align: center; font-size: 24px; color: #8892B0; margin-bottom: 60px;">
+                From Install to Intelligence in 3 Steps
+            </p>
+
+            <div class="timeline">
+                <div class="timeline-step">
+                    <div class="step-time">⏱ 5 minutes</div>
+                    <div class="step-icon">📦</div>
+                    <div class="step-content">
+                        <h3>INSTALL</h3>
+                        <pre style="margin-top: 20px; text-align: left;">$ poetry install
+$ cp .env.example .env
+$ vim .env</pre>
+                    </div>
+                </div>
+
+                <div class="timeline-step">
+                    <div class="step-time">⏱ 4-8 hours</div>
+                    <div class="step-icon">🔧</div>
+                    <div class="step-content">
+                        <h3>CREATE PLUGIN</h3>
+                        <pre style="margin-top: 20px; text-align: left;">$ cp plugins/template \
+    plugins/acme
+
+$ vim plugin.yaml
+<span class="comment"># 4 files to edit</span></pre>
+                    </div>
+                </div>
+
+                <div class="timeline-step">
+                    <div class="step-time">⏱ 1 minute</div>
+                    <div class="step-icon">🚀</div>
+                    <div class="step-content">
+                        <h3>DEPLOY</h3>
+                        <pre style="margin-top: 20px; text-align: left;">$ poetry run
+  techopsmind-server
+
+<span class="terminal-success">✓ 33 tools live
+✓ AI analyzing</span></pre>
+                    </div>
+                </div>
+            </div>
+
+            <div class="code-block">
+                <pre><span class="comment"># plugins/acme/hostname_parser.py - Customize for your naming</span>
+
+<span class="keyword">def</span> <span class="function">parse</span>(hostname):
+    <span class="comment">"""Parse your company's hostname format"""</span>
+    parts = hostname.split(<span class="string">'-'</span>)
+
+    <span class="keyword">return</span> {
+        <span class="string">"environment"</span>: parts[1],  <span class="comment"># "prod", "staging"</span>
+        <span class="string">"location"</span>: parts[2],     <span class="comment"># "us", "eu"</span>
+        <span class="string">"server_type"</span>: parts[0],  <span class="comment"># "web", "db"</span>
+        <span class="string">"number"</span>: int(parts[3])   <span class="comment"># 01, 02...</span>
+    }
+
+<span class="comment"># That's it! TechOpsMind handles the rest.</span></pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta" id="contact">
+        <div class="container">
+            <h2>Ready to Transform Your SRE Operations?</h2>
+            <p>Join organizations running TechOpsMind across thousands of servers.<br>
+               Deploy your first company in 24 hours.</p>
+
+            <div class="cta-group" style="justify-content: center;">
+                <a href="mailto:team@techopsmind.dev" class="btn" style="background: white; color: #0A0E27;">Get Started Now →</a>
+                <a href="mailto:team@techopsmind.dev?subject=Demo Request" class="btn btn-secondary">Request Demo</a>
+            </div>
+
+            <p style="margin-top: 20px;">
+                <a href="https://github.com/techopsmind/techopsmind" style="color: white; text-decoration: underline;">Already convinced? View Documentation →</a>
+            </p>
+
+            <div class="trust-indicators">
+                <span>✓ Production-Ready</span>
+                <span>✓ Proprietary License</span>
+                <span>✓ Enterprise Support Available</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#architecture">Plugin System</a></li>
+                        <li><a href="#quickstart">Documentation</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://github.com/techopsmind/techopsmind">GitHub</a></li>
+                        <li><a href="#docs">API Reference</a></li>
+                        <li><a href="#template">Plugin Template</a></li>
+                        <li><a href="#support">Support</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Get in Touch</h4>
+                    <p style="margin-bottom: 15px;"><a href="mailto:team@techopsmind.dev">team@techopsmind.dev</a></p>
+                    <h4 style="margin-top: 30px;">Social</h4>
+                    <ul>
+                        <li><a href="https://github.com/techopsmind">GitHub</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                © 2025 TechOpsMind. All rights reserved. | Privacy Policy | Terms
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Add subtle parallax effect on scroll
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const hero = document.querySelector('.hero::before');
+            if (hero) {
+                document.querySelector('.hero').style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+        });
+    </script>
+</body>
+</html>

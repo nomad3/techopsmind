@@ -1,0 +1,26 @@
+# Deployments Directory
+
+This directory stores deployment logs for audit and tracking purposes.
+
+## Log Naming Convention
+
+- UAT: `uat-YYYYMMDD-HHMMSS.log`
+- Production: `prod-YYYYMMDD-HHMMSS.log`
+
+## Log Contents
+
+Each log contains:
+- Deployment date/time
+- Git commit hash
+- Git branch
+- Deployer name
+- Duration
+- Status (SUCCESS/FAILED/ROLLBACK)
+- Issues encountered
+- Additional notes
+
+## Retention Policy
+
+- Keep all production deployment logs
+- Keep last 20 UAT deployment logs
+- Archive logs older than 90 days to `deployments/archive/`

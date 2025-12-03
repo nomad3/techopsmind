@@ -1,0 +1,212 @@
+sg-infrastructure,sgbackup,googleAuthService,,,,,,NOT RUNNING,
+sg-infrastructure,sgbackup,HAProxy,,,,,,RUNNING,
+sg-infrastructure,sgbackup,httpd,,,,,,RUNNING,
+sg-infrastructure,sgbackup,mongo-mis-rfq-bridge,,,,,,RUNNING,
+sg-infrastructure,sgbackup,Nginx,,,,,,RUNNING,
+sg-infrastructure,sgbackup,ReactBrands,,,,,,NOT RUNNING,
+sg-infrastructure,sgbackup,report-server,,,,,,RUNNING,
+sg-infrastructure,sgbackup,SonicMQ,,,,,,NOT RUNNING,
+sg-infrastructure,sggw001,cwAlertService,,,,,,NOT RUNNING,cwAlertService - 1.2.25
+sg-infrastructure,sggw001,cwAlertService,,,,,,NOT RUNNING,cwAlertService - 1.2.25
+sg-infrastructure,sggw001,cwCoreService,,,,,,NOT RUNNING,cwCoreService - 1.2.25
+sg-infrastructure,sggw001,cwCoreService,,,,,,NOT RUNNING,cwCoreService - 1.2.25
+sg-infrastructure,sggw001,cwFrontend,,,,,,NOT RUNNING,
+sg-infrastructure,sggw001,cwFrontend,,,,,,NOT RUNNING,
+sg-infrastructure,sggw001,cwGrafana,,,,,,NOT RUNNING,cwGrafana - 1.2.25
+sg-infrastructure,sggw001,cwGrafana,,,,,,NOT RUNNING,cwGrafana - 1.2.25
+sg-infrastructure,sggw001,cwRatePersistenceService,AdminOA,,,,,NOT RUNNING,cwRatePersistenceService - 1.2.4
+sg-infrastructure,sggw001,cwRatePersistenceService,AdminOA,,,,,NOT RUNNING,cwRatePersistenceService - 1.2.4
+sg-infrastructure,sggw001,cwTradePersistenceService,,,,,,NOT RUNNING,cwTradePersistenceService - 1.2.25
+sg-infrastructure,sggw001,cwTradePersistenceService,,,,,,NOT RUNNING,cwTradePersistenceService - 1.2.25
+sg-infrastructure,sggw001,Dockers,,,,,,RUNNING,
+sg-infrastructure,sggw001,Dockers,,,,,,RUNNING,
+sg-infrastructure,sggw001,grafana,,,,,,NOT RUNNING,
+sg-infrastructure,sggw001,grafana,,,,,,NOT RUNNING,
+sg-infrastructure,sggw001,InfluxDB,,,,,,RUNNING,
+sg-infrastructure,sggw001,InfluxDB,,,,,,RUNNING,
+sg-infrastructure,sggw001,Iwgrafana,,,,,(healthy),,Up,9.3.2-1.2.0:371924
+sg-infrastructure,sggw001,Iwgrafana,,,,,(healthy),,Up,9.3.2-1.2.0:371924
+sg-infrastructure,sggw001,MongoD,,,,,,RUNNING,
+sg-infrastructure,sggw001,MongoD,,,,,,RUNNING,
+sg-infrastructure,sggw001,Nginx,,,,,,RUNNING,
+sg-infrastructure,sggw001,Nginx,,,,,,RUNNING,
+sg-infrastructure,sggw001,uig,,,,10180,,RUNNING,uig - 1.8.7
+sg-infrastructure,sggw001,uig,,,,10180,,RUNNING,uig - 1.8.7
+sg-infrastructure,sggw002,mdg-TMSMDG1,,,,,,RUNNING,mdg - 1.6.0
+sg-infrastructure,sggw002,MongoD,,,,,,RUNNING,
+sg-infrastructure,sggw002,MySQL,,,,,,RUNNING,
+sg-infrastructure,sggw002,ratebridge-rec-SG,,,,,,RUNNING,ratebridge - 2.1
+sg-infrastructure,sgkvmh01,qemu-kvm,,,,,,RUNNING,
+sg-infrastructure,sgkvmh02,qemu-kvm,,,,,,RUNNING,
+sg-infrastructure,sgkvmh03,qemu-kvm,,,,,,RUNNING,
+sg-infrastructure,sg-repo,Adminapiserver,ADMIN-API-G1-S1,,,,,,Up,0.3.1-snapshot:2024090510-505351a
+sg-infrastructure,sg-repo,cloudwatch-sgprod,,,,,,RUNNING,
+sg-infrastructure,sg-repo,cwFrontend,,,,,,NOT RUNNING,
+sg-infrastructure,sg-repo,Dockers,,,,,,RUNNING,
+sg-infrastructure,sg-repo,grafana,,,,,,NOT RUNNING,
+sg-infrastructure,sg-repo,InfluxDB,,,,,,RUNNING,
+sg-infrastructure,sg-repo,Jenkins,,,,,,RUNNING,
+sg-infrastructure,sg-repo,MongoD,,,,,,RUNNING,
+sg-infrastructure,sg-repo,MongoS,,,,,,RUNNING,
+sg-infrastructure,sg-repo,Nginx,,,,,,RUNNING,
+sg-infrastructure,sg-repo,opentsdb-read,,,,,,RUNNING,
+sg-infrastructure,sg-repo,opentsdb-write,,,,,,RUNNING,
+sg-prod,sgfxiadp10,Adminapiserver,,,,,,,Up,0.3.1-snapshot:2024090510-505351a
+sg-prod,sgfxiadp10,Consul,,,,,,Up,
+sg-prod,sgfxiadp10,Dockers,,,,,,RUNNING,
+sg-prod,sgfxiadp10,Nginx,,,,,,RUNNING,
+sg-prod,sgfxiadp10,orders-adap-direct-AdminOA2,SG-ADMIN2,,10.10.181.23,12681,,RUNNING,usrv - 7.1.77.2025.10.6
+sg-prod,sgfxiadp10,orders-adap-direct-SGMVP2,SOA-MVP1,,10.10.181.23,11680,64.74.252.122:2508,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp10,orders-adap-direct-SGNotificationOA2,SG-NS2,,10.10.181.23,11880,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp10,positions,,,10.10.181.23,9080,,RUNNING,positions - 1.3.0
+sg-prod,sgfxiadp10,Prometheus,,,,9090,,Up,v2.22.0:1.0.0
+sg-prod,sgfxiadp10,Unifiedui,,,,8084,,Up,1.5.2:2024102420-c5855a8
+sg-prod,sgfxiadp11,MongoD,,,,,,RUNNING,
+sg-prod,sgfxiadp11,MongoS,,,,,,RUNNING,
+sg-prod,sgfxiadp11,RabbitMQ,,,,,,RUNNING,
+sg-prod,sgfxiadp11,SOCAT,,,,,,RUNNING,
+sg-prod,sgfxiadp11,txnserver,SG-TXN2,,10.10.181.24,8080,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp12,aeron,,,,,,RUNNING,
+sg-prod,sgfxiadp12,gateway-SOG1,SSOG1,,,,,RUNNING,gateway - 2.1.1.11
+sg-prod,sgfxiadp12,orders-adap-direct-SGOA6,SG-OA6,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp13,Dockers,,,,,,RUNNING,
+sg-prod,sgfxiadp13,HAProxy,,,,,,RUNNING,
+sg-prod,sgfxiadp13,Nginx,,,,,,RUNNING,
+sg-prod,sgfxiadp13,RabbitMQ,,,,,,RUNNING,
+sg-prod,sgfxiadp14,aeron,,,,,,RUNNING,
+sg-prod,sgfxiadp14,HAProxy,,,,,,RUNNING,
+sg-prod,sgfxiadp14,riskmanager-SGRM-WS-GRP1-S1,,,,11680,,RUNNING,
+sg-prod,sgfxiadp14,SUADAP4(SCBRTRMDSB|SCBRTRMDSC|SCBRTRLPA|SCBRTRMDSA),,,,8918,,RUNNING,uadap - 4.5.1.9
+sg-prod,sgfxiadp14,SUA-GRP1-S3(XMS1490B|XMS1490C|XMS1490D|MSGSFXA|XMS1860B|MSCAPDA|MSEUNXTB|MSMSFXA|MSMSFXA|XMS1490R|XMS1130C|MSB2BA|MSBROCA|MSHSBCA),,,,8917,,RUNNING,4.5.1.19
+sg-prod,sgfxiadp14,uig,,,,10180,,RUNNING,uig - 1.8.7
+sg-prod,sgfxiadp14,yieldmanager-WS-GRP1-S1,SGRM-WS-GRP1-S1,,,11680,,NOT RUNNING,yieldmanager - 1.1.0
+sg-prod,sgfxiadp1,HAProxy,,,,,,RUNNING,
+sg-prod,sgfxiadp1,mongo-mis-rfq-bridge,,,,,,NOT RUNNING,
+sg-prod,sgfxiadp1,tvmaster,STVMASTER1,,10.10.181.14,,,RUNNING,tvmaster - 1.6.0
+sg-prod,sgfxiadp1,Zookeeper,,,,,,RUNNING,
+sg-prod,sgfxiadp20,aeron,,,,,,RUNNING,
+sg-prod,sgfxiadp20,orders-adap-direct-SGOA8,SG-OA8,,10.10.181.32,11680,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp20,report-server,,,,11680,,RUNNING,
+sg-prod,sgfxiadp20,rex,SClobVS2,,10.10.181.32,,,NOT RUNNING,rex - 2.3.0.8
+sg-prod,sgfxiadp23,broker-adap-SBA-MT-GRP1-S1,SG-MTBA1,,10.10.181.35,15580,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp23,broker-adap-SBA-MT-GRP1-S3,SG-MTBA3,,10.10.181.35,12280,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp24,Oracle,,,,,,RUNNING,
+sg-prod,sgfxiadp25,MongoD,,,,,,RUNNING,
+sg-prod,sgfxiadp25,Oracle,,,,,,RUNNING,
+sg-prod,sgfxiadp2,aeron,,,,,,RUNNING,
+sg-prod,sgfxiadp2,meanalyzer,SMEAnalyzer1,,10.10.181.33,,,RUNNING,meanalyzer - 1.5.0
+sg-prod,sgfxiadp2,SUA-GRP247-S2(BBGMBMYSLFI|MSCCXBB2L),,,10.10.181.33,8916,,RUNNING,uadap - 4.5.1.15
+sg-prod,sgfxiadp2,SUA-GRP2-S1(XMS3350A|XMS6120A|XMS1860A|XMS1090A|XMS1410BM|XMS3350C|XMS1090B|XMS2170A|XMS2170B|XMS1390F|XMS1390G|XMS1390H|MSEUNXTC|BNYMSA|BNYMSB|BNYMSC|BNYMSD|BNYMSE|BNYMSF),,,10.10.181.33,8909,,RUNNING,uadap - 4.5.1.19
+sg-prod,sgfxiadp2,uig,,,10.10.181.33,10180,,RUNNING,uig - 1.8.7
+sg-prod,sgfxiadp2,usadap1,,,,10180,,RUNNING,
+sg-prod,sgfxiadp2,Zookeeper,,,,,,RUNNING,
+sg-prod,sgfxiadp30,broker-adap-SBA-MT-GRP1-S6,SG-MTBA6,,10.10.181.101,15580,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp30,rds,,,10.10.181.101,9080,,RUNNING,rds - 1.4.4
+sg-prod,sgfxiadp31,orders-adap-direct-SGMVP1,SOA-MVP,,10.10.181.102,11880,64.74.252.122:2508,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp31,orders-adap-direct-SGOA3,SG-OA3,,10.10.181.102,11680,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp31,riskmanager-SGRM-GRP1-S1,,,10.10.181.102,15580,,RUNNING,
+sg-prod,sgfxiadp32,broker-adap-SBA-MT-GRP1-S2,SG-MTBA2,,10.10.181.103,15580,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp32,gridmon,GM-SGREPORT,,10.10.181.103,9680,,RUNNING,grdmon - 7.1.77.2025.10.4
+sg-prod,sgfxiadp32,positions,,,10.10.181.103,9080,,RUNNING,positions - 1.3.0
+sg-prod,sgfxiadp32,riskmanager-SGRM-GRP2-S1,,,10.10.181.103,15581,,RUNNING,
+sg-prod,sgfxiadp33,mdg-TMSMDG2,,,,,,RUNNING,mdg - 1.6.0
+sg-prod,sgfxiadp33,MongoD,,,,,,RUNNING,
+sg-prod,sgfxiadp33,orders-adap-direct-SGOA4,SG-OA4,,10.10.181.104,11680,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp33,SUA-GRP1-S1(MSBOANA|MSBOANB|MSBOANC|MSDBA|XMS1390D|XMS1390A|XMS1390B|XMS1390C|XMS1390E|XMS1090R|XMS1130R|MSCITIA|MSHSBCR),,,10.10.181.104,8916,,RUNNING,uadap - 4.5.1.9
+sg-prod,sgfxiadp34,aeron,,,,,,RUNNING,
+sg-prod,sgfxiadp34,cwTradePersistenceService,,,,,,NOT RUNNING,cwTradePersistenceService - 1.2.18
+sg-prod,sgfxiadp34,mdf-TMSMDF2,,,,,,RUNNING,mdf - 1.5.3.1
+sg-prod,sgfxiadp34,MongoD,,,,,,RUNNING,
+sg-prod,sgfxiadp34,MongoS,,,,,,RUNNING,
+sg-prod,sgfxiadp34,orders-adap-direct-SGOA8,SG-OA8,,10.10.181.105,11680,,NOT RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp34,rex,SClobVS2,,10.10.181.105,,,RUNNING,rex - 2.3.0.8
+sg-prod,sgfxiadp35,broker-adap-SBA-MT-GRP1-S5,SG-MTBA5,,10.10.181.106,15580,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp35,MongoD,,,,,,RUNNING,
+sg-prod,sgfxiadp35,MongoS,,,,,,RUNNING,
+sg-prod,sgfxiadp36,aeron,,,,,,RUNNING,
+sg-prod,sgfxiadp36,rex,SClobVS1,,10.10.181.107,,,RUNNING,rex - 2.3.0.8
+sg-prod,sgfxiadp3,mdf-TMSMDF1,,,,,,RUNNING,mdf - 1.5.3.1
+sg-prod,sgfxiadp3,orders-adap-direct-SGOA1,SG-OA1,,10.10.181.16,11880,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp3,orders-adap-direct-SGOA7,SG-OA7,,10.10.181.16,11680,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp4,Consul,,,,,,Up,
+sg-prod,sgfxiadp4,Dockers,,,,,,RUNNING,
+sg-prod,sgfxiadp4,Kong,,,,8001,,Up,2.0.4:1.1.0
+sg-prod,sgfxiadp4,Marketsignals1,,,,,(healthy),,Up,1.1.0:372309
+sg-prod,sgfxiadp4,Nginx,,,,,,RUNNING,
+sg-prod,sgfxiadp4,orders-adap-direct-AdminOA,SG-ADMIN1,,10.10.181.17,8080,,RUNNING,usrv - 7.1.77.2025.10.6
+sg-prod,sgfxiadp4,orders-adap-direct-SGNotificationOA1,SG-NS1,,10.10.181.17,11880,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp4,postgres,,,,,,,
+sg-prod,sgfxiadp4,postgres,,,,5432,,Up,9.6
+sg-prod,sgfxiadp4,send-trade-email,,,,11880,,NOT RUNNING,
+sg-prod,sgfxiadp4,Unifiedui,,,,8084,,Up,1.5.2:2024102420-c5855a8
+sg-prod,sgfxiadp5,MongoD,,,,,,RUNNING,
+sg-prod,sgfxiadp5,MongoS,,,,,,RUNNING,
+sg-prod,sgfxiadp5,RabbitMQ,,,,,,RUNNING,
+sg-prod,sgfxiadp5,rds,,,10.10.181.18,9080,,RUNNING,rds - 1.4.4
+sg-prod,sgfxiadp6,aeron,,,,,,RUNNING,
+sg-prod,sgfxiadp6,aeron,,,,,,RUNNING,
+sg-prod,sgfxiadp6,gridmon,GM-SGSUPPORT,,,9680,,RUNNING,grdmon - 7.1.77.2025.10.4
+sg-prod,sgfxiadp6,gridmon,GM-SGSUPPORT,,,9680,,RUNNING,grdmon - 7.1.77.2025.10.4
+sg-prod,sgfxiadp6,IBM MQ,,,,,,RUNNING,
+sg-prod,sgfxiadp6,IBM MQ,,,,,,RUNNING,
+sg-prod,sgfxiadp6,MongoD,,,,,,RUNNING,
+sg-prod,sgfxiadp6,MongoD,,,,,,RUNNING,
+sg-prod,sgfxiadp6,MySQL,,,,,,RUNNING,
+sg-prod,sgfxiadp6,MySQL,,,,,,RUNNING,
+sg-prod,sgfxiadp6,SonicMQ,,,,,,RUNNING,
+sg-prod,sgfxiadp6,SonicMQ,,,,,,RUNNING,
+sg-prod,sgfxiadp6,SUA-GRP1-S4(MSFNLTOC|XMS1130A|MSGSFXC|XMS3350D|MSSUCDA|MSLMAXB|MSLMAXC|MSLMAXD|MSBGMA|MSLMAXF|XMS1130E|XMS1130F|XMS2970A|XMS2970E|XMS2970F),,,,8918,,RUNNING,4.5.1.19
+sg-prod,sgfxiadp6,SUA-GRP1-S4(MSFNLTOC|XMS1130A|MSGSFXC|XMS3350D|MSSUCDA|MSLMAXB|MSLMAXC|MSLMAXD|MSBGMA|MSLMAXF|XMS1130E|XMS1130F|XMS2970A|XMS2970E|XMS2970F),,,,8918,,RUNNING,4.5.1.19
+sg-prod,sgfxiadp6,SUA-GRP247-S1(SCPPSA|MSMTSA|MSCCXBB1L|MSTrueFXFBB2S),,,,8919,,RUNNING,uadap - 4.5.1.9
+sg-prod,sgfxiadp6,SUA-GRP247-S1(SCPPSA|MSMTSA|MSCCXBB1L|MSTrueFXFBB2S),,,,8919,,RUNNING,uadap - 4.5.1.9
+sg-prod,sgfxiadp6,uadap-UADAPSIM(NONE),,,,20890,,RUNNING,
+sg-prod,sgfxiadp6,uadap-UADAPSIM(NONE),,,,20890,,RUNNING,
+sg-prod,sgfxiadp7,aeron,,,,,,RUNNING,
+sg-prod,sgfxiadp7,HAProxy,,,,,,RUNNING,
+sg-prod,sgfxiadp7,riskmanager-SGRM-WS-GRP1-S2,,,,11880,,RUNNING,
+sg-prod,sgfxiadp7,SUA-GRP1-S2(XMS1980A|XMS2970B|XMS1490A|MSFNLTOA|MSEUNXTA|MSFNLTOB|XMS2970C|XMS2970D|MSFNLTOD|XMS6120B|MSBITAA|XMS2170C|MSLMAXA|MSGSFXB|XMS1410BA),,,,8917,,RUNNING,uadap - 4.5.1.9
+sg-prod,sgfxiadp7,SUA-GRP6-S1(XMS1390I|XMS1390J|XMS1390K|XMS1390L|XMS1390M|XMS1390N|XMS1390O|XMS1390P|XMS1390Q|XMS1390R|XMS1390T|XMS1390U|XMS1390V|XMS1390S|MSINTMB1N|MSStoneXB1L|MSBARXB1N|MSMAREXB1L|MSCITIBA|MSTrueFXFBB1S),,,,8919,,RUNNING,uadap - 4.5.1.9
+sg-prod,sgfxiadp7,yieldmanager-WS-GRP1-S2,SGRM-WS-GRP1-S2,,,11880,,NOT RUNNING,yieldmanager - 1.1.0
+sg-prod,sgfxiadp8,Nginx,,,,,,RUNNING,
+sg-prod,sgfxiadp8,orders-adap-direct-SGOA2,SG-OA2,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp8,orders-adap-direct-SGOA5,SG-OA5,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp8,orders-adap-direct-SGOA-MM,SG-MM1,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp8,txnserver,SG-TXN1,,,8080,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp9,broker-adap-SBA-MT-GRP1-S4,SG-MTBA4,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxiadp9,HAProxy,,,,,,RUNNING,
+sg-prod,sgfxiadp9,MongoD,,,,,,RUNNING,
+sg-prod,sgfxiadp9,orders-adap-direct-SGOA-MM2,SG-MM2,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+sg-prod,sgfxidb1,Oracle,,,,,,RUNNING,
+sg-prod,sgfxistdb1,Oracle,,,,,,RUNNING,
+sg-prod,sggw001,cwAlertService,,,,,,NOT RUNNING,cwAlertService - 1.2.25
+sg-prod,sggw001,cwCoreService,,,,,,NOT RUNNING,cwCoreService - 1.2.25
+sg-prod,sggw001,cwFrontend,,,,,,NOT RUNNING,
+sg-prod,sggw001,cwGrafana,,,,,,NOT RUNNING,cwGrafana - 1.2.25
+sg-prod,sggw001,cwRatePersistenceService,AdminOA,,,,,NOT RUNNING,cwRatePersistenceService - 1.2.4
+sg-prod,sggw001,cwTradePersistenceService,,,,,,NOT RUNNING,cwTradePersistenceService - 1.2.25
+sg-prod,sggw001,Dockers,,,,,,RUNNING,
+sg-prod,sggw001,grafana,,,,,,NOT RUNNING,
+sg-prod,sggw001,InfluxDB,,,,,,RUNNING,
+sg-prod,sggw001,Iwgrafana,,,,,(healthy),,Up,9.3.2-1.2.0:371924
+sg-prod,sggw001,MongoD,,,,,,RUNNING,
+sg-prod,sggw001,Nginx,,,,,,RUNNING,
+sg-prod,sggw001,uig,,,,10180,,RUNNING,uig - 1.8.7
+sg-prod,sggw002,mdg-TMSMDG1,,,,,,RUNNING,mdg - 1.6.0
+sg-prod,sggw002,mdg-TMSMDG1,,,,,,RUNNING,mdg - 1.6.0
+sg-prod,sggw002,MongoD,,,,,,RUNNING,
+sg-prod,sggw002,MongoD,,,,,,RUNNING,
+sg-prod,sggw002,MySQL,,,,,,RUNNING,
+sg-prod,sggw002,MySQL,,,,,,RUNNING,
+sg-prod,sggw002,ratebridge-rec-SG,,,,,,RUNNING,ratebridge - 2.1
+sg-prod,sggw002,ratebridge-rec-SG,,,,,,RUNNING,ratebridge - 2.1
+sg-prod,sgkvmh05,qemu-kvm,,,,,,RUNNING,
+sg-prod,sgmongo01,MongoD,,,,,,RUNNING,
+sg-prod,sgmongo02,Consul,,,,,,Up,
+sg-prod,sgmongo02,Dockers,,,,,,RUNNING,
+sg-prod,sgmongo02,Kong,,,,8001,,Up,2.0.4:1.1.0
+sg-prod,sgmongo02,Konga,,,,1337,,Up,konga:0.14.9
+sg-prod,sgmongo02,MongoD,,,,,,RUNNING,
+sg-prod,sgmongo02,MongoS,,,,,,RUNNING,
+sg-prod,sgmongo02,Nginx,,,,,,RUNNING,
+sg-prod,sgmongo02,postgres,,,,,,,
+sg-prod,sgmongo02,postgres,,,,5432,,Up,9.6

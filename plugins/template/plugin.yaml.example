@@ -1,0 +1,32 @@
+# Plugin Metadata
+# Rename to plugin.yaml and customize
+
+name: "{{COMPANY_NAME}}"
+version: "1.0.0"
+author: "{{AUTHOR_NAME}} <{{AUTHOR_EMAIL}}>"
+description: "{{COMPANY_NAME}} infrastructure monitoring plugin for OpsMind"
+class_name: "{{CLASS_NAME}}Plugin"
+tools_count: 0  # Update as you add tools
+
+# Infrastructure details (optional, for documentation)
+infrastructure:
+  servers: 0      # Total servers monitored
+  datacenters: 0  # Number of datacenters/regions
+  regions: []     # List of region codes
+
+# Tool categories (update as you add tools)
+tool_categories:
+  infrastructure_monitoring: 0
+  alert_intelligence: 0
+  custom_tools: 0
+
+# Dependencies (what this plugin uses)
+dependencies:
+  prometheus_regions: []  # List of regions with Prometheus
+  ssh_required: false     # Does this plugin use SSH?
+  vector_store_collections: []  # Vector store collections used
+
+# Company-specific metadata
+company:
+  name: "{{COMPANY_FULL_NAME}}"
+  domain: "{{COMPANY_DOMAIN}}"

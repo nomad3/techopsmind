@@ -1,0 +1,521 @@
+ny-infrastructure,backup10g,Apache,,,,,,RUNNING,
+ny-infrastructure,backup10g,Dockers,,,,,,RUNNING,
+ny-infrastructure,backup10g,httpd,,,,,,RUNNING,
+ny-infrastructure,backup10g,Jenkins,,,,,,RUNNING,
+ny-infrastructure,backup10g,MySQL,,,,,,RUNNING,
+ny-infrastructure,backup10g,Nginx,,,,,,RUNNING,
+ny-infrastructure,backup,Dockers,,,,,,RUNNING,
+ny-infrastructure,backup,httpd,,,,,,RUNNING,
+ny-infrastructure,backup,MySQL,,,,,,RUNNING,
+ny-infrastructure,corpvm001,Nginx,,,,,,RUNNING,
+ny-infrastructure,corpvm001,streaming-proxy-server,,,,,,NOT RUNNING,
+ny-infrastructure,corpvm001,streamingRates,,,,,,RUNNING,streamingRates - 1.0
+ny-infrastructure,corpweb1,MySQL,,,,,,RUNNING,
+ny-infrastructure,ppcw01,cloudwatch-nycprod,,,,8087,,RUNNING,
+ny-infrastructure,ppcw01,cloudwatch-nycprod,,,,8087,,RUNNING,
+ny-infrastructure,ppcw01,cwFrontend,,,,8087,,NOT RUNNING,
+ny-infrastructure,ppcw01,cwFrontend,,,,8087,,NOT RUNNING,
+ny-infrastructure,ppcw01,fxcwbot,,,,8087,,NOT RUNNING,
+ny-infrastructure,ppcw01,fxcwbot,,,,8087,,NOT RUNNING,
+ny-infrastructure,ppcw01,grafana,,,,8087,,NOT RUNNING,
+ny-infrastructure,ppcw01,grafana,,,,8087,,NOT RUNNING,
+ny-infrastructure,ppcw01,grafana-mint,,,,8087,,NOT RUNNING,
+ny-infrastructure,ppcw01,grafana-mint,,,,8087,,NOT RUNNING,
+ny-infrastructure,ppcw01,InfluxDB,,,,,,RUNNING,
+ny-infrastructure,ppcw01,InfluxDB,,,,,,RUNNING,
+ny-infrastructure,ppcw01,MongoD,,,,,,RUNNING,
+ny-infrastructure,ppcw01,MongoD,,,,,,RUNNING,
+ny-infrastructure,ppcw01,MongoS,,,,,,RUNNING,
+ny-infrastructure,ppcw01,MongoS,,,,,,RUNNING,
+ny-infrastructure,ppcw01,Nginx,,,,,,RUNNING,
+ny-infrastructure,ppcw01,Nginx,,,,,,RUNNING,
+ny-infrastructure,ppcw01,opentsdb-read,,,,8087,,RUNNING,
+ny-infrastructure,ppcw01,opentsdb-read,,,,8087,,RUNNING,
+ny-infrastructure,ppcw01,opentsdb-write,,,,8087,,RUNNING,
+ny-infrastructure,ppcw01,opentsdb-write,,,,8087,,RUNNING,
+ny-infrastructure,ppcw01,Oracle,,,,,,RUNNING,
+ny-infrastructure,ppcw01,Oracle,,,,,,RUNNING,
+ny-infrastructure,ppcw02,MongoD,,,,,,RUNNING,
+ny-infrastructure,ppcw02,MongoS,,,,,,RUNNING,
+ny-infrastructure,ppcw02,opentsdb-read,,,,,,RUNNING,
+ny-infrastructure,ppcw02,opentsdb-write,,,,,,RUNNING,
+ny-infrastructure,ppcw03,cwRatePersistenceService,AdminOA,,,,,NOT RUNNING,cwRatePersistenceService - 1.2.4
+ny-infrastructure,ppcw03,InfluxDB,,,,,,RUNNING,
+ny-infrastructure,ppjenkvm001,Jenkins,,,,,,RUNNING,
+ny-infrastructure,ppkvmh02,qemu-kvm,,,,,,RUNNING,
+ny-infrastructure,ppkvmh10,qemu-kvm,,,,,,RUNNING,
+ny-infrastructure,ppkvmh13,qemu-kvm,,,,,,RUNNING,
+ny-infrastructure,ppmq1,IBM MQ,,,,,,RUNNING,
+ny-infrastructure,ppnettap01,httpd,,,,,,RUNNING,
+ny-infrastructure,ppnettap01,latency-meter,,,,,,NOT RUNNING,
+ny-infrastructure,ppnettap01,PCapAnalyzer,,,,,,NOT RUNNING,
+ny-infrastructure,ppoggvm001,Nginx,,,,,,RUNNING,
+ny-infrastructure,reports,httpd,,,,,,RUNNING,
+ny-infrastructure,svnvm001,httpd,,,,,,RUNNING,
+ny-prod,backup10g,Apache,,,,,,RUNNING,
+ny-prod,backup10g,Dockers,,,,,,RUNNING,
+ny-prod,backup10g,httpd,,,,,,RUNNING,
+ny-prod,backup10g,Jenkins,,,,,,RUNNING,
+ny-prod,backup10g,MySQL,,,,,,RUNNING,
+ny-prod,backup10g,Nginx,,,,,,RUNNING,
+ny-prod,ppapidc1,Consul,,,,,,Up,
+ny-prod,ppapidc1,Dataanalyticsapi,,,,,(healthy),,Up,2.1.1:375125
+ny-prod,ppapidc1,Dockers,,,,,,RUNNING,
+ny-prod,ppapidc1,Kong,,,,8001,,Up,2.0.4:1.1.0
+ny-prod,ppapidc1,Konga,,,,1337,,Up,konga:0.14.9
+ny-prod,ppapidc1,Nginx,,,,,,RUNNING,
+ny-prod,ppapidc1,postgres,,,,,,,
+ny-prod,ppapidc1,postgres,,,,5432,,Up,9.6
+ny-prod,ppapidc1,Prometheus,,,,9090,,Up,v2.22.0:1.0.0
+ny-prod,ppapidc1,Unifiedui,,,,8084,,Up,1.5.2:2024102420-c5855a8
+ny-prod,ppaws02,HAProxy,,,,,,RUNNING,
+ny-prod,ppclob02,aeron,,,,,,RUNNING,
+ny-prod,ppclob02,rex,ClobVS7,,,,,RUNNING,rex - 2.3.1.6
+ny-prod,ppclob03,aeron,,,,,,RUNNING,
+ny-prod,ppclob03,rex,ClobVS6,,,,,RUNNING,rex - 2.3.1.6
+ny-prod,ppcw04,cwAlertService,,,,,,NOT RUNNING,cwAlertService - 1.2.25
+ny-prod,ppcw04,cwCoreService,,,,,,NOT RUNNING,cwCoreService - 1.2.25
+ny-prod,ppcw04,cwFrontend,,,,,,NOT RUNNING,
+ny-prod,ppcw04,cwGrafana,,,,,,NOT RUNNING,cwGrafana - 1.2.25
+ny-prod,ppcw04,cwTradePersistenceService,,,,,,NOT RUNNING,cwTradePersistenceService - 1.2.25
+ny-prod,ppcw04,Dockers,,,,,,RUNNING,
+ny-prod,ppcw04,grafana,,,,,,NOT RUNNING,
+ny-prod,ppcw04,Iwgrafana,,,,,(healthy),,Up,9.3.2-1.2.0:371924
+ny-prod,ppcw04,Nginx,,,,,,RUNNING,
+ny-prod,ppcw05,InfluxDB,,,,,,RUNNING,
+ny-prod,ppfxiadp101,orders-adap-direct-Wl5,Direct-OAWl5,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp110,broker-adap-BA-MT-GRP2-S8,BA-MT-GRP2-S8,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp110,broker-adap-BA-MT-GRP3-S2,BA-MT-GRP3-S2,,,12280,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp111,orders-adap-direct-TRADINGCOM,OA-TRADINGCOM,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp111,RabbitMQ,,,,,,RUNNING,
+ny-prod,ppfxiadp113,meanalyzer,MEAnalyzer1,,,,,RUNNING,meanalyzer - 1.5.0
+ny-prod,ppfxiadp113,orders-adap-direct-MVPCREDIT,OA-MVPCredit,,,11680,64.74.252.122:2508,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp113,tvmaster,TVMASTER1,,,,,RUNNING,tvmaster - 1.5
+ny-prod,ppfxiadp113,uadap-UADAP77(NONE),,,,8906,,RUNNING,uadap - 1.4.18.ccx
+ny-prod,ppfxiadp113,uadap-UADAPSIM(NONE),,,,20890,,RUNNING,
+ny-prod,ppfxiadp114,broker-adap-BA-MT-GRP1-S5,BA-MT-GRP1-S5,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp114,broker-adap-BA-MT-GRP4-S6,BA-MT-GRP4-S6,,,12280,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp115,BNPSTPAdaptor,,,,,,RUNNING,
+ny-prod,ppfxiadp115,CITIPBSTPAdaptor,,,,,,RUNNING,
+ny-prod,ppfxiadp115,TraianaSTPAdaptor,,,,,,RUNNING,
+ny-prod,ppfxiadp115,txnserver,TXNSERVER1,,,8080,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp115,uig,,,,10180,,RUNNING,uig - 1.8.7
+ny-prod,ppfxiadp116,broker-adap-BA-MT-GRP3-S6,BA-MT-GRP3-S6,,,12280,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp120,MongoConfig,,,,,,RUNNING,
+ny-prod,ppfxiadp120,MongoD,,,,,,RUNNING,
+ny-prod,ppfxiadp121,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp121,rex-REX1,REX1,,,,,RUNNING,rex - 2.0.4
+ny-prod,ppfxiadp121,rex,REX2,,,,,RUNNING,rex - 2.0.4
+ny-prod,ppfxiadp121,UA-GRP1-S12(BOANA|SGC|SGD|CZBKE|STSBA|DBG|DBW|BOANR|MSFXN|BOANT),,,,8932,,RUNNING,uadap - 4.5.0.95
+ny-prod,ppfxiadp122,orders-adap-direct-AdminOA4,AdminOA4,,,12681,,RUNNING,usrv - 7.1.77.2025.10.3
+ny-prod,ppfxiadp122,orders-adap-direct-SS4,OA-SS4,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp122,ratebridge-pub-DEMO-NY,,,,11680,,RUNNING,ratebridge - 2.1
+ny-prod,ppfxiadp122,STPAdaptors,,,,8184,,RUNNING,STPAdaptors - 1.1.0
+ny-prod,ppfxiadp122,TraianaSTPAdaptor,,,,8184,,RUNNING,
+ny-prod,ppfxiadp124,orders-adap-direct-Wl6,OA-Wl6,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp124,orders-adap-direct-WU2,OA-WU2,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp127,broker-adap-BA-MT-GRP2-S6,BA-MT-GRP2-S6,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp127,broker-adap-BA-MT-GRP4-S3,BA-MT-GRP4-S3,,,12280,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp132,orders-adap-direct-PRO11,OA-PRO11,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp132,orders-adap-direct-Wl7,OA-Wl7,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp136,broker-adap-BA-MT-GRP3-S7,BA-MT-GRP3-S7,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp136,broker-adap-MCBT,BA1-MCBT,https://mcbt.global-pricing-system.com,,12280,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp137,broker-adap-BA-MT-GRP1-S8,BA-MT-GRP1-S8,,,12280,,RUNNING,usrv - 7.1.77.2025.10.2
+ny-prod,ppfxiadp137,broker-adap-BA-MT-GRP5-S2,BA-MT-GRP5-S2,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp139,WarmupDriver,,,,,,RUNNING,
+ny-prod,ppfxiadp145,mdf-OCXV4MDF7,,,,,,RUNNING,mdf - 1.5.3.1
+ny-prod,ppfxiadp149,orders-adap-direct-OCX_EMS4,OCX-EMS4,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp149,orders-adap-direct-TESTOA,OA-TESTOA,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp151,mdf-TMNMDF1,,,,,,RUNNING,mdf - 1.5.3.1
+ny-prod,ppfxiadp151,mdf-TMNMDF2,,,,,,RUNNING,mdf - 1.5.3.1
+ny-prod,ppfxiadp152,orders-adap-direct-MARKETMAKER,OA-MM1,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp152,orders-adap-direct-Wl8,OA-Wl8,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp154,orders-adap-direct-Wl10,OA-Wl10,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp154,orders-adap-direct-Wl15,OA-Wl15,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp155,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp155,broker-adap-BA-MT-GRP3-S4,BA-MT-GRP3-S4,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp155,broker-adap-V4-PE-GRP1-S1,V4-PE-GRP1-S1,,,12280,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp156,orders-adap-direct-EMS-GRP2-S1,EMS-GRP2-S1,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp161,orders-adap-direct-MASFXI,ppfxiapd73-OAMASFXI,https://view.live.fxinside.net,,11680,64.74.252.72:2507,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp161,orders-adap-direct-Wl11,OA-Wl11,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp166,uig,,,,10180,,RUNNING,uig - 1.8.7
+ny-prod,ppfxiadp168,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp168,ratebridge-rec-LDN-NY,,,,,,RUNNING,ratebridge - 2.1.1
+ny-prod,ppfxiadp168,UA-GRP1-S13(CZBKC|DBI|DBB|DBN|CZBKY|CZBKZ|BNPPQ|MNICBCA|UBSD|GSFXR|DBU|DBM|ANZM|MNICBCB|MNICBCC|MNICBCD|MNICBCE),,,,8933,,RUNNING,uadap - 4.5.1.19
+ny-prod,ppfxiadp16,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp16,txnserver,TXNSERVER2,,10.100.255.8,8080,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp16,UA-GRP6-S1(MNTrueFXFBB1N|XCNB02CP|XCNB04CP|XCNB05CP|MNDMMB1N|XMN2800BA|XMN1820BA|MNNOVAA|YLGB|MNAARNAB1L|MNMBMYB1S|MNMBMYB2S),,,10.100.255.8,8935,,RUNNING,uadap - 4.5.0.77
+ny-prod,ppfxiadp171,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp171,UA-GRP1-S21(UBSJ|DBF|SGH|XMN8014Z|HSBCI|RBSJ|XMN2940D|XMN2440B|SCBZ),,,,8935,,RUNNING,uadap - 4.5.1.19
+ny-prod,ppfxiadp171,UA-GRP4-S7(NONE),,,,8937,,RUNNING,uadap - 4.5.1.12
+ny-prod,ppfxiadp177,meanalyzer9,MEAnalyzer9,,,,,RUNNING,meanalyzer - 1.5.0
+ny-prod,ppfxiadp177,orders-adap-direct-NotificationOA1,Notification-OA1,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp177,ratebridge-pub-UAT,,,,11880,,RUNNING,ratebridge - 1.1
+ny-prod,ppfxiadp177,TraianaSTPAdaptor,,,,11880,,RUNNING,
+ny-prod,ppfxiadp178,broker-adap-BA-MT-GRP1-S6,BA-MT-GRP1-S6,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp178,broker-adap-V4-PE-GRP1-S2,V4-PE-GRP1-S2,,,12280,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp178,Zookeeper,,,,,,RUNNING,
+ny-prod,ppfxiadp179,orders-adap-direct-RJO,ppfxiadp103-RJOOA,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp179,orders-adap-direct-Wl12,OA-Wl12,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp17,broker-adap-BA-MT-GRP2-S2,BA-MT-GRP2-S2,,,12280,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp17,broker-adap-BA-MT-GRP3-S3,BA-MT-GRP3-S3,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp180,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp180,UA-GRP1-S6(BOANZ|DBE|DBH|DBV|JPME|JPMN|JPMO|STSBZ|BOANI|JPMI|JPMQ),,,,8822,,RUNNING,uadap - 4.5.1.6
+ny-prod,ppfxiadp180,UA-GRP6-S2(TestCITIPTMNLPV|TestBOAPTMNLPV|MNCEBAB1L|MNMAREXB1L|MNMAREXB2L|MNRBIVB1L|XMN1980BB),,,,8935,,RUNNING,uadap - 4.5.1.11
+ny-prod,ppfxiadp181,broker-adap-BA-MT-GRP4-S10,BA-MT-GRP4-S10,,,12280,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp181,orders-adap-direct-PRO7,ppfxiadp138-OAPRO7,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp184,orders-adap-direct-EMS-GRP1-S2,EMS-GRP1-S2,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp184,orders-adap-direct-PRO10,OA-PRO10,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp186,orders-adap-direct-OMS,OA-OMS,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp186,orders-adap-VS1,OA-VS1,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp186,riskmanager-WS-GRP1-S1,,,,11680,,RUNNING,
+ny-prod,ppfxiadp187,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp187,UA-GRP1-S1(UBSW|HSBCJ|JUMPY|JUMPX|SCBY|SCBE|JUMPA|UBSH|MNSMBCA|MNSMBCB|MNSMBCC|MNCITIB),,,10.10.212.146,8919,,RUNNING,uadap - 4.5.1.19
+ny-prod,ppfxiadp190,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp190,HAProxy,,,,,,RUNNING,
+ny-prod,ppfxiadp190,UA-GRP1-S22(XMN2920B|GSFXA|GSFXH|XMN2920C|HSBCZ|CZBKF|HSBCB|HSBCD|GSFXI),,,10.10.212.194,7204,,RUNNING,uadap - 4.5.1.6
+ny-prod,ppfxiadp190,UA-GRP2-S13(JUMPC|XMN24120B|MHSTF|SOLDF|MNGCEXA|XMN2400A),,,10.10.212.194,8928,,RUNNING,uadap - 4.5.1.12
+ny-prod,ppfxiadp190,Zookeeper,,,,,,RUNNING,
+ny-prod,ppfxiadp193,orders-adap-direct-NotificationOA4,NS4,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp193,TraianaSTPAdaptor,,,,11880,,RUNNING,
+ny-prod,ppfxiadp193,uig,,,,10180,,RUNNING,uig - 1.8.7
+ny-prod,ppfxiadp193,Zookeeper,,,,,,RUNNING,
+ny-prod,ppfxiadp194,orders-adap-direct-CAS2,OA-CAS2,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp194,orders-adap-direct-SS2,OA-SS2,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp194,rds,,,,9080,,RUNNING,rds - 1.4.4
+ny-prod,ppfxiadp194,STPAdaptors,,,,8184,,RUNNING,STPAdaptors - 1.1.0
+ny-prod,ppfxiadp194,Zookeeper,,,,,,RUNNING,
+ny-prod,ppfxiadp195,Nginx,,,,,,RUNNING,
+ny-prod,ppfxiadp195,uig,,,,10180,,RUNNING,uig - 1.8.8
+ny-prod,ppfxiadp196,mongo-mis-rfq-bridge,,,,,,RUNNING,mongotoetl - 1.3.0
+ny-prod,ppfxiadp196,orders-adap-direct-NotificationOA3,Notification-OA3,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp196,orders-adap-direct-NotificationOA6,NS6,,,12880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp196,ratebridge-pub-TY3,,,,12880,,RUNNING,ratebridge - 1.1
+ny-prod,ppfxiadp197,gridmon,GM-ANALYSIS,,,9680,,RUNNING,grdmon - 7.1.77.2025.10
+ny-prod,ppfxiadp197,MySQL,,,,,,RUNNING,
+ny-prod,ppfxiadp198,Adminapiserver,ADMIN-API-G1-S2,,,,,,Up,0.3.1-snapshot:2024090510-505351a
+ny-prod,ppfxiadp198,broker-adap-BA-MT-GRP1-S4,BA-MT-GRP1-S4,,fe80::868f:69ff:fe74:8d1d,12280,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp198,Dockers,,,,,,RUNNING,
+ny-prod,ppfxiadp198,Nginx,,,,,,RUNNING,
+ny-prod,ppfxiadp198,SonicMQ,,,,,,RUNNING,
+ny-prod,ppfxiadp200,Consul,,,,,,Up,
+ny-prod,ppfxiadp200,Dockers,,,,,,RUNNING,
+ny-prod,ppfxiadp200,Kong,,,,8001,,Up,2.0.4:1.1.0
+ny-prod,ppfxiadp200,Konga,,,,1337,,Up,konga:0.14.9
+ny-prod,ppfxiadp200,Marketsignals1,,,,,(healthy),,Up,1.1.0:372309
+ny-prod,ppfxiadp200,Nginx,,,,,,RUNNING,
+ny-prod,ppfxiadp200,postgres,,,,,,,
+ny-prod,ppfxiadp200,postgres,,,,5432,,Up,9.6
+ny-prod,ppfxiadp200,Unifiedui,,,,8084,,Up,1.5.2:2024102420-c5855a8
+ny-prod,ppfxiadp205,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp205,UADAP78(CPPSC),,,,8921,,RUNNING,uadap - 4.5.0.59
+ny-prod,ppfxiadp205,uadap-UADAPSIM2(NONE),,,,20890,,RUNNING,
+ny-prod,ppfxiadp205,UA-GRP2-S1(MCMCSTP|XMN11010B|XMN2440A|XMN1580C|XMN4020Z|XMN2920Z|XMN5030Z|CAPDA),,,,8926,,RUNNING,uadap - 4.5.0.78
+ny-prod,ppfxiadp206,uig,,,fe80::7a45:c4ff:fe69:e21c,10180,,RUNNING,uig - 1.8.7
+ny-prod,ppfxiadp207,orders-adap-direct-AdminOA2,AdminOA2,,,12681,,RUNNING,usrv - 7.1.77.2025.10.3
+ny-prod,ppfxiadp207,orders-adap-direct-Wl13,OA-Wl13,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp207,send-trade-email,,,,11880,,NOT RUNNING,
+ny-prod,ppfxiadp208,orders-adap-direct-LCG1,OA-LCG1,,,12681,64.74.252.119:2510,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp208,orders-adap-direct-Wl16,OA-Wl16,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp209,orders-adap-direct-HAPI,OA-HAPI,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp209,orders-adap-OA3,ppfxiadp37-OA3,,,12681,64.74.252.249:2506,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp209,Zookeeper,,,,,,RUNNING,
+ny-prod,ppfxiadp213,broker-adap-BA-MT-GRP2-S3,BA-MT-GRP2-S3,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp213,orders-adap-direct-SGGATEWAY,OA-SGGATEWAY,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp214,orders-adap-direct-CAS1,OA-CAS1,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp214,orders-adap-direct-SS1,OA-SS1,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp214,rds,,,,9080,,RUNNING,rds - 1.4.4
+ny-prod,ppfxiadp216,UA-GRP4-S1(BBGCACEIS|BBGPICT|BBGPICTLUX|BBGMIGB|BBG-ALTR|KVTRBBG|BBGMCBBKK|BBGMCBHK|BBGAKBK|BBGGEDIK|BBGVKTR|BBG-CTZN|BBGMCBT|BBGANAD|BBGHUNT|BBG-MCBN|BBGTWAPPICTA|BBGMT-CTZN),,,,8923,,RUNNING,uadap - 4.5.1.4
+ny-prod,ppfxiadp216,UA-GRP4-S4(FXALLESP-MIGB|FXALLESP-MCBSP|FXALLESP-MCBMB|FXALLESP-MCBT|FXALLESP-BNTE2|FXALLESP-INTM|FXALLESP2-MIGB),,,,8935,,RUNNING,uadap - 4.5.0.78
+ny-prod,ppfxiadp217,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp217,Dockers,,,,,,RUNNING,
+ny-prod,ppfxiadp217,UA-GRP1-S14(CZBKD|CZBKB|XMN2800A|SCBD|SCBK|STSBB),,,,8934,,RUNNING,uadap - 4.5.0.95
+ny-prod,ppfxiadp220,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp220,UADAP139(CPPSD),,,,8944,,RUNNING,uadap - 4.5.0.72
+ny-prod,ppfxiadp220,uadap-UADAPSIM(NONE),,,,20890,,RUNNING,
+ny-prod,ppfxiadp220,UA-GRP2-S11(XMN3350D|XMN3350K|XMN3350Z|XMN3350A|XMN2260C|XMN3350E|MNStoneXB|XMN11010C|XMN11010D|XMN11010E),,,,8927,,RUNNING,uadap - 4.5.1.6
+ny-prod,ppfxiadp220,UA-GRP2-S15(EWVPH|XMN5760Z|XMN4680Z|XMN4250Z|HCFXW|XMN3350G),,,,8936,,RUNNING,uadap - 4.5.0.95
+ny-prod,ppfxiadp222,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp222,UA-GRP2-S9(SOLDA|SOLDB|SOLDZ|XMN2260A|XMN3350L|XMN3350F|XMN3350C|JUMPE|XMN2230B),,,,8980,,RUNNING,uadap - 4.5.1.12
+ny-prod,ppfxiadp225,Dockers,,,,,,RUNNING,
+ny-prod,ppfxiadp225,Integralsetupapi,,,,,8091,,Up,3.2.0:20250509-0113-32b41af
+ny-prod,ppfxiadp225,RabbitMQ,,,,,,RUNNING,
+ny-prod,ppfxiadp225,uig,,,,10180,,RUNNING,uig - 1.8.7
+ny-prod,ppfxiadp230,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp230,rex,ClobVS3,,,,,RUNNING,rex - 2.3.1.6
+ny-prod,ppfxiadp231,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp231,rex,ClobVS4,,10.10.212.245,,,RUNNING,rex - 2.3.1.6
+ny-prod,ppfxiadp233,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp233,rex,ClobVS2,,10.10.212.181,,,RUNNING,rex - 2.3.1.6
+ny-prod,ppfxiadp234,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp234,meanalyzer,MEAnalyzer3,,,,,RUNNING,meanalyzer - 1.5.0
+ny-prod,ppfxiadp234,orders-adap-direct-V4BRIDGEOA,V4-BRIDGE-OA,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp234,UA-GRP1-S20(JPMP|MNDBAA|RBSY|HSBCH|HSBCE|HSBCG|XMN2940E),,,,8934,,RUNNING,uadap - 4.5.1.11
+ny-prod,ppfxiadp234,UA-GRP4-S8(XMN2960MDS),,,,8936,,RUNNING,uadap - 4.5.1.14
+ny-prod,ppfxiadp235,Consul,,,,,,Up,
+ny-prod,ppfxiadp235,Dockers,,,,,,RUNNING,
+ny-prod,ppfxiadp235,positions,,,,9080,,RUNNING,positions - 1.3.0
+ny-prod,ppfxiadp235,postgres,,,,,,,
+ny-prod,ppfxiadp235,postgres,,,,5432,,Up,9.6
+ny-prod,ppfxiadp235,riskmanager-RM-GRP1-S1,,,,15580,,RUNNING,
+ny-prod,ppfxiadp236,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp236,rex,ClobVS5,,,,,RUNNING,rex - 2.3.1.6
+ny-prod,ppfxiadp239,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp239,gateway-SOG2,SOG2,,,,,RUNNING,gateway - 2.1.2.1
+ny-prod,ppfxiadp240,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp240,rex,ClobVS1,,,,,RUNNING,rex - 2.3.1.6
+ny-prod,ppfxiadp241,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp241,gateway-SOG1,SOG1,,,,,RUNNING,gateway - 2.1.2.1
+ny-prod,ppfxiadp242,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp242,UA-GRP1-S2(BOANK|UBSC|ANZC|JPMH|JPMR|DBA|DBL|JPMG|UBSX|SCBI),,,fe80::be30:5bff:fef7:318c,8920,,RUNNING,uadap - 4.5.1.19
+ny-prod,ppfxiadp243,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp243,UA-GRP1-S3(UBSE|GSFXM|XMN1580B|HSBCF|ANZB|SGE|SGF|DBO|BTMUB|GSFXF),,,,8921,,RUNNING,uadap - 4.5.1.19
+ny-prod,ppfxiadp244,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp244,UA-GRP1-S4(XMN1980A|RBSX|RBSL|XMN31060A|ANZE|JPML|JPMU|UBSM|RBSP|XMN1980B|BOANH),,,,8918,,RUNNING,uadap - 4.5.1.19
+ny-prod,ppfxiadp245,broker-adap-BA-MT-GRP3-S5,BA-MT-GRP3-S5,,198.252.177.68,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp245,HAProxy,,,,,,RUNNING,
+ny-prod,ppfxiadp245,rmqbridge,,,,15580,,NOT RUNNING,rmqbridge - 1.0.0
+ny-prod,ppfxiadp248,broker-adap-BA-MT-MDGRP-S2,BA-MT-MDGRP-S2,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp249,HAProxy,,,,,,RUNNING,
+ny-prod,ppfxiadp251,HAProxy,,,,,,RUNNING,
+ny-prod,ppfxiadp252,HAProxy,,,,,,RUNNING,
+ny-prod,ppfxiadp253,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp253,UA-GRP1-S7(SCBA|BOANM|CZBKW|DBK|MSFXJ|UBSB|JPMA),,,,8823,,RUNNING,uadap - 4.5.1.19
+ny-prod,ppfxiadp253,UA-GRP2-S10(CITLZ|HCFXY|XMN11010H|XMN2260B|XMN4710A|XMN31060B|XMN31060C|BARXI|XMN3350M),,,,8937,,RUNNING,uadap - 4.5.1.12
+ny-prod,ppfxiadp256,mdf-OCXV4MDF1,,,,,,RUNNING,mdf - 1.5.3.1
+ny-prod,ppfxiadp256,TraianaSTPAdaptor,,,,,,RUNNING,
+ny-prod,ppfxiadp256,usadap1,,,,,,RUNNING,
+ny-prod,ppfxiadp257,broker-adap-BA-MT-GRP4-S2,BA-MT-GRP4-S2,,,12280,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp257,broker-adap-BA-MT-MDGRP-S1,BA-MT-MDGRP-S1,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp258,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp258,rex,ClobVS8,,,,,RUNNING,rex - 2.3.1.6
+ny-prod,ppfxiadp259,broker-adap-BA-MT-GRP3-S1,BA-MT-GRP3-S1,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp259,broker-adap-BA-MT-GRP4-S7,BA-MT-GRP4-S7,,,12280,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp260,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp260,MongoD,,,,,,RUNNING,
+ny-prod,ppfxiadp260,MongoS,,,,,,RUNNING,
+ny-prod,ppfxiadp260,UA-GRP1-S10(BNPPA|JPMT|STSBD|STSBE|JPMB|JPMD|JPMM|HSBCC|DBR|UBST|JPMC),,,,8826,,RUNNING,uadap - 4.5.1.19
+ny-prod,ppfxiadp262,broker-adap-BAOCXMT4,BA-OCX-MT-GRP1-S4,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp262,broker-adap-UBAMT1,BA-MT-GRP1-S1,,,16380,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp262,HAProxy,,,,,,RUNNING,
+ny-prod,ppfxiadp265,broker-adap-BA-MT-GRP1-S7,BA-MT-GRP1-S7,,,15580,,RUNNING,usrv - 7.1.77.2025.10.2
+ny-prod,ppfxiadp265,broker-adap-MTBAGRP2,BA-MT-GRP2-S1 ,,,16380,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp265,HAProxy,,,,,,RUNNING,
+ny-prod,ppfxiadp267,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp267,UA-GRP1-S15(UBSL|CZBKG|CZBKH|MNCITIA|STSBC|MSFXO|JPMX|JPMF|JPMK|DBZ|JPMJ),,,10.10.214.48,8934,,RUNNING,uadap - 4.5.1.19
+ny-prod,ppfxiadp268,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp268,SonicMQ,,,,,,NOT RUNNING,
+ny-prod,ppfxiadp268,UA-GRP1-S16(BNPPG|BNPPR|BNPPK|UBSA|UBSF|JUMPD|BOANO),,,,8934,,RUNNING,uadap - 4.5.1.19
+ny-prod,ppfxiadp268,UA-GRP1-S17(BNPPD|BNPPE|BNPPH|MNINFNXA|MSFXQ),,,,8935,,RUNNING,uadap - 4.5.0.81
+ny-prod,ppfxiadp271,Nginx,,,,,,RUNNING,
+ny-prod,ppfxiadp271,ReactBrands,,,,,,NOT RUNNING,
+ny-prod,ppfxiadp271,uig,,,,10180,,RUNNING,uig - 1.8.8
+ny-prod,ppfxiadp272,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp272,UA-GRP2-S4(XMN2450B|XMN2550A|XMN5770C|MNCMCA|MNMKSA|XMN21050Z|XMN2110X|XMN2110Y|XMN2450E),,,,8979,,RUNNING,uadap - 4.5.0.95
+ny-prod,ppfxiadp272,UA-GRP5-S1(ENKRKNZ|MNB2C2B|MNOSLA|GMNIA|ITBTA|MNCRPFA|ENWMUTEB),,,,8924,,RUNNING,uadap - 1.4.34.ccx
+ny-prod,ppfxiadp272,UA-GRP5-S2(ENBSTMA),,,,8925,,RUNNING,uadap - 1.4.34.ccx
+ny-prod,ppfxiadp277,invoicebuilder,,,,,,NOT RUNNING,invoicebuilder - 1.0.0
+ny-prod,ppfxiadp277,UA-GRP7-S1(NONE),,,fe80::b27b:25ff:fed4:3426,8944,,RUNNING,uadap - 4.5.1.11
+ny-prod,ppfxiadp278,broker-adap-BA-MT-GRP5-S1,BA-MT-GRP5-S1,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp278,broker-adap-BAOCXMT2,BA-OCX-MT-GRP1-S2,,,12280,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp278,HAProxy,,,,,,RUNNING,
+ny-prod,ppfxiadp27,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp27,SOCAT,,,,,,RUNNING,
+ny-prod,ppfxiadp27,UA-GRP2-S12(XMN2550Z|BTMUTKY|HCFXA|HCFXZ|XMN4710Z|XMN2970Z|RBCLA|XMN2800C|XMN4680A|XMN4680B|XMN2680Z|RBCLC),,,,8928,,RUNNING,uadap - 4.5.1.6
+ny-prod,ppfxiadp27,UA-GRP2-S16(XMN1690A|XMN1580D|EWVPA|MNBNYA|XMN2260Y|XMN1620A),,,,8921,,RUNNING,uadap - 4.5.0.95
+ny-prod,ppfxiadp281,UA-GRP4-S2(FXALL-MCMC-ADP|FXALL-MCBT-ADP|FXALL-MCBN-ADP|FXALL-BNTE|FXALL-CaceisLux|FXALL-PICT|FXALL-MCBHK|FXALL-MCBBKK|FXALL-MCBSP|FXALL-CTZN-ADP|FXALL-MCBL-ADP|FXALL-PNC|FXALL-MCBSYD|FXALL-MIGB|FXALL-HNB|FXALL-INTM|FXALL-MCBMB),,,,8930,,RUNNING,uadap - 4.5.1.15
+ny-prod,ppfxiadp281,UA-GRP4-S5(BBGINTM|BPIPELPA|BPIPEMDSA|EBSDA|EBSDB|DATATECA|REACTIVEINTM|MND3LPA|MNDATATECB|MND3JAVM),,,,8936,,RUNNING,4.5.1.20
+ny-prod,ppfxiadp282,orders-adap-direct-MARKETMAKER2,OA-MM2,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp282,orders-adap-direct-MVP1,OA-MVP1,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp284,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp284,InfluxDB,,,,,,RUNNING,
+ny-prod,ppfxiadp284,UA-GRP1-S11(MNDBA|DBD|UBSY|UBSK|UBSI|DBQ|MNCITIE|MNCITIF|MNCITIG|SCBJ|DBJ),,,,8925,,RUNNING,uadap - 4.5.1.19
+ny-prod,ppfxiadp285,broker-adap-BA-MT-GRP4-S8,BA-MT-GRP4-S8,,,12280,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp285,broker-adap-BA-MT-GRP9-S1,BA-MT-GRP9-S1,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp285,googleAuthService,,,,15580,,NOT RUNNING,
+ny-prod,ppfxiadp2,MongoConfig,,,,,,RUNNING,
+ny-prod,ppfxiadp2,MongoD,,,,,,RUNNING,
+ny-prod,ppfxiadp2,txnserver,NYC-RTS-01,,,8080,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp300,MongoD,,,,,,RUNNING,
+ny-prod,ppfxiadp300,MongoD,,,,,,RUNNING,
+ny-prod,ppfxiadp300,orders-adap-direct-PRO12,OA-PRO12,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp300,orders-adap-direct-PRO12,OA-PRO12,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp300,orders-adap-direct-WFNA2,OA2-WFNA,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp300,orders-adap-direct-WFNA2,OA2-WFNA,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp30,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp30,UA-GRP1-S5(ANZZ|MSFXZ|XMN4040Z|UBSZ|MSFXI|DBT|BOANF|UBSN|GSFXE),,,10.10.212.197,8922,,RUNNING,uadap - 4.5.1.19
+ny-prod,ppfxiadp33,Nginx,,,,,,RUNNING,
+ny-prod,ppfxiadp33,orders-adap-direct-AdminOA3,AdminOA3,,,12681,,RUNNING,usrv - 7.1.77.2025.10.3
+ny-prod,ppfxiadp33,orders-adap-direct-NotificationOA7,NS7,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp33,TraianaSTPAdaptor,,,,11880,,RUNNING,
+ny-prod,ppfxiadp43,orders-adap-direct-WFNA,OA-WFNA,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp43,orders-adap-OA5,FIDX-OA,,,11880,64.74.252.54:2506,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp43,TraianaSTPAdaptor,,,,11880,,RUNNING,
+ny-prod,ppfxiadp53,UA-GRP4-S3(BBGCIMBKL|BBGMCBMB|BBGCIMBSGP|BBG-REGIONS|BBGFCFXPROD|BHFBBG|BBGFBIT|BBGMCBL|BBGFBITSALES|BBGMIZI),,,,8931,,RUNNING,uadap - 4.5.1.4
+ny-prod,ppfxiadp53,UA-GRP4-S6(BBGFIBA|BBGDENIB|BBGMCBSP|BBGTKFB|MCBSYDBBG|BBGIDBT|BBGCIMBKL2|BBGBATCHMCBT|BBGMCBSYDESP|BBGHAPI|BBGCFXM),,,,8937,,RUNNING,uadap - 4.5.1.11
+ny-prod,ppfxiadp54,HAProxy,,,,,,RUNNING,
+ny-prod,ppfxiadp56,broker-adap-MTBAS,BA-MT1,,fe80::5e26:aff:fefe:74d4,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp58,broker-adap-BA-MT-GRP4-S9,BA-MT-GRP4-S9,,,12280,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp58,broker-adap-UBAMT3,BA-MT-GRP1-S3,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp58,HAProxy,,,,,,RUNNING,
+ny-prod,ppfxiadp5,orders-adap-direct-EMS-GRP1-S1,EMS-GRP1-S1,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp60,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp60,UA-GRP10-S1(MNGSFXALGOA|SOLDD|JPMS|DBS|DBY|UBSR|MNDBAB|MNDBAC|MNDBAD),,,,8939,,RUNNING,uadap - 4.5.1.19
+ny-prod,ppfxiadp60,UA-GRP2-S7(MNBNYB|MNBNYC|MNBNYD|MNBNYE|MNBNYF|VTFXA|VTFXB|VTFXZ|XMN2260X|XMN2260Z|VTFXM),,,,8980,,RUNNING,uadap - 4.5.1.12
+ny-prod,ppfxiadp61,broker-adap-BA-MT-GRP4-S4,BA-MT-GRP4-S4,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp61,broker-adap-MCBT,BA-MCBT,https://mcbt.global-pricing-system.com,,12280,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp62,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp62,UA-GRP3-S1(NTFXA|CZBKR|RBSR|HSBCR|BOANN|RBCLR|ANZR|MNCITIC|MNCITID|SCBC|XMN5770B|ANZD|EWVPI|MNCABR|ANZF|ANZN),,,,8935,,RUNNING,uadap - 4.5.1.17
+ny-prod,ppfxiadp62,UA-GRP3-S2(BARXE),,,,8938,,RUNNING,uadap - 4.5.0.93
+ny-prod,ppfxiadp63,broker-adap-BA-MT-GRP2-S4,BA-MT-GRP2-S4,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp63,ratebridge-pub-SG,,,,15580,,RUNNING,ratebridge - 2.1
+ny-prod,ppfxiadp63,SonicMQ,,,,,,RUNNING,
+ny-prod,ppfxiadp65,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp65,Jenkins,,,,,,RUNNING,
+ny-prod,ppfxiadp65,rex,MV-RS1,,,,,RUNNING,rex - 2.0.4
+ny-prod,ppfxiadp65,UA-GRP2-S3(MCMCSTA|XMN2810A|XMN2400Z|XMN11010P|XMN2940B|CORRA|XMN1580E|XMN11010F|MNINFNXB|RBCLC),,,,8937,,RUNNING,uadap - 4.5.0.95
+ny-prod,ppfxiadp67,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp67,RTNSSTPAdaptor,,,,,,NOT RUNNING,
+ny-prod,ppfxiadp67,UADAP218(C514),,,10.10.212.143,,,RUNNING,uadap - 2.3.1.c514
+ny-prod,ppfxiadp67,UA-GRP2-S2(MNStoneXA|XMN1850A|XMN2780A|XMN2110A|CITLA|XMN2940A|XMN2770A|XMN2770B),,,10.10.212.143,8929,,RUNNING,uadap - 4.5.0.95
+ny-prod,ppfxiadp68,broker-adap-BA-MT-GRP2-S7,BA-MT-GRP2-S7,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp68,mdg-MDGVS5,,,,15580,,RUNNING,mdg - 1.6.0
+ny-prod,ppfxiadp69,orders-adap-direct-CITIP,OA-CITIP,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp69,orders-adap-direct-PRO14,OA-PRO14,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp71,broker-adap-BA-MT-GRP2-S5,BA-MT-GRP2-S5,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp71,broker-adap-UBAMT2,BA-MT-GRP1-S2,,,12280,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp71,SOCAT,,,,,,RUNNING,
+ny-prod,ppfxiadp74,orders-adap-direct-INVESTORFX,OA-INVESTORFX,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp74,orders-adap-direct-OCX_MDF4,OCX-MDF4,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp75,orders-adap-direct-OAFCSTONE4,Direct-OAFCStone4,,,11680,64.74.252.72:2510,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp75,orders-adap-direct-Wl4,ppfxiadp75-OAWl4,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp78,broker-adap-BA-MT-GRP3-S8,BA-MT-GRP3-S8,,,12280,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp78,broker-adap-MTBAS,BA-MT2,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp78,HAProxy,,,,,,RUNNING,
+ny-prod,ppfxiadp78,mdg-BMDGVS1,,,,15580,,RUNNING,mdg - 1.5.9
+ny-prod,ppfxiadp80,orders-adap-direct-OCX_OA1,OCX-OA1,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp80,orders-adap-direct-Wl1,ppfxiadp80-OAWl1,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp81,broker-adap-BA-MT-GRP4-S1,BA-MT-GRP4-S1,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp81,broker-adap-BA-MT-GRP4-S5,BA-MT-GRP4-S5,,,12280,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp82,orders-adap-direct-PRO9II,OA1-PRO9,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp82,orders-adap-direct-Wl3,ppfxiadp82-OAWl3,https://Wl3.live.fxinside.net https://fixi1.live.fxinside.net ,,11880,64.74.252.23:2510,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp87,UA-GRP2-S14(MNBNYG|MNBNYH),,,,8937,,RUNNING,5.1.0
+ny-prod,ppfxiadp87,UA-GRP8-S1(CMESPENA),,,,8939,,RUNNING,5.1.0
+ny-prod,ppfxiadp90,orders-adap-direct-NotificationOA2,Notification-OA2,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp90,orders-adap-direct-NotificationOA5,NS5,,,12880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp90,RabbitMQ,,,,,,RUNNING,
+ny-prod,ppfxiadp90,TraianaSTPAdaptor,,,,12880,,RUNNING,
+ny-prod,ppfxiadp91,UA-GRP2-S5(SOLDE|STNXA|STNXB|MNMKSB|SFCNA|BARXH|BARXJ|HCFXE|XMN3350I|XMN1580A|SFCNB|MNSFCNC),,,,8979,,RUNNING,uadap - 4.5.0.95
+ny-prod,ppfxiadp91,UA-GRP2-S6(MCMCSTB|XMN5770D|MNIVSTCA),,,,8980,,RUNNING,uadap - 4.5.0.95
+ny-prod,ppfxiadp92,positions,,,,9080,,RUNNING,positions - 1.3.0
+ny-prod,ppfxiadp92,riskmanager-WS-GRP1-S2,,,,11880,,RUNNING,
+ny-prod,ppfxiadp92,TraianaSTPAdaptor,,,,11880,,RUNNING,
+ny-prod,ppfxiadp92,uig,,,,10180,,RUNNING,uig - 1.8.7
+ny-prod,ppfxiadp95,broker-adap-BA-MT-GRP1-S9,BA-MT-GRP1-S9,,,15580,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp97,orders-adap-direct-Wl9,OA-Wl9,,,11680,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp97,orders-adap-direct-WU1,OA-WU1,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiadp97,TraianaSTPAdaptor,,,,11880,,RUNNING,
+ny-prod,ppfxiadp98,Adminapiserver,ADMIN-API-G1-S1,,,,,,Up,0.3.1-snapshot:2024090510-505351a
+ny-prod,ppfxiadp98,aeron,,,,,,RUNNING,
+ny-prod,ppfxiadp98,Dockers,,,,,,RUNNING,
+ny-prod,ppfxiadp98,Nginx,,,,,,RUNNING,
+ny-prod,ppfxiadp98,UA-GRP1-S18(BNPPX|BNPP12|BNPPJ|BNPPW|MSFXK|SCBG|XMN24120A|XMN24120C),,,,8935,,RUNNING,uadap - 4.5.0.81
+ny-prod,ppfxiadp98,UA-GRP1-S19(UBSQ|BARXL|ANZG|ANZH|ANZI|ANZJ|ANZK|ANZL|UBSO|UBSP|BARXK|HSBCA|BNPPZ|MSFXG),,,,8934,,RUNNING,uadap - 4.5.1.19
+ny-prod,ppfxianldb1,Oracle,,,,,,RUNNING,
+ny-prod,ppfxianlstdb1,Oracle,,,,,,RUNNING,
+ny-prod,ppfxiapp4,orders-adap-direct-AdminOA,AdminOA,,,8080,,RUNNING,usrv - 7.1.77.2025.10.3
+ny-prod,ppfxiapp4,stp-client,,,,8080,,NOT RUNNING,
+ny-prod,ppfxiapp9,orders-adap-direct-MIZUHO,ppfxiapp9-OAMIZHO,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,ppfxiarchdb1_old,Oracle,,,,,,RUNNING,
+ny-prod,ppfxiarchdb1_old,report-server,,,,,,RUNNING,
+ny-prod,ppfxiarchdb1,Oracle,,,,,,RUNNING,
+ny-prod,ppfxiarchdb1,Oracle,,,,,,RUNNING,
+ny-prod,ppfxiarchdb1,Oracle,,,,,,RUNNING,
+ny-prod,ppfxibirt2,report-server,,,,,,RUNNING,
+ny-prod,ppfxidb1,Oracle,,,,,,RUNNING,
+ny-prod,ppfximon7,gridmon-BS2,GM-SUPPORT2,,,10880,,RUNNING,grdmon - 7.1.77.2025.10
+ny-prod,ppfximon7,gridmon,GM-SUPPORT,,,9680,,RUNNING,grdmon - 7.1.77.2025.10
+ny-prod,ppfximon7,MySQL,,,,,,RUNNING,
+ny-prod,ppfximondb2,gridmon,GM-CUST1,,,9680,,RUNNING,grdmon - 7.1.77.2025.10
+ny-prod,ppfximondb2,gridmon-MT2,GM-CUST3,,,10880,,RUNNING,grdmon - 7.1.77.2025.10
+ny-prod,ppfximondb2,MySQL,,,,,,RUNNING,
+ny-prod,ppfximongos1,HAProxy,,,,,,RUNNING,
+ny-prod,ppfximongos1,MongoS,,,,,,RUNNING,
+ny-prod,ppfximongos2,HAProxy,,,,,,RUNNING,
+ny-prod,ppfximongos2,MongoS,,,,,,RUNNING,
+ny-prod,ppfxisoin4,SonicMQ,,,,,,RUNNING,
+ny-prod,ppfxistdb1,MongoD,,,,,,RUNNING,
+ny-prod,ppfxistdb1,Oracle,,,,,,RUNNING,
+ny-prod,ppfxistdb2,MongoD,,,,,,RUNNING,
+ny-prod,ppfxistdb2,MongoS,,,,,,RUNNING,
+ny-prod,ppfxistdb2,Oracle,,,,,,RUNNING,
+ny-prod,ppfxistdb2,report-server,,,,,,RUNNING,
+ny-prod,ppfxistdb3,Oracle,,,,,,RUNNING,
+ny-prod,ppfxistdb3,UA-GRP3-S3(MHSTA|MHSTB|MHSTC|MHSTR|XMN11010G|BNPPC|SGR),,,,8939,,RUNNING,uadap - 4.5.0.81
+ny-prod,ppmdf2,mdf-OCXV4MDF2,,,,,,RUNNING,mdf - 1.5.3.1
+ny-prod,ppmdf2,mdf-OCXV4MDF5,,,,,,RUNNING,mdf - 1.5.3.1
+ny-prod,ppmdf3,mdf-OCXV4MDF3,,,,,,RUNNING,mdf - 1.5.3.1
+ny-prod,ppmdf3,mdf-OCXV4MDF8,,,,,,RUNNING,mdf - 1.5.3.1
+ny-prod,ppmdf6,mdf-OCXV4MDF10,,,,,,RUNNING,mdf - 1.5.3.1
+ny-prod,ppmdf6,mdf-OCXV4MDF15,,,,,,RUNNING,mdf - 1.5.3.1
+ny-prod,ppmdf7,qemu-kvm,,,,,,RUNNING,
+ny-prod,ppmdf8,mdf-OCXV4MDF4,,,,,,RUNNING,mdf - 1.5.3.1
+ny-prod,ppmdf8,mdf-OCXV4MDF6,,,,,,RUNNING,mdf - 1.5.3.1
+ny-prod,ppmdf9,mdf-OCXV4MDF11,,,,,,RUNNING,mdf - 1.5.3.1
+ny-prod,ppmdf9,mdf-OCXV4MDF12,,,,,,RUNNING,mdf - 1.5.3.1
+ny-prod,ppmdf9,mdf-OCXV4MDF9,,,,,,RUNNING,mdf - 1.5.3.1
+ny-prod,ppmdg1,mdg-MDGVS1,,,,,,RUNNING,mdg - 1.6.0
+ny-prod,ppmdg1,mdg-MDGVS9,,,,,,RUNNING,mdg - 1.6.0
+ny-prod,ppmdg2,mdg-MDGVS7,,,,,,RUNNING,mdg - 1.6.0
+ny-prod,ppmdg2,UA-GRP1-S8(GSFXC|GSFXG|GSFXY|JPMY|SGA|SCBF|JPMV|SCBB|BOANG),,,,8824,,RUNNING,uadap - 4.5.0.81
+ny-prod,ppmdg3,mdg-MDGVS12,,,,,,RUNNING,mdg - 1.6.0
+ny-prod,ppmdg3,mdg-MDGVS2,,,,,,RUNNING,mdg - 1.6.0
+ny-prod,ppmdg3,mdg-MDGVS4,,,,,,RUNNING,mdg - 1.6.0
+ny-prod,ppmdg4,mdg-MDGVS10,,,,,,RUNNING,mdg - 1.6.0
+ny-prod,ppmdg4,mdg-MDGVS3,,,,,,RUNNING,mdg - 1.6.0
+ny-prod,ppmdg5,mdg-MDGVS8,,,,,,RUNNING,mdg - 1.6.0
+ny-prod,ppmisdb1,Oracle,,,,,,RUNNING,
+ny-prod,ppmisdb1,Oracle,,,,,,RUNNING,
+ny-prod,ppmisdb1,report-server,,,,,,RUNNING,
+ny-prod,ppmisdb1,report-server,,,,,,RUNNING,
+ny-prod,ppmisstdb1,InfluxDB,,,,,,RUNNING,
+ny-prod,ppmisstdb1,meanalyzer5,MEAnalyzer5,,,,,RUNNING,meanalyzer - 1.5.0
+ny-prod,ppmisstdb1,meanalyzer,MEAnalyzer4,,,,,RUNNING,meanalyzer - 1.5.0
+ny-prod,ppmisstdb1,Oracle,,,,,,RUNNING,
+ny-prod,ppmongo001,MongoD,,,,,,RUNNING,
+ny-prod,ppmongo001,MongoS,,,,,,RUNNING,
+ny-prod,ppmongo002,MongoD,,,,,,RUNNING,
+ny-prod,ppmongo002,MongoS,,,,,,RUNNING,
+ny-prod,ppmongo002,UA-GRP1-S9(BOANE|BOANY|DBC|DBX|UBSG|BNPPL|BNPPM|BNPPN|BOANC|JPMW),,,,8825,,RUNNING,uadap - 4.5.1.19
+ny-prod,ppmongo004,MongoD,,,,,,RUNNING,
+ny-prod,ppmongo005,MongoD,,,,,,RUNNING,
+ny-prod,ppmongo006,MongoD,,,,,,RUNNING,
+ny-prod,ppmq2,IBM MQ,,,,,,RUNNING,
+ny-prod,pprabbit001,IBM MQ,,,,,,RUNNING,
+ny-prod,pprabbit001,RabbitMQ,,,,,,RUNNING,
+ny-prod,pprabbit002,RabbitMQ,,,,,,RUNNING,
+ny-prod,pprabbit003,orders-adap-direct-NotificationOA8,NS8,,,11880,,RUNNING,usrv - 7.1.77.2025.10
+ny-prod,pprabbit003,RabbitMQ,,,,,,RUNNING,
+ny-prod,pprabbit003,TraianaSTPAdaptor,,,,11880,,RUNNING,
+ny-prod,pprabbit004,gridmon-CUST2,GM-CUST2,,,10880,,RUNNING,grdmon - 7.1.77.2025.10
+ny-prod,pprabbit004,gridmon,GM-RABBITTEST,,,9680,,RUNNING,grdmon - 7.1.77.2025.10
+ny-prod,pprabbit004,MySQL,,,,,,RUNNING,
+ny-prod,pprabbit004,RabbitMQ,,,,,,RUNNING,
+ny-prod,pprabbit004,ratebridge-pub-UAT,,,,10880,,RUNNING,ratebridge - 1.1
+ny-prod,ppsog02,aeron,,,,,,RUNNING,
+ny-prod,ppsog02,gateway-SOG6,SOG6,,,,,RUNNING,gateway - 2.1.2.1
+ny-prod,ppsog02,meanalyzer8,MEAnalyzer8,,,,,RUNNING,meanalyzer - 1.5.0
+ny-prod,ppsog03,aeron,,,,,,RUNNING,
+ny-prod,ppsog03,gateway-SOG3,SOG3,,,,,RUNNING,gateway - 2.1.2.1
+ny-prod,pptruefx1,MySQL,,,,,,RUNNING,
+ny-prod,pptruefx1,Nginx,,,,,,RUNNING,
+ny-prod,pptruefx2,fan,,,,,,NOT RUNNING,
+ny-prod,pptruefx2,Nginx,,,,,,RUNNING,
+ny-prod,pptruefx2,rates-old,,,,,,NOT RUNNING,
+ny-prod,pptruefx2,rates,,,,,,RUNNING,
+ny-prod,pptruefx2,truefx,,,,,,NOT RUNNING,
+ny-prod,pptruefx2,truefxStreamingServer,,,,,,NOT RUNNING,truefxStreamingServer - 1.0.0
+ny-prod,ppwl2,aeron,,,,,,RUNNING,
+ny-prod,ppwl2,UADAP227(BOFAALGO),,,fe80::16fe:b5ff:fe6a:b2ac,7212,,RUNNING,uadap - 4.3.82.1
+ny-prod,ppwl2,UA-GRP2-S17(XMN2460A|XMN5770R|MCMCSTR|XMN11010R|XMN2920D|CAPDB),,,fe80::16fe:b5ff:fe6a:b2ac,8959,,RUNNING,uadap - 4.5.1.19
+ny-prod,ppwl2,UA-GRP2-S8(SOLDC|XMN2230Z|XMN5770A|BARXF|BARXG|XMN2110Z|XMN2230A|XMN2260D),,,fe80::16fe:b5ff:fe6a:b2ac,8979,,RUNNING,uadap - 4.5.1.12

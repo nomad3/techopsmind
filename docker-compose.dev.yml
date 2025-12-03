@@ -1,0 +1,48 @@
+version: '3.8'
+
+# Simplified Docker Compose for Development
+# Run with: docker-compose -f docker-compose.dev.yml up
+
+services:
+  # Main SRE Assistant Application
+  sre-assistant:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: integral-sre-dev
+    restart: unless-stopped
+    environment:
+      # Load from .env file
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - CONFLUENCE_URL=${CONFLUENCE_URL}
+      - CONFLUENCE_USER=${CONFLUENCE_USER}
+      - CONFLUENCE_TOKEN=${CONFLUENCE_TOKEN}
+      - SLACK_BOT_TOKEN=${SLACK_BOT_TOKEN}
+      - SLACK_ALERT_CHANNEL_ID=${SLACK_ALERT_CHANNEL_ID}
+      - SLACK_WEBHOOK_URL=${SLACK_WEBHOOK_URL}
+      - LOG_LEVEL=${LOG_LEVEL:-DEBUG}
+      - USER_EMAIL=${USER_EMAIL:-sre@example.com}
+      # Point to host machine for OpenTSDB if you have one running
+      # - OPENTSDB_URL=http://host.docker.internal:4242
+    volumes:
+      # Mount local code for development (hot reload)
+      - ./integral_sre:/app/integral_sre
+      - ./docs:/app/docs
+
+      # Persistent data
+      - ./integral_sre/data:/app/integral_sre/data
+
+      # Mount .env file
+      - ./.env:/app/.env:ro
+    ports:
+      - "8000:8000"  # Expose for potential HTTP API
+    networks:
+      - sre-network
+    stdin_open: true
+    tty: true
+    # For MCP stdio, we'll use stdin/stdout
+    command: ["python", "-m", "integral_sre.mcp_server"]
+
+networks:
+  sre-network:
+    driver: bridge

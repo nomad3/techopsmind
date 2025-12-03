@@ -1,0 +1,119 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: opsmind-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./opsmind:/app/opsmind:ro
+      - ./integral_sre:/app/integral_sre:ro
+      - ./core:/app/core:ro
+      - ./plugins:/app/plugins:ro
+      - ./docs:/app/docs:ro
+      - ./config:/app/config:ro
+      - backend-data:/app/data
+    environment:
+      - PYTHONUNBUFFERED=1
+      - ALLOWED_ORIGINS=${ALLOWED_ORIGINS:-https://techopsmind.com,https://www.techopsmind.com}
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - CONFLUENCE_URL=${CONFLUENCE_URL}
+      - CONFLUENCE_USER=${CONFLUENCE_USER}
+      - CONFLUENCE_TOKEN=${CONFLUENCE_TOKEN}
+      - SLACK_BOT_TOKEN=${SLACK_BOT_TOKEN}
+      - SLACK_ALERT_CHANNEL_ID=${SLACK_ALERT_CHANNEL_ID}
+      - SLACK_OPS_CHANNEL_ID=${SLACK_OPS_CHANNEL_ID}
+      - PROMETHEUS_URL=${PROMETHEUS_URL}
+      - PROMETHEUS_LD4_URL=${PROMETHEUS_LD4_URL}
+      - PROMETHEUS_TY3_URL=${PROMETHEUS_TY3_URL}
+      - PROMETHEUS_SG_URL=${PROMETHEUS_SG_URL}
+      - PROMETHEUS_UAT_URL=${PROMETHEUS_UAT_URL}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    networks:
+      - opsmind-network
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        - VITE_API_BASE_URL=https://techopsmind.com
+    container_name: opsmind-frontend
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - opsmind-network
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  nginx:
+    image: nginx:alpine
+    container_name: opsmind-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx/conf.d:/etc/nginx/conf.d:ro
+      - certbot-data:/var/www/certbot:ro
+      - certbot-conf:/etc/letsencrypt:ro
+      - nginx-cache:/var/cache/nginx
+    depends_on:
+      - backend
+      - frontend
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    networks:
+      - opsmind-network
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  certbot:
+    image: certbot/certbot
+    container_name: opsmind-certbot
+    volumes:
+      - certbot-data:/var/www/certbot
+      - certbot-conf:/etc/letsencrypt
+    entrypoint: "/bin/sh -c 'trap exit TERM; while :; do certbot renew; sleep 12h & wait $${!}; done;'"
+    networks:
+      - opsmind-network
+
+volumes:
+  backend-data:
+    driver: local
+  certbot-data:
+    driver: local
+  certbot-conf:
+    driver: local
+  nginx-cache:
+    driver: local
+
+networks:
+  opsmind-network:
+    driver: bridge

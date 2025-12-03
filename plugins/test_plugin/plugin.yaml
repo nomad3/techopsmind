@@ -1,0 +1,6 @@
+name: "test_plugin"
+version: "0.1.0"
+author: "OpsMind Team"
+description: "Minimal test plugin to validate plugin architecture"
+class_name: "TestPlugin"
+tools_count: 2

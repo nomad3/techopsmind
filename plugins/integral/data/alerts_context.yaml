@@ -1,0 +1,255 @@
+timeframe:
+  scope: "multi-week (all alert batches pasted in this chat)"
+  granularity:
+    - 10m buckets (native from fxcloudwatch-alert)
+    - daily rollups (what we've been producing)
+    - weekly synthetic rollup (what this YAML represents)
+  assumption: "all pasted alerts are production (PROD-*) and from the same FX/Trading multi-region platform"
+
+ingestion_sources:
+  primary:
+    - fxcloudwatch-alert
+    - mail/slack-style broadcast "@all" messages
+  shape:
+    - "highly repetitive, code-based alerts, same pattern every 10 minutes in some regions"
+    - "some alerts are single-occurrence, some are burst (10–500+ in 10m)"
+  reliability_notes:
+    - "multiple apps emit the same error code"
+    - "some codes appear across regions (meaning: not purely infra, but shared app/integration logic)"
+    - "volume is sometimes a function of time-of-day processing waves, especially SG + NYC"
+
+global_observations:
+  1_topology:
+    - "platform is clearly multi-region: LDN, NYC, SG, TOK dominate"
+    - "LDN and NYC are the noisiest, SG is loud but very pattern-based, TOK is low-volume but extremely repetitive"
+    - "apps with OA, ADAP, CLOB, UA-GRP*, LOA-* are the main emitters"
+  2_noise_character:
+    - "majority of alerts are Sev 3 (not Sev 1/2), so current alert surface is **availability-ish + validation-ish** but not real outages"
+    - "a large part of the page volume is **rate-based error detection**: 'System has detected N.00 occurrence… in last 10 minutes'"
+    - "this means tuning can be done at the detector level without touching the apps first"
+  3_recurring_error_families:
+    clb_family:
+      codes: ["CLB-XX-029", "CLB-XX-012"]
+      main_hosts: ["LClobVS1 (lpclob01)", "TClobVS1 (tpclob001)"]
+      regions: ["PROD-LDN", "PROD-TOK (for CLB-XX-012)"]
+      pattern: "bursty, every 10–30 minutes, sometimes 50–100+ occurrences in 10m"
+      probable_layer: "CLOB/venue/services layer, London concentration"
+    fcc_family:
+      codes: ["FCC-XX-008", "FCC-XX-035", "FCC-XX-039", "FCC-XX-046", "FCC-XX-036"]
+      main_hosts:
+        - "TUADAP7 (tpadp002) — TOK"
+        - "SUADAP4 (sgfxiadp14) — SG"
+        - "SUADAP3 (sgfxiadp14) — SG"
+        - "UA-GRP2-S3 (ppfxiadp65) — NYC"
+        - "UADAP220 (ppfxiadp190) — NYC"
+        - "LUA-GRP1-S1 (lpadp004) — LDN"
+      pattern: "global ADAP/UA layer — shows same family code in 4 regions, so root cause can be shared logic, shared upstream, or shared data feed"
+    plt_family:
+      codes: ["PLT-XX-010", "PLT-MT4-020", "PLT-MT4-023"]
+      emitters:
+        - "LOA-SS2 (lpapp013) — LDN"
+        - "LOA-WL3 (lpapp012) — LDN"
+        - "SG-OA1 (sgfxiadp3) — SG"
+        - "ppfxiadp75-OAWl4 (ppfxiadp75) — NYC"
+        - "TYO-RETOA1 (tpapp006) — TOK"
+      pattern: "platform-level OA/SS workflow errors, low-to-medium volume but **very persistent**"
+    db_persistence_family:
+      codes: ["TLNK-ORA-001"]
+      region: "NYC (AdminOA*, ppfxiadp33, ppfxiapp4, ppfxiadp207, etc.)"
+      pattern: "1–3 occurrences per 10m; looks like transient DB/link issues, could be connection pool exhaustion or intermittent ORA on integration tier"
+    sog_family:
+      codes: ["SOG-XX-003"]
+      region: "NYC"
+      emitters: ["SOG1 (ppfxiadp241)", "SOG2 (ppfxiadp239)", "SOG6 (ppsog02)"]
+      note: "this appears **later** in the timeline than the initial LDN/SG noise — so it's a new-ish or reactivated alert surface"
+    pii_isin_admin_family:
+      codes: ["PII-XX-004", "ISIN-XX-001"]
+      region: "SG"
+      emitter: "SG-ADMIN1 (sgfxiadp4)"
+      pattern: "low-to-medium volume, often paired with other SG ADMIN alerts in the same 10m window → this looks like an administrative / reference-data / validation wave"
+  4_day_shape:
+    - "SG starts very early (00:00–04:00 GMT) with constant (FCC-XX-035) on SUADAP4 every 10 minutes → this is pure alert spam if unfiltered"
+    - "NYC peaks around 14:00–21:00 GMT with UA-GRP2-S3 (ppfxiadp65) FCC-XX-008 waves and UADAP220 FCC-XX-046"
+    - "LDN has very spiky CLOB at :16, :26, :36, :46, :56 minutes → likely batch/check script cadence"
+  5_primary_conclusion:
+    - "we are not looking at 200 independent problems — we are looking at **~8 high-chatter sources** cloned across regions and services, creating hundreds of lines/day"
+    - "most of this can be reduced by **bucketed aggregation + per-host caps + daylight-aware schedules**"
+
+per_region:
+  PROD-LDN:
+    dominant_alerts:
+      - "CLB-XX-029 on LClobVS1 (lpclob01) — often 10, 19, 27, 30, 41, 44, 52, 58, 102 occurrences in 10m"
+      - "JMS.GenericError (PLT-XX-010) on LOA-SS2 / LOA-WL3 / LOA-WL-EMS1"
+      - "FCC-XX-008 and FCC-XX-046 on LUADAP43, LUA-GRP1-S1, LUA-GRP1-S3, LUA-GRP4-S1"
+    pattern:
+      - "CLOB spikes every ~10m in multiple hours → likely a monitor that fires on **count > threshold** for one host"
+      - "LDN is the single biggest noise source across all weeks you pasted"
+    probable_causes:
+      - "CLOB service issues (backlog, feed, counterparty effect) OR the detector is set too low"
+      - "LOA-* OA/SS services throwing JMS generic errors could be integration or queue depth/transient MQ issues"
+    tuning_ideas:
+      - "convert CLB-XX-029 to **per-30m aggregated** alert (1 alert/30m with max, p95, count)"
+      - "add host whitelist so only real client-facing CLOBs page"
+      - "reduce JMS.GenericError to 1 per 15m per service"
+  PROD-NYC:
+    dominant_alerts:
+      - "UA-GRP2-S3 (ppfxiadp65): FCC-XX-008 — the single LOUDEST one in NYC"
+      - "UADAP220 (ppfxiadp190): FCC-XX-046 — steady background noise"
+      - "AdminOA*, OA-SS2, BA-MT-GRP* : DB Persistence (TLNK-ORA-001), RFS-XX-003, MFD-VAL-004, MFD-VAL-003, MFD-VAL-006"
+      - "SOG-XX-003 waves on SOG1/SOG2/SOG6 later in the timeline"
+    pattern:
+      - "NYC looks like the region where **application-level validation and reference-data errors** are surfaced to ops"
+      - "several codes co-fire in the same 10m window (FCC-XX-046, FCC-XX-008, JMS, RFS, MFD) → suggests common upstream or common batch"
+    tuning_ideas:
+      - "for UA-GRP2-S3 FCC-XX-008 → cap at 1 alert / 10m / service with count payload"
+      - "for UADAP220 FCC-XX-046 → move to WARN unless count > X or for ≥3 consecutive windows"
+      - "for DB Persistence TLNK-ORA-001 → add connectivity sub-check to avoid paging on 1-off ORA"
+  PROD-SG:
+    dominant_alerts:
+      - "SUADAP4 (sgfxiadp14): FCC-XX-035 **every 10 minutes** (this is the single most predictable noise across everything you sent)"
+      - "SUADAP3 and SUADAP1: FCC-XX-046 (later in timeline)"
+      - "SG-ADMIN1: PII-XX-004, ISIN-XX-001 (admin/ref-data)"
+      - "SG-OA1: PLT-XX-010"
+      - "SG-OA5: PLT-MT4-020 with **469 occurrences in 10m** → massive anomaly vs baseline"
+    interpretation:
+      - "SG is running scheduled/periodic processes that always trip the same detectors"
+      - "looks more like 'this process emitted 30 validation errors' than 'service down'"
+    tuning_ideas:
+      - "for SUADAP4 FCC-XX-035: raise threshold from 30 → 60 or change to 30-per-30m aggregated"
+      - "for SG-ADMIN1 PII/ISIN: mark as INFO unless consecutive 3 windows fail"
+      - "for PLT-MT4-020 469 occurrences: create a separate 'burst' alert with higher severity + include recent change/deploy metadata"
+  PROD-TOK:
+    dominant_alerts:
+      - "TUADAP7 (tpadp002): FCC-XX-008 — all day, 1–11 occurrences, every 10m"
+      - "TClobVS1 (tpclob001): CLB-XX-012 — less frequent than LDN but same functional area"
+      - "TYO-RETOA1 (tpapp006): PLT-XX-010 (less frequent)"
+    interpretation:
+      - "TOK is a **low-volume mirror** of the LDN/SG problems — so likely same product family / same business logic"
+      - "TUADAP7 could be a good candidate for 'do not page at night' or 'require 3 windows to fire'"
+
+error_families_detailed:
+  CLB-XX-029:
+    description: "CLOB-level issue / matching or liquidity service issue in LDN"
+    behavior: "emits huge counts: 10 → 19 → 25 → 27 → 30 → 41 → 44 → 52 → 58 → 102 in 10m"
+    risk: "volume spam, not necessarily user-visible major outage"
+    action:
+      - "create metric: clb_xx_029.count_10m"
+      - "alert if count_10m > 80 OR if above 30 for 3 consecutive windows"
+      - "publish business-facing metric: affected_symbols / affected_clients (if available)"
+  FCC-XX-008:
+    description: "frequent, global, comes from ADAP/UA groups in NYC, LDN, TOK"
+    behavior: "1–36 occurrences per 10m; in NYC later jumps to 60/10m for UA-GRP2-S3"
+    interpretation: "likely a validation / feed / upstream-rule failure, not infra"
+    action:
+      - "move low-count to WARN"
+      - "only page when count > 20/10m OR 3 windows"
+  FCC-XX-035:
+    description: "SG-only, SUADAP4, every 10m, always 30"
+    interpretation: "misconfigured detector or permanent data condition"
+    action:
+      - "silence via periodic-job profile"
+      - "or make it 'heartbeat OK=0 alerts', i.e. only alert if **not** seen"
+  FCC-XX-046:
+    description: "NYC + LDN + SG later; low-count (1–5) but very persistent"
+    interpretation: "good candidate for aggregation by service-group"
+    action:
+      - "group by region+service and send 1 message/hour"
+  PLT-XX-010:
+    description: "JMS.GenericError on OA/LOA services"
+    interpretation: "often 1 occurrence, rarely >3"
+    action:
+      - "downgrade to INFO unless >=3 in 10m OR 2+ services at once"
+  TLNK-ORA-001:
+    description: "DB persistence / Oracle / link failure"
+    issuer: "AdminOA family in NYC"
+    action:
+      - "add runbook to auto-check DB connectivity, pool size, and retry failures"
+  SOG-XX-003:
+    description: "NYC SOG services, bursty on a single day"
+    note: "this is **newer** than the core weekly patterns → needs watchlist"
+  PII-XX-004:
+    description: "SG admin/ref-data, always with other admin alerts"
+    action:
+      - "keep as non-paging event; forward to data-quality channel"
+
+runbook_pointers:
+  clob_ldn:
+    trigger: "CLB-XX-029 > 30 in 10m on LClobVS1"
+    steps:
+      - "check CLOB service health in LDN"
+      - "check venue / counterparty connectivity"
+      - "check latest deploy/change in the last 30m"
+      - "if repeated 3x → raise to Sev 2 and notify trading ops"
+  ua_grp2_s3_nyc:
+    trigger: "FCC-XX-008 > 20 in 10m"
+    steps:
+      - "check UA-GRP2-S3 app logs for input validation failures"
+      - "check data feed / reference data freshness"
+      - "if feed ok → flag as 'expected batch noise' and suppress for 60m"
+  suadap4_sg:
+    trigger: "FCC-XX-035 every 10m"
+    steps:
+      - "if job ran successfully → mark as OK"
+      - "if job did not run → raise, because absence of this alert would be the anomaly"
+  tuadap7_tok:
+    trigger: "FCC-XX-008 3 consecutive windows"
+    steps:
+      - "check TUADAP7 service status"
+      - "check upstream ADAP cluster"
+      - "if single window only → ignore"
+  adminoa_db_nyc:
+    trigger: "Database.Persistence (TLNK-ORA-001)"
+    steps:
+      - "check Oracle/DB connectivity from NYC app node"
+      - "check pool size and retry counts"
+      - "if recurring across AdminOA1/2/3 → escalate to DB team"
+
+high_chatter_services:
+  - name: "LClobVS1"
+    host: "lpclob01"
+    region: "PROD-LDN"
+    alert_code: "CLB-XX-029"
+    baseline: "10-30 occurrences per 10m"
+    action_threshold: "> 80 per 10m OR 3 consecutive windows > 30"
+  - name: "SUADAP4"
+    host: "sgfxiadp14"
+    region: "PROD-SG"
+    alert_code: "FCC-XX-035"
+    baseline: "30 occurrences every 10m (constant)"
+    action_threshold: "absence of alert (inverted monitoring)"
+  - name: "TUADAP7"
+    host: "tpadp002"
+    region: "PROD-TOK"
+    alert_code: "FCC-XX-008"
+    baseline: "1-11 occurrences per 10m (continuous)"
+    action_threshold: "> 15 per 10m OR 3 consecutive windows"
+  - name: "UA-GRP2-S3"
+    host: "ppfxiadp65"
+    region: "PROD-NYC"
+    alert_code: "FCC-XX-008"
+    baseline: "1-36 occurrences per 10m, peaks to 60"
+    action_threshold: "> 30 per 10m OR multi-service failure"
+  - name: "UADAP220"
+    host: "ppfxiadp190"
+    region: "PROD-NYC"
+    alert_code: "FCC-XX-046"
+    baseline: "1-5 occurrences per 10m (steady)"
+    action_threshold: "> 10 per 10m OR 3 consecutive windows"
+  - name: "LOA-SS2"
+    host: "lpapp013"
+    region: "PROD-LDN"
+    alert_code: "PLT-XX-010"
+    baseline: "1-3 occurrences per 10m"
+    action_threshold: ">= 3 per 10m OR 2+ LOA services at once"
+
+kpi_candidates:
+  - name: "alerts_per_region_per_day"
+    target: "↓ 50% in 2 weeks"
+  - name: "unique_services_paging_per_day"
+    target: "↓ to < 20"
+  - name: "repeat_alert_ratio"
+    description: "repeats / total"
+    target: "< 0.35"
+  - name: "new_surface_alerts"
+    description: "alerts from new error-code/region pairs"
+    target: "auto-flag, not necessarily reduce"

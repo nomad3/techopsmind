@@ -1,0 +1,3 @@
+databricks_host: "${DATABRICKS_HOST}"
+databricks_token: "${DATABRICKS_TOKEN}"
+databricks_http_path: "${DATABRICKS_HTTP_PATH}"

@@ -1,0 +1,79 @@
+# Integral SRE Assistant Configuration
+
+# Data sources
+data:
+  alerts_path: "integral_sre/data/alerts.csv"
+  incidents_path: "integral_sre/data/incidents.csv"
+  capacity_path: "integral_sre/data/capacity.csv"
+
+# Gemini AI Configuration
+gemini:
+  model: "gemini-2.0-flash-exp"
+  temperature: 0.1
+  max_tokens: 2048
+  prompt_template_path: "ai_prompts/sre_agent.md"
+
+# Confluence Configuration
+confluence:
+  base_url: "${CONFLUENCE_URL}"
+  space_key: "CS"  # Client Solutions - accessible space (change to SRE once permissions granted)
+  runbook_labels: ["runbook", "sre", "production", "operations"]
+  pages_to_monitor: ["SRE-Runbooks", "Alert-Response", "Capacity-Planning", "Runbooks"]
+  # Alternative accessible spaces: INTEGRALWA, PLATFORM, ANALYTICS, CREDITNET, PE
+  # See CONFLUENCE_ACCESS_REPORT.md for full access analysis
+
+# Slack Configuration
+slack:
+  webhook_url: "${SLACK_WEBHOOK_URL}"
+  channel: "#sre-digest"
+  mention_on_critical: true
+  digest_schedule: "0 9 * * *"  # Daily at 9 AM
+
+# Regional Configuration
+regions:
+  SG:
+    name: "Singapore"
+    timezone: "Asia/Singapore"
+    emoji: "🌏"
+  NY:
+    name: "New York"
+    timezone: "America/New_York"
+    emoji: "🌎"
+  LN:
+    name: "London"
+    timezone: "Europe/London"
+    emoji: "🌍"
+  TK:
+    name: "Tokyo"
+    timezone: "Asia/Tokyo"
+    emoji: "🗾"
+
+# Alert Severity Mapping
+severity:
+  1: "INFO"
+  2: "WARNING"
+  3: "ERROR"
+  4: "CRITICAL"
+
+# Capacity Thresholds
+capacity:
+  cpu_warning: 75
+  cpu_critical: 85
+  memory_warning: 80
+  memory_critical: 90
+  disk_warning: 75
+  disk_critical: 85
+
+# Triage Configuration
+triage:
+  lookback_hours: 24
+  min_incident_count: 3
+  correlation_window_minutes: 30
+
+# Digest Configuration
+digest:
+  lookback_hours: 24
+  max_alerts: 50
+  max_incidents: 10
+  include_capacity: true
+  include_confluence: true

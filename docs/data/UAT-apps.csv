@@ -1,0 +1,316 @@
+mv-demo,mvapidc1,Consul,,,,,,Up,
+mv-demo,mvapidc1,Dataanalyticsapi,,,,,(healthy),,Up,2.1.1:375125
+mv-demo,mvapidc1,Dockers,,,,,,RUNNING,
+mv-demo,mvapidc1,Kong,,,,8001,,Up,2.0.4:1.1.0
+mv-demo,mvapidc1,Marketsignals1,,,,,(healthy),,Up,1.1.0:372309
+mv-demo,mvapidc1,Nginx,,,,,,RUNNING,
+mv-demo,mvapidc1,postgres,,,,,,,
+mv-demo,mvapidc1,postgres,,,,5432,,Up,9.6
+mv-demo,mvapidc1,Prometheus,,,,(healthy),,Up,v2.22.0:1.0.0
+mv-demo,mvapidc1,SOCAT,,,,,,RUNNING,
+mv-demo,mvapidc1,Unifiedui,,,,8084,,Up,1.7.1:202510241842-cf75230
+mv-demo,mvapidc2,Adminapiserver,,,(healthy) 8080/tcp,,,,,Up,0.3.1-snapshot:2024090510-505351a
+mv-demo,mvapidc2,Consul,,,,,,Up,
+mv-demo,mvapidc2,Dockers,,,,,,RUNNING,
+mv-demo,mvapidc2,Integralpayment,,,,,(healthy),,Up,1.0.0:2025012922-9d0f393
+mv-demo,mvapidc2,Kong,,,,8001,,Up,2.0.4:1.1.0
+mv-demo,mvapidc2,Konga,,,,1337,,Up,konga:0.14.9
+mv-demo,mvapidc2,Nginx,,,,,,RUNNING,
+mv-demo,mvapidc2,Paymentadmin,,,,,(healthy),,Up,1.0.0:20230801-1545-4c87d3c
+mv-demo,mvapidc2,postgres,,,,,,,
+mv-demo,mvapidc2,postgres,,,,5432,,Up,9.6
+mv-demo,mvapidc2,Unifiedui,,,,8084,,Up,1.7.1:202510241842-cf75230
+mv-demo,mvfxiadp14,aeron,,,,,,RUNNING,
+mv-demo,mvfxiadp14,broker-adap-UBAMT14,UBA-MT14,,10.10.12.77,12380,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp14,MongoConfig,,,,,,RUNNING,
+mv-demo,mvfxiadp14,MongoD,,,,,,RUNNING,
+mv-demo,mvfxiadp14,txnserver,TxnServer3,,10.10.12.77,8080,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp14,UADAP27(APEXROA|FXLP27|XMP3350A|XMP8612A|XMP1010A|XMP1040A|XMP1580A|FXLP28|FXLP29|FXLP41|XMURO1A|FXLP16),,,10.10.12.77,8920,,RUNNING,uadap - 4.5.1.17
+mv-demo,mvfxiadp14,uadap-UADAPSIM2(NONE),,,10.10.12.77,20891,,RUNNING,
+mv-demo,mvfxiadp14,uadap-UADAPSIM(NONE),,,10.10.12.77,20890,,RUNNING,
+mv-demo,mvfxiadp16,aeron,,,,,,RUNNING,
+mv-demo,mvfxiadp16,compliance,,,10.10.12.13,8087,,NOT RUNNING,
+mv-demo,mvfxiadp16,complianceUI,,,,8087,,NOT RUNNING,
+mv-demo,mvfxiadp16,Consul,,,,,,Up,
+mv-demo,mvfxiadp16,Dockers,,,,,,RUNNING,
+mv-demo,mvfxiadp16,HAProxy,,,,,,RUNNING,
+mv-demo,mvfxiadp16,MongoD,,,,,,RUNNING,
+mv-demo,mvfxiadp16,Nginx,,,,,,RUNNING,
+mv-demo,mvfxiadp16,operations,,,10.10.12.13,8088,,NOT RUNNING,
+mv-demo,mvfxiadp16,operationsUI,,,,8088,,NOT RUNNING,
+mv-demo,mvfxiadp16,oppy,,,,8088,,NOT RUNNING,
+mv-demo,mvfxiadp16,orders-adap-direct-DEMO,OA-DEMO,https://test3.demo.FXInside.net,10.10.12.13,12680,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp16,rex,ClobVS3,,10.10.12.13,,,RUNNING,2.3.3
+mv-demo,mvfxiadp16,testnet,,,10.10.12.13,8089,,NOT RUNNING,
+mv-demo,mvfxiadp16,testnetUI,,,,8089,,NOT RUNNING,
+mv-demo,mvfxiadp16,tradebridgeadaptor,,,,8080,,Up,1.1.0:378303
+mv-demo,mvfxiadp16,txnserver,TxnServer1,,10.10.12.13,8080,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp16,UADAP90(FXLP25|FXLP26|SCBA|OCX01SUCDP|OCX02SUCDP|XCNB01BP|TrueFXLPA|OBankA|OBankB|OBankC|OBankD|OBankE|OBankF|TFXN1003LPV|TestTMLLPV|XMULP10BA|XMBU101),,,10.10.12.13,8897,,RUNNING,uadap - 4.5.1.17
+mv-demo,mvfxiadp18,aeron,,,,,,RUNNING,
+mv-demo,mvfxiadp18,CITIPBSTPAdaptor,,,,,,NOT RUNNING,
+mv-demo,mvfxiadp18,Dockers,,,,,,RUNNING,
+mv-demo,mvfxiadp18,gateway-SOA3,SOG-SOA3,,10.10.12.87,,,RUNNING,gateway - 2.1.1.12
+mv-demo,mvfxiadp18,HAProxy,,,,,,RUNNING,
+mv-demo,mvfxiadp18,meanalyzer,MEAnalyzer1,,10.10.12.87,,,RUNNING,meanalyzer - 1.5.0
+mv-demo,mvfxiadp18,rex,ClobVS1,,10.10.12.87,,,RUNNING,2.3.3
+mv-demo,mvfxiadp1,aeron,,,,,,RUNNING,
+mv-demo,mvfxiadp1,CITIPBSTPAdaptor,,,,,,RUNNING,
+mv-demo,mvfxiadp1,demobank-adap,DemoBank,,10.10.12.219,15880,,RUNNING,demobank-adap 2.9.1 - HEAD
+mv-demo,mvfxiadp1,rex,ClobVS2,,10.10.12.219,,,RUNNING,2.3.3
+mv-demo,mvfxiadp1,SonicMQ,,,,,,NOT RUNNING,
+mv-demo,mvfxiadp1,STPAdaptors,,,10.10.12.219,8184,,RUNNING,STPAdaptors - 1.1.0
+mv-demo,mvfxiadp1,STPAdaptors-AVALOQ,,,10.10.12.219,8184,,NOT RUNNING,STPAdaptors - 1.0.0
+mv-demo,mvfxiadp1,TraianaSTPAdaptor,,,,8184,,RUNNING,
+mv-demo,mvfxiadp1,UADAP63(BPIPEMDSC|BPIPELPC|BRKCSDFXABBG|BBGIDBT|BBGCIMBKL|BBGCIMBKL2|BBGCIMBSGP|BBGMCBT_NEW|BBGMCBMB|KVTRBBG|BBGCARX|BBGFIBA|BBGMCBBK|BBGBATCHBDL|BBGOTPH|BBGMCBL|BBGMCBT|BBGUAT|BBGMCBSP|BBGPICT|BBGMHDLUAT|BBGBATCHCTZN|BBGBATCHMCBT|BBGBATCHCIMB|BBGBATCHUAT-RZBV|PNC-BBG|BBGHAPI|BBGMIZI|BBGCEBA|BBGVKTR|BBGRBZH|BBGBDL|BBGINTM|BBGBATCHMCBSYD|BBGTWAPPICTA|BBGMCB|BBGMBBM|BBGADCB|BBGMCB2|BBGCFXM|BBGMCBSYD),,,10.10.12.219,8964,,RUNNING,uadap - 4.5.1.17
+mv-demo,mvfxiadp1,UADAP84(CMESPA),,,10.10.12.219,9985,,NOT RUNNING,uadap - 9.9.9.ebscmd
+mv-demo,mvfxiadp1,usadap1,,,,9985,,RUNNING,
+mv-demo,mvfxiadp24,aeron,,,,,,RUNNING,
+mv-demo,mvfxiadp24,broker-adap-UBAMT3,UBA-MT3,,10.10.12.105,12580,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp24,riskmanager-RM-GRP2-S1,,,10.10.12.105,15580,,RUNNING,
+mv-demo,mvfxiadp24,UADAP25(HSBCALGOA|BARXALGOA|JPMALGOA|XMN2460A|MNSCOTIAA|MNSCOTIAB|SMARTA|MATCHB|CAPDA|MU101A|MU102A|MU103A|MU107A|MU108A|TRDPNTA|MU109A),,,10.10.12.105,8918,,RUNNING,uadap - 4.5.1.17
+mv-demo,mvfxiadp24,UADAP61(EthBlkChD|EthBlkChA),,,10.10.12.105,8895,,NOT RUNNING,uadap - 1.2.0.ccxbc
+mv-demo,mvfxiadp25,BNPSTPAdaptor,,,,,,RUNNING,
+mv-demo,mvfxiadp25,broker-adap-UBAMT6,UBA-MT6,,10.10.12.121,12380,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp25,gridmon,GM-RiskNet,,10.10.12.121,9680,,RUNNING,grdmon - 7.1.78.2025.11
+mv-demo,mvfxiadp25,rds,,,10.10.12.121,9080,,RUNNING,rds - 1.4.5
+mv-demo,mvfxiadp25,UADAP14(MUCMCA|EUKXA|FXLP15|FXLP45|FXLP12|FXLP24|MUBNYA|CBOEA),,,10.10.12.121,8907,,RUNNING,5.1.0
+mv-demo,mvfxiadp26,mdg-MDG2,,,,,,RUNNING,mdg - 1.6.1
+mv-demo,mvfxiadp26,mdg-MDGC,,,,,,RUNNING,mdg - 1.6.1
+mv-demo,mvfxiadp26,rds,,,10.10.12.69,9080,,RUNNING,rds - 1.4.5
+mv-demo,mvfxiadp26,UADAP30(FXLP22|FXLP30|FXLP31|FXLP33|FXLP32|FXLP34|FXLP35|FXLP36|FXLP47|FXLP42|FXLP50|FXLP7|FXLP43|FXLP5|FXLP23|FXLP48|FXLP49|FXLP21|FXLP20|MT5UAT|CITIC|CITID|FXLP46|MULMAXA|GAINCFDB|FXLP17|FXLP40|GAINCFDA),,,10.10.12.69,8923,,RUNNING,5.1.0
+mv-demo,mvfxiadp26,UADAP7(NONE),,,10.10.12.69,8890,,NOT RUNNING,uadap - 4.5.0.50
+mv-demo,mvfxiadp27,broker-adap-UBA-MT-GRP9-S1,UBA-MT-GRP9-S1,,10.10.12.215,12480,,RUNNING,usrv - 7.1.36.v4
+mv-demo,mvfxiadp27,orders-adap-direct-OASS1,OA-SS1,https://test1.demo.FXInside.net,10.10.12.215,12681,70.42.18.243:2506,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp27,orders-adap-direct-SPACESOA,SPACES-OA,,10.10.12.215,12080,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp27,orders-adap-unity,UNITYNEW-1,,10.10.12.215,12680,,NOT RUNNING,usrv - 6.2.8
+mv-demo,mvfxiadp27,unity-1,UNITYNEW-1,,10.10.12.215,12680,,NOT RUNNING,usrv - 6.2.8
+mv-demo,mvfxiadp29,mongo-mis-rfq-bridge,,,,,,RUNNING,mongotoetl - 1.3.0
+mv-demo,mvfxiadp29,orders-adap-direct-TESTOA1,mvfxisoin1-TESTOA1,https://test1.demo.FXInside.net,10.10.12.40,12080,70.42.18.243:2506,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp29,RTNSSTPAdaptor,,,,12080,,NOT RUNNING,
+mv-demo,mvfxiadp29,UADAP11(BITAMUA|FXLP10|FXLP2|DemBHA|BNPPE|BNPPF|BNPPG|MUSGB),,,10.10.12.40,8904,,RUNNING,uadap - 4.5.1.17
+mv-demo,mvfxiadp29,UADAP67(C514),,,10.10.12.40,,,RUNNING,uadap - 2.3.1.c514
+mv-demo,mvfxiadp30,orders-adap-direct-TESTOA3,mvfxisoin1-TESTOA3,https://test3.demo.FXInside.net,10.10.12.41,12680,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp30,positions,,,10.10.12.41,9080,,NOT RUNNING,positions - 1.2.8
+mv-demo,mvfxiadp30,TraianaSTPAdaptor,,,,9080,,RUNNING,
+mv-demo,mvfxiadp32,aeron,,,,,,RUNNING,
+mv-demo,mvfxiadp32,gateway-g1,SOG-SOA1,,10.10.12.43,,,RUNNING,gateway - 2.1.2.2
+mv-demo,mvfxiadp32,gateway-SOA2,SOG-SOA2,,10.10.12.43,,,RUNNING,gateway - 2.1.2.2
+mv-demo,mvfxiadp32,gridmon,GMMasterMT-Dummy,,10.10.12.43,9680,,RUNNING,grdmon - 7.1.78.2025.11
+mv-demo,mvfxiadp32,positions,,,10.10.12.43,9080,,RUNNING,positions - 1.3.1
+mv-demo,mvfxiadp32,TraianaAdaptor,,,,9080,,RUNNING,Traiana Adaptor - 3.8.7
+mv-demo,mvfxiadp32,TraianaSTPAdaptor,,,,9080,,RUNNING,
+mv-demo,mvfxiadp33,ems-V4-EMS-GRP1-S1,V4-EMS-GRP1-S1,https://test1.demo.FXInside.net,10.10.12.81,12685,70.42.18.243:2506,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp33,HAProxy,,,,,,RUNNING,
+mv-demo,mvfxiadp33,orders-adap-direct-TESTOA4,OA-TESTOA4,https://test3.demo.FXInside.net,10.10.12.81,12680,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp33,SonicMQ,,,,,,NOT RUNNING,
+mv-demo,mvfxiadp33,UADAP48(MCBNBBG|CS|FXAllESP-INTEGRAL|FXALL-BRKG|FXALL-MCBSP|FXAllESP|FXALL-MCBT|FXAllESP2-INTEGRAL|FXALL-MCBSYD|FXALL-CIMBMY|FXALLESP-CIMBMY|FXALL-MIGB|FXALL-MCBL|FXALLESP-MCBMB|FXALL-MCBMB|IG|FXALL-CEBANL|FXALL-ADCB|FXALLESP-ADCB|MCBTBSFXALL),,,10.10.12.81,8896,,RUNNING,uadap - 4.5.1.17
+mv-demo,mvfxiadp34,aeron,,,,,,RUNNING,
+mv-demo,mvfxiadp34,broker-adap-UBA-MT-GRP1-S2,UBA-MT-GRP1-S2,,10.10.12.82,12580,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp34,cwRatePersistenceService,AdminOA,,,12580,,NOT RUNNING,cwRatePersistenceService - 1.0.0
+mv-demo,mvfxiadp34,mdg-MDG3,,,,12580,,RUNNING,mdg - 1.6.1
+mv-demo,mvfxiadp34,mdg-MDG4,,,,12580,,RUNNING,mdg - 1.6.1
+mv-demo,mvfxiadp34,orders-adap-direct-MVP,OA-MVP,https://test1.demo.FXInside.net,10.10.12.82,12680,70.42.18.243:2506,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp35,demobank-adap,DemoBank-III,,,15880,,RUNNING,demobank-adap 2.9.1 - HEAD
+mv-demo,mvfxiadp35,orders-adap-direct-NS2,OA-NS2,,,12680,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp35,orders-adap-direct-OACAS1,OA-CAS1,,,12080,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp37,orders-adap-direct-Admin2,OA-ADMIN2,https://demo2.fxinside.net,10.10.12.29,8080,70.42.18.200:2510,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp37,orders-adap-direct-MM,OA-MM,,10.10.12.29,12080,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp37,RM-WSG1-S2,,,10.10.12.29,15580,,RUNNING,
+mv-demo,mvfxiadp38,googleAuthService,,,,,,NOT RUNNING,
+mv-demo,mvfxiadp38,mdf-MDF2,,,,,,RUNNING,mdf - 1.5.6
+mv-demo,mvfxiadp38,Nginx,,,,,,RUNNING,
+mv-demo,mvfxiadp38,ratebridge-rec-DEMO-NY,,,,,,RUNNING,ratebridge - 2.1
+mv-demo,mvfxiadp38,ratebridge-rec-TYO,,,,,,RUNNING,ratebridge - 2.1
+mv-demo,mvfxiadp38,rex,REX4,,10.10.12.22,,,RUNNING,rex - 2.2.8.3.2
+mv-demo,mvfxiadp38,RM-WSG1-S1,,,10.10.12.22,15580,,RUNNING,
+mv-demo,mvfxiadp38,UADAP41(FXALL-UAT-GENERIC|BBGFIXINGBCEE|BBGBCH),,,10.10.12.22,8897,,RUNNING,5.1.0
+mv-demo,mvfxiadp38,uadap-UADAPSIM3(NONE),,,10.10.12.22,20890,,RUNNING,
+mv-demo,mvfxiadp38,uadap-UADAPSIM4(NONE),,,10.10.12.22,20890,,RUNNING,uadap - 1.1.0.ccx
+mv-demo,mvfxiadp38,UA-GRP5-S2|CRYPFINA,MUZEROCAPA,KUCOINA,DVCHAINA,ZAIFA,GDAXW,MUB2C2C,GMNIA,WMUTEMUA,TRADIASEUA(NONE),,,10.10.12.22,20890,,NOT RUNNING,
+mv-demo,mvfxiadp40,aeron,,,,,,RUNNING,
+mv-demo,mvfxiadp40,mdf-MDF3,,,,,,RUNNING,mdf - 1.5.6
+mv-demo,mvfxiadp40,Nginx,,,,,,RUNNING,
+mv-demo,mvfxiadp40,orders-adap-direct-TESTOA2,mvfxisoin1-TESTOA2,https://test2.demo.FXInside.net,,12681,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp40,UA-GRP6-S1(MUMASB1L|MUDBB1N|MUBRKYB1U|MUCCXBB1L|MUUBSB1N|MUCITIB1N|MUBOANB1T|MUDATATECB1N),,,,8896,,RUNNING,uadap - 4.5.1.17
+mv-demo,mvfxiadp41,Dockers,,,,,,RUNNING,
+mv-demo,mvfxiadp41,Kong,,,,8001,,Up,
+mv-demo,mvfxiadp41,Nginx,,,,,,RUNNING,
+mv-demo,mvfxiadp41,orders-adap-direct-OACAS2,OA-CAS2,,10.10.12.60,12080,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp41,orders-adap-direct-OASS2,OA-SS2,https://test1.demo.FXInside.net,10.10.12.60,12681,70.42.18.243:2506,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp41,positions,,,10.10.12.60,9080,,RUNNING,positions - 1.3.1
+mv-demo,mvfxiadp42,aeron,,,,,,RUNNING,
+mv-demo,mvfxiadp42,riskmanager-RM-GRP1-S1,,,,15580,,RUNNING,
+mv-demo,mvfxiadp42,uig,,,,10180,,RUNNING,uig - 1.8.8
+mv-demo,mvfxiadp43,aeron,,,,,,RUNNING,
+mv-demo,mvfxiadp43,Dockers,,,,,,RUNNING,
+mv-demo,mvfxiadp43,Integralsetupapi,,,,,8002,,Up,9.9.9:20250926-1829-cca9da6
+mv-demo,mvfxiadp43,Jenkins,,,,,,RUNNING,
+mv-demo,mvfxiadp43,Konga,,,,1337,,Up,konga:0.14.9
+mv-demo,mvfxiadp43,Nginx,,,,,,RUNNING,
+mv-demo,mvfxiadp43,postgres,,,,5432,,Up,15.5
+mv-demo,mvfxiadp43,postgres,,,,5432,,Up,9.6
+mv-demo,mvfxiadp43,UADAP84(CMESPA),,,10.10.12.182,9985,,RUNNING,5.1.0
+mv-demo,mvfxiadp43,UADAP91(EBSB),,,10.10.12.182,8896,,RUNNING,5.1.0
+mv-demo,mvfxiadp43,UA-GRP1-S1(ONEZEROA|JPMC|MUBOANB|UBSA|JANEMUFXA),,,10.10.12.182,9987,,RUNNING,4.5.1.20
+mv-demo,mvfxiadp43,UA-GRP2-S1(SMARTB|LUMEFXA|PSPLA|GTMEA|PSPLB),,,10.10.12.182,9989,,RUNNING,5.1.0
+mv-demo,mvfxiadp43,UA-GRP5-S1(KRKNA|KRKNB|GMNIB|CBLDA|MUKEYROCKA|EUBYBITA|EUCROSSOVERA|EUCRYPA|EUOKXA|GATEEUA|EUBSTMA|B2C2B),,,10.10.12.182,9986,,RUNNING,1.5.0.ccx
+mv-demo,mvfxiadp43,UA-GRP5-S2(CRYPFINA|MUZEROCAPA|KUCOINA|DVCHAINA|ZAIFA|GDAXW|MUB2C2C|GMNIA|WMUTEMUA|TRADIASEUA),,,10.10.12.182,8899,,NOT RUNNING,1.5.0.ccx
+mv-demo,mvfxiadp44,aeron,,,,,,RUNNING,
+mv-demo,mvfxiadp44,UADAP53(DBW|JUMPOA|GSFXALGOB|XMT1820A|CFHUATA|XMU2222A|MURBIVA|CITIA|BNPPA|BNPPC|BNPPD|GSFXALGOA|BPIPELPA|FXCMOUATA|D3LP2|XMN2960MDS|XMN2960ESP|BPIPEMDSA|BPIPEMDSB|HSBCD|BOANIN|D3LP|D3APIA|SCBRTRLPA|SCBRTRMDSA|D3APIB),,,10.10.12.184,9003,,RUNNING,uadap - 4.5.1.19
+mv-demo,mvfxiadp45,broker-adap-UBA-MT-GRP1-S1,UBA-MT-GRP1-S1,,10.10.12.183,12580,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp45,Dockers,,,,,,RUNNING,
+mv-demo,mvfxiadp45,RabbitMQ,,,,,,RUNNING,
+mv-demo,mvfxiadp46,broker-adap-UBAMT15,UBA-MT15,,10.10.12.185,12380,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp46,Dockers,,,,,,RUNNING,
+mv-demo,mvfxiadp46,Nginx,,,,,,RUNNING,
+mv-demo,mvfxiadp46,orders-adap-direct-CUST1,OA-CUST1,https://test2.demo.FXInside.net,10.10.12.185,12681,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp47,broker-adap-UBAMT11,UBA-MT11,,10.10.12.186,12880,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp47,Dockers,,,,,,RUNNING,
+mv-demo,mvfxiadp47,mdf-MDF5,,,,12880,,RUNNING,mdf - 1.5.6
+mv-demo,mvfxiadp47,orders-adap-direct-CUST2,OA-CUST2,https://test3.demo.FXInside.net,10.10.12.186,12680,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp48,broker-adap-UBAMT5,UBA-MT5,,10.10.12.187,12380,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp48,Dockers,,,,,,RUNNING,
+mv-demo,mvfxiadp48,Nginx,,,,,,RUNNING,
+mv-demo,mvfxiadp48,postgres,,,,,,,
+mv-demo,mvfxiadp48,postgres,,,,5432,,Up,15.5
+mv-demo,mvfxiadp48,UA-GRP3-S1(MUCZBKA|JPMR|BNPPB|MUBOANA),,,10.10.12.187,9988,,RUNNING,uadap - 4.5.1.17
+mv-demo,mvfxiadp49,Dockers,,,,,,RUNNING,
+mv-demo,mvfxiadp49,orders-adap-direct-CUSTOARET1,CUST-OA-RET1,https://test3.demo.FXInside.net,10.10.12.101,12680,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp49,orders-adap-direct-MM2,OA-MM2,,10.10.12.101,12080,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp49,postgres,,,,,,,
+mv-demo,mvfxiadp49,postgres,,,,,,,
+mv-demo,mvfxiadp49,riskmanager-CRM-G1-S1,,,10.10.12.101,8099,,RUNNING,
+mv-demo,mvfxiadp4,aeron,,,,,,RUNNING,
+mv-demo,mvfxiadp4,broker-adap-UBAMT2,UBA-MT2,,10.10.12.28,12580,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp4,broker-adap-UBA-MT-GRP2-S1,UBA-MT-GRP2-S1,,10.10.12.28,16180,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp4,rex,ClobVS2,,10.10.12.28,,,NOT RUNNING,rex - 2.3.0
+mv-demo,mvfxiadp4,TraianaAdaptor,,,,,,RUNNING,Traiana Adaptor - 3.8.7
+mv-demo,mvfxiadp4,TraianaSTPAdaptor,,,,,,RUNNING,
+mv-demo,mvfxiadp4,txnserver,TxnServer2,,10.10.12.28,8080,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp4,uig,,,10.10.12.28,10180,,NOT RUNNING,uig - 1.7.3
+mv-demo,mvfxiadp50,orders-adap-direct-CUSTOARET2,CUST-OA-RET2,https://test3.demo.FXInside.net,,12680,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp6,orders-adap-BRKC,mvfxiadp6-BRKC-OA,,10.10.12.32,12180,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp6,orders-adap-direct-OMS,OA-OMS,,10.10.12.32,12680,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp6,orders-adap-direct-YM01,OA-YM01,https://test1.demo.FXInside.net,10.10.12.32,12080,70.42.18.243:2506,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp6,rex,REX2,,10.10.12.32,,,NOT RUNNING,rex - 2.0.4
+mv-demo,mvfxiadp6,TraianaSTPAdaptor,,,,,,RUNNING,
+mv-demo,mvfxiadp7,broker-adap-UBAMT4,UBA-MT4,,10.10.12.33,12580,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp7,orders-adap-BOCCust,mvfxiadp5-BOCCust-OA,,10.10.12.33,11683,70.42.18.200:2519,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp7,rex,REX-RS,,10.10.12.33,,,NOT RUNNING,rex - 2.0.4
+mv-demo,mvfxiadp8,aeron,,,,,,RUNNING,
+mv-demo,mvfxiadp8,mdf-MDF1,,,,,,RUNNING,mdf - 1.5.6
+mv-demo,mvfxiadp8,mdf-MDFC,,,,,,RUNNING,mdf - 1.5.6
+mv-demo,mvfxiadp8,orders-adap-direct-OAMINT,OA-MINT,https://test1.demo.FXInside.net,10.10.12.197,12080,70.42.18.243:2506,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiadp8,ratebridge-pub-UAT,,,,12080,,RUNNING,ratebridge - 2.1
+mv-demo,mvfxiadp8,rex,REX1,,10.10.12.197,,,NOT RUNNING,rex - 2.0.4
+mv-demo,mvfxiadp8,UADAP43(BBGAKBK|BHFBBG|BBGCACEIS|BBGRBRB|BBGBCEE|BBGRBIV|EBSA|FXLP3|CITIP|CRSU|CZBKY|BOANZ|MINTMD|XMN3350Y|PB|TrueFXProdLPA|TrueFXDemo3LPA|DEMOPRIMELPV|MUECAPA|MUECAPB|MUECAPC|OKEXBA|BNCEBA|SGA|XMN2450A),,,10.10.12.197,9008,,RUNNING,uadap - 4.5.1.17
+mv-demo,mvfxiapp1,orders-adap-direct-ADMIN1,OA-ADMIN1,https://demo2.fxinside.net,10.10.12.21,8080,70.42.18.200:2510,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiapp1,orders-adap-VS1,OA-VS1,https://test1.demo.FXInside.net,10.10.12.21,9023,70.42.18.243:2506,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiapp1,send-trade-email,,,,9023,,NOT RUNNING,
+mv-demo,mvfxiapp1,uig,,,10.10.12.21,10180,,RUNNING,uig - 1.8.8
+mv-demo,mvfxiapp2,broker-adap-UBAMT1,UBA-MT1,,10.10.12.30,12880,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvfxiapp2,demobank-adap,DemoBank-II,,10.10.12.30,15880,,RUNNING,demobank-adap 2.9 - HEAD
+mv-demo,mvfxiapp2,ratebridge-rec-NYC,,,,15880,,RUNNING,ratebridge - 1.1
+mv-demo,mvfxibirt1,fxiui,,,10.10.12.37,18080,,NOT RUNNING,
+mv-demo,mvfxibirt1,IBM MQ,,,,,,RUNNING,
+mv-demo,mvfxibirt1,report-server,,,,18080,,RUNNING,
+mv-demo,mvfxibirt1,SonicMQ,,,,,,NOT RUNNING,
+mv-demo,mvfxibirt1,STPAdaptors,,,,18080,,NOT RUNNING,STPAdaptors - 1.0
+mv-demo,mvfxidb1,MongoD,,,,,,RUNNING,
+mv-demo,mvfxidb1,Oracle,,,,,,RUNNING,
+mv-demo,mvfxidb2,MongoD,,,,,,RUNNING,
+mv-demo,mvfxidb2,Oracle,,,,,,RUNNING,
+mv-demo,mvfxidwdb1,MongoD,,,,,,RUNNING,
+mv-demo,mvfxidwdb1,MongoS,,,,,,RUNNING,
+mv-demo,mvfxidwdb1,Oracle,,,,,,RUNNING,
+mv-demo,mvfximon2,MySQL,,,,,,RUNNING,
+mv-demo,mvfximon2,Nginx,,,,,,RUNNING,
+mv-demo,mvfximon2,ReactBrands,,,,,,NOT RUNNING,
+mv-demo,mvfximon2,rex,REX5,,10.10.12.104,,,RUNNING,rex - 2.0.4
+mv-demo,mvfximon2,tvmaster,TVMASTER,,10.10.12.104,,,RUNNING,tvmaster - 1.5
+mv-demo,mvfximongos1,HAProxy,,,,,,RUNNING,
+mv-demo,mvfximongos1,MongoConfig,,,,,,RUNNING,
+mv-demo,mvfximongos1,MongoD,,,,,,RUNNING,
+mv-demo,mvfximongos1,MongoS,,,,,,RUNNING,
+mv-demo,mvfximongos2,HAProxy,,,,,,RUNNING,
+mv-demo,mvfximongos2,MongoConfig,,,,,,RUNNING,
+mv-demo,mvfximongos2,MongoD,,,,,,RUNNING,
+mv-demo,mvfximongos2,MongoS,,,,,,RUNNING,
+mv-demo,mvfxisoin1,SonicMQ,,,,,,RUNNING,
+mv-demo,mvmongo001,MongoD,,,,,,RUNNING,
+mv-demo,mvmongo001,MongoS,,,,,,RUNNING,
+mv-demo,mvmongo002,MongoD,,,,,,RUNNING,
+mv-demo,mvmongo002,MongoS,,,,,,RUNNING,
+mv-demo,mvmongo003,MongoD,,,,,,RUNNING,
+mv-demo,mvmongo003,MongoS,,,,,,RUNNING,
+mv-demo,mvmongo004,MongoD,,,,,,RUNNING,
+mv-demo,mvmongo004,MongoS,,,,,,RUNNING,
+mv-demo,mvrabbit001,HAProxy,,,,,,RUNNING,
+mv-demo,mvrabbit001,RabbitMQ,,,,,,RUNNING,
+mv-demo,mvrabbit001,ratebridge-rec-UAT,,,,,,RUNNING,ratebridge - 2.1
+mv-demo,mvrabbit002,aeron,,,,,,RUNNING,
+mv-demo,mvrabbit002,HAProxy,,,,,,RUNNING,
+mv-demo,mvrabbit002,orders-adap-direct-NS1,OA-NS1,,10.10.12.214,12080,,RUNNING,usrv - 7.1.78.2025.11
+mv-demo,mvrabbit002,RabbitMQ,,,,,,RUNNING,
+mv-infrastructure,cujenkvm01,Jenkins,,,,,,RUNNING,
+mv-infrastructure,cukvmh01,Jenkins,,,,,,RUNNING,
+mv-infrastructure,cukvmh01,qemu-kvm,,,,,,RUNNING,
+mv-infrastructure,cukvmh02,qemu-kvm,,,,,,RUNNING,
+mv-infrastructure,cunagios1,cassandra,,,,,,NOT RUNNING,
+mv-infrastructure,cunagios1,kairosdb,,,,,,NOT RUNNING,
+mv-infrastructure,cursyncvm001,Jenkins,,,,,,RUNNING,
+mv-infrastructure,mvapidc1,Consul,,,,,,Up,
+mv-infrastructure,mvapidc1,Dataanalyticsapi,,,,,(healthy),,Up,2.1.1:375125
+mv-infrastructure,mvapidc1,Dockers,,,,,,RUNNING,
+mv-infrastructure,mvapidc1,Kong,,,,8001,,Up,2.0.4:1.1.0
+mv-infrastructure,mvapidc1,Marketsignals1,,,,,(healthy),,Up,1.1.0:372309
+mv-infrastructure,mvapidc1,Nginx,,,,,,RUNNING,
+mv-infrastructure,mvapidc1,postgres,,,,,,,
+mv-infrastructure,mvapidc1,postgres,,,,5432,,Up,9.6
+mv-infrastructure,mvapidc1,Prometheus,,,,(healthy),,Up,v2.22.0:1.0.0
+mv-infrastructure,mvapidc1,SOCAT,,,,,,RUNNING,
+mv-infrastructure,mvapidc1,Unifiedui,,,,8084,,Up,1.7.1:202510241842-cf75230
+mv-infrastructure,mvapidc2,Adminapiserver,,,(healthy) 8080/tcp,,,,,Up,0.3.1-snapshot:2024090510-505351a
+mv-infrastructure,mvapidc2,Consul,,,,,,Up,
+mv-infrastructure,mvapidc2,Dockers,,,,,,RUNNING,
+mv-infrastructure,mvapidc2,Integralpayment,,,,,(healthy),,Up,1.0.0:2025012922-9d0f393
+mv-infrastructure,mvapidc2,Kong,,,,8001,,Up,2.0.4:1.1.0
+mv-infrastructure,mvapidc2,Konga,,,,1337,,Up,konga:0.14.9
+mv-infrastructure,mvapidc2,Nginx,,,,,,RUNNING,
+mv-infrastructure,mvapidc2,Paymentadmin,,,,,(healthy),,Up,1.0.0:20230801-1545-4c87d3c
+mv-infrastructure,mvapidc2,postgres,,,,,,,
+mv-infrastructure,mvapidc2,postgres,,,,5432,,Up,9.6
+mv-infrastructure,mvapidc2,Unifiedui,,,,8084,,Up,1.7.1:202510241842-cf75230
+mv-infrastructure,mvbackup1,cloudwatch-uat,,,,,,RUNNING,
+mv-infrastructure,mvbackup1,grafana,,,,,,NOT RUNNING,
+mv-infrastructure,mvbackup1,hbase,,,,,,RUNNING,
+mv-infrastructure,mvbackup1,httpd,,,,,,RUNNING,
+mv-infrastructure,mvbackup1,InfluxDB,,,,,,RUNNING,
+mv-infrastructure,mvbackup1,MongoD,,,,,,RUNNING,
+mv-infrastructure,mvbackup1,opentsdb,,,,,,RUNNING,
+mv-infrastructure,mvbackup1,truefx,,,,,,NOT RUNNING,
+mv-infrastructure,mvbackup2,cloudwatch-uat,,,,,,NOT RUNNING,
+mv-infrastructure,mvbackup2,grafana,,,,,,NOT RUNNING,
+mv-infrastructure,mvbackup2,hbase,,,,,,NOT RUNNING,
+mv-infrastructure,mvbackup2,httpd,,,,,,RUNNING,
+mv-infrastructure,mvbackup2,opentsdb,,,,,,NOT RUNNING,
+mv-infrastructure,mvbackup2,truefx,,,,,,NOT RUNNING,
+mv-infrastructure,mvcw01,cwAlertService,,,,,,NOT RUNNING,cwAlertService - 1.2.25
+mv-infrastructure,mvcw01,cwCoreService,,,,,,NOT RUNNING,cwCoreService - 1.2.25
+mv-infrastructure,mvcw01,cwFrontend,,,,,,NOT RUNNING,
+mv-infrastructure,mvcw01,cwGrafana,,,,,,NOT RUNNING,cwGrafana - 1.2.25
+mv-infrastructure,mvcw01,cwTradePersistenceService,,,,,,NOT RUNNING,cwTradePersistenceService - 1.2.25
+mv-infrastructure,mvcw01,Dockers,,,,,,RUNNING,
+mv-infrastructure,mvcw01,grafana,,,,,,NOT RUNNING,
+mv-infrastructure,mvcw01,InfluxDB,,,,,,RUNNING,
+mv-infrastructure,mvcw01,Iwgrafana,,,,,(healthy),,Up,9.3.2-1.2.0:371924
+mv-infrastructure,mvcw01,Nginx,,,,,,RUNNING,
+mv-infrastructure,mvcw02,cwAlertService,,,,,,NOT RUNNING,cwAlertService - 1.2.20
+mv-infrastructure,mvcw02,cwCoreService,,,,,,NOT RUNNING,cwCoreService - 1.2.20
+mv-infrastructure,mvcw02,cwFrontend,,,,,,NOT RUNNING,
+mv-infrastructure,mvcw02,cwGrafana,,,,,,NOT RUNNING,cwGrafana - 1.2.21
+mv-infrastructure,mvcw02,cwTradePersistenceService,,,,,,NOT RUNNING,cwTradePersistenceService - 1.2.18
+mv-infrastructure,mvcw02,Dockers,,,,,,RUNNING,
+mv-infrastructure,mvcw02,InfluxDB,,,,,,RUNNING,
+mv-infrastructure,mvcw02,Iwgrafana,,,,,(healthy),,Up,9.3.2-1.2.0:367761
+mv-infrastructure,mvcw02,Nginx,,,,,,RUNNING,

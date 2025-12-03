@@ -1,0 +1,52 @@
+name: "integral"
+version: "1.0.0"
+author: "Integral SRE Team"
+description: "Integral FX trading infrastructure monitoring - 33 MCP tools for 1,545 servers across 6 datacenters"
+class_name: "IntegralPlugin"
+tools_count: 33
+
+# Infrastructure details
+infrastructure:
+  servers: 1545
+  datacenters: 6
+  regions:
+    - NY
+    - LDN
+    - TYO
+    - SG
+    - UAT
+    - DR
+
+# Tool categories
+tool_categories:
+  infrastructure_monitoring: 5
+  ssh_operations: 4
+  alert_intelligence: 4
+  vector_store: 10
+  operations_scripts: 2
+  infrastructure_knowledge: 3
+  ops_intelligence: 2
+  prometheus: 2
+  auto_ingestion: 1
+
+# Dependencies
+dependencies:
+  prometheus_regions: ["NY", "LDN", "TYO", "SG", "UAT"]
+  ssh_required: true
+  vector_store_collections:
+    - confluence_docs
+    - server_inventory
+    - slack_messages
+    - ops_channel_messages
+    - monitoring_urls
+    - alert_history
+
+# Company-specific configurations
+company:
+  name: "Integral Development Corp"
+  domain: "integral.com"
+  trading_platform: "FX"
+  monitoring_systems:
+    - Nagios
+    - Zenoss
+    - Prometheus

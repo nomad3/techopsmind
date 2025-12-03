@@ -1,0 +1,5 @@
+name: "datalake"
+version: "1.0.0"
+author: "OpsMind Team"
+description: "Datalake integration with Medallion Architecture (Bronze/Silver/Gold)"
+class_name: "DatalakePlugin"

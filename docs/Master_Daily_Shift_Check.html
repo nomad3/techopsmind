@@ -1,0 +1,350 @@
+<html>
+<head><title>Master Daily Shift Check - SRE Operations</title></head>
+<body>
+<h1>Master Daily Shift Check - SRE Operations
+
+**Generated:** 2025-11-01
+**Purpose:** Comprehensive daily shift checklist based on company patterns and critical systems
+**Frequency:** Start of every shift
+**Estimated Time:** 30 minutes
+
+---
+
+#<h1>🎯 Quick Overview
+
+This checklist ensures all critical systems are healthy at shift start. Complete each section and document any issues.
+
+**Status Colors:**
+- 🟢 **GREEN:** All systems normal
+- 🟡 **YELLOW:** Warning/degraded performance
+- 🔴 **RED:** Critical issue requiring immediate action
+
+---
+
+#<h1>1️⃣ Pre-Check Preparation (5 minutes)
+
+##<h1>1.1 Review Handoff Notes
+- [ ] Read previous shift handoff in `#sre-handoff` Slack channel
+- [ ] Note any ongoing incidents or investigations
+- [ ] Check for any scheduled maintenance windows
+- [ ] Review action items assigned to current shift
+
+##<h1>1.2 Access Verification
+- [ ] Confirm VPN connection (if remote)
+- [ ] Verify access to monitoring dashboards
+- [ ] Check PagerDuty on-call schedule
+- [ ] Test Slack notifications
+
+---
+
+#<h1>2️⃣ Global Infrastructure Check (10 minutes)
+
+##<h1>2.1 Multi-Datacenter Status
+Check each datacenter's health:
+
+
+###<h1>LDN Datacenter
+- [ ] All hosts responding to ping
+- [ ] No critical Nagios alerts
+- [ ] Network latency within normal range (<50ms intra-DC)
+- [ ] Load balancers operational
+- [ ] VPN tunnels UP
+
+###<h1>LONDON Datacenter
+- [ ] All hosts responding to ping
+- [ ] No critical Nagios alerts
+- [ ] Network latency within normal range (<50ms intra-DC)
+- [ ] Load balancers operational
+- [ ] VPN tunnels UP
+
+###<h1>NEW YORK Datacenter
+- [ ] All hosts responding to ping
+- [ ] No critical Nagios alerts
+- [ ] Network latency within normal range (<50ms intra-DC)
+- [ ] Load balancers operational
+- [ ] VPN tunnels UP
+
+###<h1>NY Datacenter
+- [ ] All hosts responding to ping
+- [ ] No critical Nagios alerts
+- [ ] Network latency within normal range (<50ms intra-DC)
+- [ ] Load balancers operational
+- [ ] VPN tunnels UP
+
+###<h1>SG Datacenter
+- [ ] All hosts responding to ping
+- [ ] No critical Nagios alerts
+- [ ] Network latency within normal range (<50ms intra-DC)
+- [ ] Load balancers operational
+- [ ] VPN tunnels UP
+
+###<h1>SINGAPORE Datacenter
+- [ ] All hosts responding to ping
+- [ ] No critical Nagios alerts
+- [ ] Network latency within normal range (<50ms intra-DC)
+- [ ] Load balancers operational
+- [ ] VPN tunnels UP
+
+###<h1>TYO Datacenter
+- [ ] All hosts responding to ping
+- [ ] No critical Nagios alerts
+- [ ] Network latency within normal range (<50ms intra-DC)
+- [ ] Load balancers operational
+- [ ] VPN tunnels UP
+
+##<h1>2.2 Cross-Datacenter Connectivity
+- [ ] Inter-datacenter latency acceptable (<200ms)
+- [ ] Replication lag within limits (<1 minute)
+- [ ] DNS resolution working across all DCs
+- [ ] Firewall rules allowing traffic
+
+---
+
+#<h1>3️⃣ Critical Services Health (10 minutes)
+
+##<h1>3.1 Core Services
+
+###<h1>NAGIOS
+- [ ] Monitoring service UP
+- [ ] No stale checks (>5 min)
+- [ ] Alert notifications working
+
+###<h1>NGINX
+- [ ] All upstream servers healthy
+- [ ] Response time < 200ms
+- [ ] Error rate < 1%
+
+###<h1>POSTGRES
+- [ ] Connection pool < 80%
+- [ ] Replication lag < 1s
+- [ ] No long-running queries
+- [ ] Disk space > 20%
+
+###<h1>RABBITMQ
+- [ ] Queue depth < 1000
+- [ ] No dead letters
+- [ ] All nodes in cluster
+- [ ] Memory usage < 80%
+
+###<h1>REDIS
+- [ ] Memory usage < 80%
+- [ ] All masters responding
+- [ ] Persistence enabled
+- [ ] No evicted keys
+
+##<h1>3.2 Database Health
+
+###<h1>MYSQL
+- [ ] Master/slave replication healthy
+- [ ] No replication lag
+- [ ] InnoDB buffer pool optimized
+- [ ] Slow query log reviewed
+
+###<h1>POSTGRESQL
+- [ ] All primary databases UP
+- [ ] Read replicas synchronized
+- [ ] Connection pool utilization < 80%
+- [ ] No blocked queries
+- [ ] Disk space > 20% free
+- [ ] Backup completion verified
+
+###<h1>REDIS
+- [ ] All Redis nodes responding
+- [ ] Memory usage < 80%
+- [ ] Persistence/AOF enabled
+- [ ] No network issues
+
+---
+
+#<h1>4️⃣ Monitoring & Alerting (5 minutes)
+
+##<h1>4.1 Alert Review
+
+###<h1>Cloudwatch
+- [ ] Dashboard accessible and loading
+- [ ] No stale metrics (last update < 5 minutes)
+- [ ] Alert routing configured correctly
+- [ ] No silenced alerts from previous shift
+
+###<h1>Grafana
+- [ ] Dashboard accessible and loading
+- [ ] No stale metrics (last update < 5 minutes)
+- [ ] Alert routing configured correctly
+- [ ] No silenced alerts from previous shift
+
+###<h1>Nagios
+- [ ] Dashboard accessible and loading
+- [ ] No stale metrics (last update < 5 minutes)
+- [ ] Alert routing configured correctly
+- [ ] No silenced alerts from previous shift
+
+###<h1>Pagerduty
+- [ ] Dashboard accessible and loading
+- [ ] No stale metrics (last update < 5 minutes)
+- [ ] Alert routing configured correctly
+- [ ] No silenced alerts from previous shift
+
+##<h1>4.2 Recent Alerts
+- [ ] Review last 24 hours of alerts in Slack `#fxcloudwatch-alert`
+- [ ] Check for alert patterns or trends
+- [ ] Verify all alerts were acknowledged and resolved
+- [ ] Document any recurring issues
+
+##<h1>4.3 Common Alert Codes
+Check status of frequently occurring alerts:
+
+
+---
+
+#<h1>5️⃣ Capacity & Performance (3 minutes)
+
+##<h1>5.1 Resource Utilization
+Check across all critical servers:
+
+- [ ] **CPU Usage:** < 80% average
+- [ ] **Memory Usage:** < 85% with swap < 10%
+- [ ] **Disk Space:** > 20% free on all critical volumes
+- [ ] **Network Bandwidth:** < 70% utilization
+
+##<h1>5.2 Performance Metrics
+- [ ] API response times within SLA (<500ms)
+- [ ] Database query performance normal
+- [ ] Cache hit ratio > 90%
+- [ ] No connection pool exhaustion
+
+---
+
+#<h1>6️⃣ Scheduled Tasks & Maintenance (2 minutes)
+
+##<h1>6.1 Verify Scheduled Jobs
+- [ ] Backup jobs completed successfully (check logs)
+- [ ] ETL/data pipeline jobs running on schedule
+- [ ] Certificate expiration > 30 days for all services
+- [ ] License renewals current
+
+##<h1>6.2 Upcoming Maintenance
+- [ ] Check calendar for today's deployments
+- [ ] Verify maintenance windows for the week
+- [ ] Confirm no conflicting change requests
+- [ ] Review Sunday restart runbook if applicable
+
+---
+
+#<h1>7️⃣ Security & Compliance (2 minutes)
+
+##<h1>7.1 Security Checks
+- [ ] No unauthorized access attempts in logs
+- [ ] VPN users count matches expected
+- [ ] No expired or expiring certificates (< 30 days)
+- [ ] Firewall rules unchanged (no unauthorized modifications)
+
+##<h1>7.2 Audit Trail
+- [ ] Review recent user access logs
+- [ ] Check for any privilege escalations
+- [ ] Verify backup encryption enabled
+- [ ] Confirm compliance monitoring active
+
+---
+
+#<h1>8️⃣ Documentation & Communication (3 minutes)
+
+##<h1>8.1 Update Status
+- [ ] Post shift start confirmation in `#sre-ops`
+- [ ] Update on-call status in PagerDuty
+- [ ] Document any issues found in shift log
+- [ ] Update team dashboard with shift status
+
+##<h1>8.2 Handoff Preparation
+Start documenting for end-of-shift handoff:
+- [ ] Note any abnormal events during checks
+- [ ] Document temporary fixes or workarounds
+- [ ] List items requiring follow-up
+- [ ] Prepare action items for next shift
+
+---
+
+#<h1>🚨 Escalation Procedures
+
+##<h1>When to Escalate
+Escalate immediately if:
+- ❌ Any datacenter completely unreachable
+- ❌ Critical database DOWN
+- ❌ Multiple services failing simultaneously
+- ❌ Customer-impacting outage
+- ❌ Security breach suspected
+
+##<h1>Escalation Path
+1. **L1 - Primary On-Call SRE** (You)
+2. **L2 - Senior SRE / Team Lead** (via PagerDuty)
+3. **L3 - Engineering Manager** (for P1 incidents)
+4. **L4 - VP Engineering** (for major outages)
+
+##<h1>Incident Creation
+```
+1. Create incident channel: #incident-YYYY-MM-DD
+2. Page on-call lead via PagerDuty
+3. Post status page update (for customer impact)
+4. Log all actions in incident timeline
+```
+
+---
+
+#<h1>📊 Shift Check Summary
+
+**Completion Time:** ________ minutes
+
+**Overall Status:**
+- [ ] 🟢 GREEN - All systems healthy, no issues
+- [ ] 🟡 YELLOW - Minor issues, documented and monitored
+- [ ] 🔴 RED - Critical issues, escalated
+
+**Issues Found:**
+```
+[Document any issues, warnings, or abnormalities here]
+```
+
+**Actions Taken:**
+```
+[Document any fixes, restarts, or interventions performed]
+```
+
+**Handoff Notes for Next Shift:**
+```
+[Important information for the next engineer]
+```
+
+---
+
+#<h1>📚 Reference Links
+
+##<h1>Dashboards
+- [Grafana Multi-DC Dashboard](https://grafana.integral.com/multi-dc)
+- [Nagios Status](https://nagios.integral.com/)
+
+##<h1>Runbooks
+- [Sunday Restart Runbook](https://integraldev.atlassian.net/wiki/spaces/SA/pages/58818566)
+- [Host Down Alert Handling](https://integraldev.atlassian.net/wiki/spaces/SA/pages/15826962)
+- [Incident Escalation Procedures](https://integraldev.atlassian.net/wiki/spaces/SRE/pages/demo-003)
+
+##<h1>Communication Channels
+- **Slack:** `#sre-ops` (general), `#sre-handoff` (shift handoff), `#fxcloudwatch-alert` (alerts)
+- **PagerDuty:** On-call schedule and escalations
+- **Confluence:** SRE Apps space for procedures
+
+---
+
+#<h1>🔄 Continuous Improvement
+
+This checklist is a living document. If you find:
+- Missing critical checks
+- Outdated procedures
+- New services to monitor
+
+Please update this page or notify the SRE team in `#sre-ops`.
+
+**Last Updated:** {today}
+**Maintained By:** SRE Team
+**Review Frequency:** Monthly
+
+</body>
+</html>

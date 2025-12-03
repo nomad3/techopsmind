@@ -1,0 +1,62 @@
+[tool.poetry]
+name = "opsmind"
+version = "1.0.0"
+description = "OpsMind - Company-agnostic SRE operations platform with AI-powered monitoring, 33 MCP tools, plugin architecture for multi-company support, vector store intelligence, and comprehensive infrastructure observability"
+authors = ["OpsMind Team <team@opsmind.dev>"]
+readme = "README.md"
+license = "Proprietary"
+homepage = "https://github.com/opsmind/opsmind"
+repository = "https://github.com/opsmind/opsmind"
+keywords = ["mcp", "sre", "devops", "ai", "claude", "gemini", "alerts", "monitoring", "plugins", "multi-tenant"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: System :: Monitoring",
+    "Topic :: System :: Systems Administration",
+]
+packages = [{include = "opsmind"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+mcp = "^1.1.2"
+pandas = "^2.2.3"
+python-dotenv = "^1.0.1"
+pyyaml = "^6.0.2"
+requests = "^2.32.3"
+atlassian-python-api = "^3.41.16"
+google-generativeai = "^0.8.3"
+httpx = "^0.28.1"
+slack-sdk = "^3.37.0"
+typer = "^0.20.0"
+rich = "^14.2.0"
+chromadb = "^1.3.0"
+sentence-transformers = "^5.1.2"
+schedule = "^1.2.2"
+psutil = "^7.1.3"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.4"
+black = "^24.10.0"
+ruff = "^0.8.4"
+mypy = "^1.13.0"
+
+[tool.poetry.scripts]
+opsmind-server = "opsmind.mcp_server:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 100
+target-version = ['py310']
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false

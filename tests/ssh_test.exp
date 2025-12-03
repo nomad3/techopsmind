@@ -1,0 +1,135 @@
+#!/usr/bin/expect -f
+# Expect script for SSH hop testing
+# Tests: Gateway → Backup → Target
+
+set timeout 30
+set password $env(SSH_GATEWAY_PASSWORD)
+set gateway_host $env(SSH_GATEWAY_HOST)
+set gateway_user $env(SSH_GATEWAY_USER)
+
+puts "======================================================================"
+puts "SSH HOP TEST WITH EXPECT"
+puts "======================================================================"
+puts ""
+
+# Test 1: Gateway Connection
+puts "\[Step 1\] Testing Gateway Connection"
+puts "----------------------------------------------------------------------"
+
+spawn ssh -p 2222 \
+    -o KexAlgorithms=+diffie-hellman-group1-sha1 \
+    -o HostKeyAlgorithms=+ssh-rsa \
+    -o StrictHostKeyChecking=no \
+    -o UserKnownHostsFile=/dev/null \
+    $gateway_user@$gateway_host "hostname"
+
+expect {
+    "password:" {
+        send "$password\r"
+        expect {
+            -re "gateway|cedcn" {
+                puts "✅ Gateway connection successful! Hostname: $expect_out(buffer)"
+                set gateway_ok 1
+            }
+            timeout {
+                puts "❌ Gateway: No response after password"
+                exit 1
+            }
+            eof {
+                puts "❌ Gateway: Connection closed"
+                exit 1
+            }
+        }
+    }
+    timeout {
+        puts "❌ Gateway: Password prompt timeout"
+        exit 1
+    }
+    eof {
+        puts "❌ Gateway: Connection refused"
+        exit 1
+    }
+}
+
+expect eof
+puts ""
+
+# Test 2: Gateway → Backup Hop
+puts "\[Step 2\] Testing Gateway → Backup Hop"
+puts "----------------------------------------------------------------------"
+
+spawn ssh -p 2222 \
+    -o KexAlgorithms=+diffie-hellman-group1-sha1 \
+    -o HostKeyAlgorithms=+ssh-rsa \
+    -o StrictHostKeyChecking=no \
+    -o UserKnownHostsFile=/dev/null \
+    $gateway_user@$gateway_host "ssh backup hostname"
+
+expect {
+    "password:" {
+        send "$password\r"
+        expect {
+            "backup" {
+                puts "✅ Backup hop successful! Hostname: $expect_out(buffer)"
+                set backup_ok 1
+            }
+            timeout {
+                puts "❌ Backup: No response"
+                exit 1
+            }
+            eof
+        }
+    }
+    timeout {
+        puts "❌ Backup hop: Timeout"
+        exit 1
+    }
+}
+
+expect eof
+puts ""
+
+# Test 3: Full Chain (Gateway → Backup → Target)
+puts "\[Step 3\] Testing Full Chain: Gateway → Backup → Target"
+puts "----------------------------------------------------------------------"
+
+spawn ssh -p 2222 \
+    -o KexAlgorithms=+diffie-hellman-group1-sha1 \
+    -o HostKeyAlgorithms=+ssh-rsa \
+    -o StrictHostKeyChecking=no \
+    -o UserKnownHostsFile=/dev/null \
+    $gateway_user@$gateway_host "ssh backup 'sudo su - root -c \"ssh ppfximondb2 hostname\"'"
+
+expect {
+    "password:" {
+        send "$password\r"
+        expect {
+            -re "ppfximondb2|ppfxi" {
+                puts "✅ Full chain successful! Target hostname: $expect_out(buffer)"
+                set fullchain_ok 1
+            }
+            timeout {
+                puts "⚠️  Full chain: Timeout (may have succeeded but no output)"
+            }
+            eof
+        }
+    }
+    timeout {
+        puts "❌ Full chain: Timeout"
+        exit 1
+    }
+}
+
+expect eof
+puts ""
+puts "======================================================================"
+puts "TEST COMPLETE"
+puts "======================================================================"
+
+if {[info exists gateway_ok] && [info exists backup_ok]} {
+    puts "✅ SSH hop chain is working!"
+    exit 0
+} else {
+    puts "❌ Some hops failed - see details above"
+    exit 1
+}

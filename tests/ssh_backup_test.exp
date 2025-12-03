@@ -1,0 +1,117 @@
+#!/usr/bin/expect -f
+# Test different ways to reach backup host
+
+set timeout 30
+set password $env(SSH_GATEWAY_PASSWORD)
+set gateway_host $env(SSH_GATEWAY_HOST)
+set gateway_user $env(SSH_GATEWAY_USER)
+
+puts "Testing different backup host access methods"
+puts "=============================================="
+puts ""
+
+# Test 1: Direct SSH to backup
+puts "Test 1: Direct ssh backup"
+spawn ssh -p 2222 \
+    -o KexAlgorithms=+diffie-hellman-group1-sha1 \
+    -o HostKeyAlgorithms=+ssh-rsa \
+    -o StrictHostKeyChecking=no \
+    -o UserKnownHostsFile=/dev/null \
+    $gateway_user@$gateway_host "ssh backup 'hostname'"
+
+expect {
+    "password:" {
+        send "$password\r"
+        expect {
+            -re "(backup|Permission denied)" {
+                if {[string match "*Permission denied*" $expect_out(buffer)]} {
+                    puts "❌ Direct ssh backup failed"
+                } else {
+                    puts "✅ ssh backup works: $expect_out(buffer)"
+                }
+            }
+        }
+    }
+}
+
+expect eof
+puts ""
+
+# Test 2: Sudo su then SSH
+puts "Test 2: sudo su - root, then ssh backup"
+spawn ssh -p 2222 \
+    -o KexAlgorithms=+diffie-hellman-group1-sha1 \
+    -o HostKeyAlgorithms=+ssh-rsa \
+    -o StrictHostKeyChecking=no \
+    -o UserKnownHostsFile=/dev/null \
+    $gateway_user@$gateway_host "sudo su - root -c 'ssh backup hostname'"
+
+expect {
+    "password:" {
+        send "$password\r"
+        expect {
+            -re "backup" {
+                puts "✅ sudo su - root then ssh backup works!"
+            }
+            "Permission denied" {
+                puts "❌ Still permission denied"
+            }
+            timeout {
+                puts "⚠️ Timeout (may need different approach)"
+            }
+        }
+    }
+}
+
+expect eof
+puts ""
+
+# Test 3: Just become root and check
+puts "Test 3: sudo su - root and whoami"
+spawn ssh -p 2222 \
+    -o KexAlgorithms=+diffie-hellman-group1-sha1 \
+    -o HostKeyAlgorithms=+ssh-rsa \
+    -o StrictHostKeyChecking=no \
+    -o UserKnownHostsFile=/dev/null \
+    $gateway_user@$gateway_host "sudo su - root -c 'whoami; hostname'"
+
+expect {
+    "password:" {
+        send "$password\r"
+        expect {
+            "root" {
+                puts "✅ Can become root on gateway"
+            }
+            timeout {
+                puts "⚠️ Timeout"
+            }
+        }
+    }
+}
+
+expect eof
+puts ""
+
+# Test 4: List what's available
+puts "Test 4: Check connectivity options"
+spawn ssh -p 2222 \
+    -o KexAlgorithms=+diffie-hellman-group1-sha1 \
+    -o HostKeyAlgorithms=+ssh-rsa \
+    -o StrictHostKeyChecking=no \
+    -o UserKnownHostsFile=/dev/null \
+    $gateway_user@$gateway_host "ip addr show | grep inet | head -5; echo '---'; ls -la ~/.ssh/ 2>/dev/null | head -10"
+
+expect {
+    "password:" {
+        send "$password\r"
+        expect {
+            -re "inet|ssh" {
+                puts "Gateway network info:"
+                puts $expect_out(buffer)
+            }
+        }
+    }
+}
+
+expect eof
+puts "=============================================="
